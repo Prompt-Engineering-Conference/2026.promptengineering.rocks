@@ -114,3 +114,4 @@ calendly_sponsor_url: "https://calendly.com/sreday/30min"
 city_name: "London"
 youtube_playlist:
 brand_key: "pec"            # short key for the shared form backends (BRANDS in llmday/_build/*.gs)
+video_release: "2026-12-31T09:00:00Z"

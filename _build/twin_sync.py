@@ -99,7 +99,8 @@ def sync_event(twin, cfg):
     if not src_base:
         notes.append("%s: llmday has no event folder %s - nothing copied" % (folder, src_folder))
         return
-    dst_base = where(ROOT, folder) or src_base.replace(src_folder, folder)
+    cur_base = where(ROOT, folder)   # where PEC's copy is now (its brand block lives there)
+    dst_base = cur_base or src_base.replace(src_folder, folder)
     want_base = ("past/" if src_base.startswith("past/") else "") + folder
     if dst_base != want_base:   # llmday moved the event to past/ (or back): PEC follows
         notes.append("%s: moved to %s like llmday (PEC home/metadata.yml events/events_past needs the same move)" % (folder, want_base))
@@ -112,6 +113,8 @@ def sync_event(twin, cfg):
 
     brand_files = cfg.get("brand_files") or []
     own_meta_p = os.path.join(dst_dir, "metadata.yml")
+    if not os.path.exists(own_meta_p) and cur_base:   # moving: keep the brand block from where it was
+        own_meta_p = os.path.join(ROOT, cur_base, "metadata.yml")
     if not os.path.exists(own_meta_p):   # a new twin: PEC's brand block starts from its event template
         own_meta_p = os.path.join(ROOT, "_event_template", "metadata.yml")
     seen = set()

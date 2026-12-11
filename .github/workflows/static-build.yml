@@ -337,7 +337,7 @@ jobs:
           notes = []
           if os.environ.get("REPUBLISH") == "true" and publish_again("Asked for by hand (republish)"):
               notes.append("published once more by hand")
-          t0, live, seen, why, look, state = time.time(), None, "nothing", "", 30, "unreadable"
+          t0, live, seen, why, look, state = time.time(), None, "nothing", "", 0, "unreadable"
           while True:
               try:
                   live = on_site()

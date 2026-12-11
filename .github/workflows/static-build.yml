@@ -51,6 +51,7 @@ jobs:
     timeout-minutes: 15   # deploys queue now: a hung one must not hold the site for GitHub's default 6 hours
     outputs:
       missing: ${{ steps.teasers.outputs.missing }}   # pictures not in the cache yet: the render job runs only when there are some
+      pending: ${{ steps.squeeze.outputs.pending }}   # PNGs the deploy had no time to make smaller: the render job does them
       site: ${{ steps.deploy.outputs.site }}     # the site's domain and this build's time, for the "landed" check below
       built: ${{ steps.deploy.outputs.built }}
     steps:
@@ -184,6 +185,15 @@ jobs:
       - name: Link preview pictures and tags
         run: python _build/og_images.py --prune
 
+      # Smaller PNGs at the same URLs (2026-12-11; GitHub Pages publishes reliably only under 1 GB): teaser cards and
+      # YouTube thumbnails get a 256-colour palette (quality floor 85), headshots and other photos a lossless pass,
+      # logos nothing. After the link previews, so their keys do not move. Cached; whatever does not fit in 20 s is
+      # left as it is and done by the render job below, which then queues one more deploy.
+      - name: Smaller PNGs
+        id: squeeze
+        continue-on-error: true
+        run: python _build/optimize_images.py --squeeze --budget 20
+
       # Pages use the .webp siblings optimize_images.py wrote, asset URLs get ?v=<content hash>
       # (a changed file always gets a new URL; HTML itself is never cached long), images lazy-load
       - name: WebP, versioned asset URLs, lazy images
@@ -199,6 +209,22 @@ jobs:
         env:
           PAGES_GIT_DIR: ${{ runner.temp }}/pages/.git
         run: python3 _build/fingerprint.py finish
+
+      # GitHub Pages publishes reliably only under 1 GB; above it the publish step times out now and then.
+      # Report only: the size goes to the run summary, with a warning from 900 MB, so growth is seen before the limit is.
+      - name: Site size
+        continue-on-error: true
+        run: |
+          mb=$(du -sm static | cut -f1); files=$(find static -type f | wc -l)
+          {
+            echo "### Site size: ${mb} MB in ${files} files (GitHub Pages limit: 1,000 MB)"
+            echo '```'
+            for e in png webp jpg pdf gif html js mp4; do
+              printf '%6s MB  .%s\n' "$(find static -type f -name "*.$e" -print0 | du -cm --files0-from=- 2>/dev/null | tail -n 1 | cut -f1)" "$e"
+            done
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [ "$mb" -gt 900 ]; then echo "::warning::The published site is ${mb} MB; GitHub Pages' limit is 1,000 MB"; fi
 
       - name: Did the cache change
         id: cache
@@ -226,7 +252,7 @@ jobs:
       # Fast deploy: static/ goes out as one fresh commit on gh-pages (it keeps only the live site, not every past version -
       # the repo had grown to GBs). The live branch is fetched without file contents (seconds, where the old deploy action
       # downloaded the whole site, ~1 min on SREday) and the push sends only new or changed files. The live CNAME is kept
-      # when static/ has none, as the old action did; an unchanged site is not pushed again.
+      # when static/ has none, as the old action did; a site that differs from the live one only in its build stamp is not pushed.
       # FAST_DEPLOY at the top of this file switches between this step and the old one below.
       - name: Deploy
         if: env.FAST_DEPLOY == 'true'
@@ -248,9 +274,28 @@ jobs:
           PAGES_GIT_DIR=$GIT_DIR python3 _build/fingerprint.py graft   # finished events kept from the live site (none in 'shadow')
           tree=$(git write-tree --missing-ok)   # kept folders are listed by id only: their files were never downloaded
           PAGES_GIT_DIR=$GIT_DIR python3 _build/fingerprint.py referee "$old" "$tree" || true
+          # Nothing to publish (2026-12-11): every build writes its time into build.json, the sitemaps and the /status/
+          # page, so the old "same tree" test never matched and every run made GitHub Pages publish the whole site again.
+          # Now a build that differs from the live site only in those stamps is not pushed (fingerprint.py unchanged;
+          # any other difference, or any doubt, deploys); the landed check is then skipped (no new build.json).
+          # Only when the site really shows the live branch: if GitHub failed to publish it (SREday and LLMday,
+          # 2026-12-11) or "republish" was ticked, the build is pushed anyway, which makes GitHub publish again.
+          stamp() { python3 -c "import json,sys; print(json.load(sys.stdin).get('build',''))" 2>/dev/null || true; }
+          if PAGES_GIT_DIR=$GIT_DIR python3 _build/fingerprint.py unchanged "$old" "$tree"; then
+            host=$(git show :CNAME 2>/dev/null | head -1 | tr -d '[:space:]' || true)
+            want=$(git cat-file -p "$old:build.json" 2>/dev/null | stamp || true)
+            have=$(curl -fsS --max-time 20 "https://$host/build.json?t=$(date +%s)" 2>/dev/null | stamp || true)
+            echo "live branch: ${want:-?}; site shows: ${have:-?}; republish: ${{ inputs.republish || 'false' }}"
+          else
+            want=changed; have=""
+          fi
+          if [ -n "$want" ] && [ "$want" = "$have" ] && [ "${{ inputs.republish || 'false' }}" != "true" ]; then
+            echo "Nothing changed: the live site already shows these pages - not pushed"
+            echo "### Not deployed: the build came out identical to the live site (only its build stamps differ)" >> $GITHUB_STEP_SUMMARY
+            exit 0
+          fi
           echo "site=$(git show :CNAME 2>/dev/null | head -1 | tr -d '[:space:]')" >> $GITHUB_OUTPUT
           echo "built=$(python3 -c "import json; print(json.load(open('static/build.json'))['time'])")" >> $GITHUB_OUTPUT
-          if [ -n "$old" ] && [ "$tree" = "$(git rev-parse "$old^{tree}")" ]; then echo "Nothing changed: the live site is already this build"; exit 0; fi
           commit=$(git -c user.name="${{ github.actor }}" -c user.email="${{ github.actor_id }}+${{ github.actor }}@users.noreply.github.com" \
             commit-tree "$tree" -m "Deploying to gh-pages from @ ${{ github.repository }}@${{ github.sha }} 🚀")
           git push -q --force origin "$commit:refs/heads/gh-pages"
@@ -291,9 +336,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 33
     permissions:
-      contents: read
+      contents: write # when GitHub's publishing failed: the same files as one more commit on the live branch, once
       actions: read   # GitHub's publishing runs for the live branch
-      pages: write    # "publish the live branch again", once, when GitHub's publishing failed
     steps:
       - name: Is this build live
         env:
@@ -308,8 +352,9 @@ jobs:
           repo, token = os.environ["GITHUB_REPOSITORY"], os.environ.get("GH_TOKEN", "")
           QUIET, SETTLE, CAP = 840, 300, 1800   # seconds: no view of GitHub / published but not showing / the longest wait
 
-          def api(path, method="GET"):
+          def api(path, method="GET", body=None):
               req = urllib.request.Request("https://api.github.com/repos/%s/%s" % (repo, path), method=method,
+                                           data=json.dumps(body).encode() if body is not None else None,
                                            headers={"Authorization": "Bearer " + token, "Accept": "application/vnd.github+json", "User-Agent": "deploy landed check"})
               return json.load(urllib.request.urlopen(req, timeout=20))
 
@@ -324,10 +369,16 @@ jobs:
               return head, sorted(runs, key=lambda r: r["created_at"], reverse=True)
 
           def publish_again(why):
-              """Ask GitHub Pages to publish the live branch once more. Always the branch as it is now, never an older build."""
+              """Make GitHub Pages publish the live branch once more: the same files as one more commit on it.
+              2026-12-11: asking again for the same commit failed every time (Conf42 four times, LLMday, SREday:
+              the second try sat on an empty status until it timed out), while a new commit published at once.
+              Always the branch as it is now, never an older build; refused if a newer deploy moved the branch."""
               try:
-                  api("pages/builds", "POST")
-                  print("::warning::%s - asked GitHub Pages to publish the live branch again" % why)
+                  head = api("git/ref/heads/gh-pages")["object"]["sha"]
+                  tree = api("git/commits/" + head)["tree"]["sha"]
+                  new = api("git/commits", "POST", {"message": "Publish again: GitHub Pages failed on %s" % head[:7], "tree": tree, "parents": [head]})["sha"]
+                  api("git/refs/heads/gh-pages", "PATCH", {"sha": new, "force": False})
+                  print("::warning::%s - the same files went out as a new commit (%s) for GitHub Pages to publish" % (why, new[:7]))
                   return True
               except Exception as e:
                   print("::warning::%s - asking GitHub Pages to publish again did not work (%s: %s)" % (why, type(e).__name__, e))
@@ -369,6 +420,9 @@ jobs:
                           if len(runs) >= 2:
                               why = "GitHub Pages failed to publish twice (runs %s)" % ", ".join(str(r["id"]) for r in runs[:2])
                               break
+                          if asked and head not in asked:
+                              why = "GitHub Pages failed again after the files went out as a new commit (run %s)" % runs[0]["id"]
+                              break
                           if head not in asked:
                               time.sleep(random.uniform(0, 20))   # several checks may be watching the same deploy: only one should ask
                               head2, runs2 = publishing()
@@ -406,7 +460,7 @@ jobs:
   # report) still runs it: when in doubt, draw.
   render-teasers:
     needs: build-and-deploy
-    if: needs.build-and-deploy.outputs.missing != '0'
+    if: needs.build-and-deploy.outputs.missing != '0' || (needs.build-and-deploy.outputs.pending != '0' && needs.build-and-deploy.outputs.pending != '')
     runs-on: ubuntu-latest
     timeout-minutes: 40   # a first full redraw of every picture fits; whatever it drew is saved even when it stops
     concurrency:
@@ -449,15 +503,21 @@ jobs:
         id: render
         run: python _build/render_teasers.py --jobs 4 --prune   # headless Chrome (preinstalled on the runner); never fails
 
+      - name: Smaller PNGs
+        id: squeeze
+        if: always()
+        continue-on-error: true
+        run: python _build/optimize_images.py --squeeze   # everything the deploy left, no time limit here
+
       - name: Save image and teaser cache
-        if: always() && steps.render.outputs.rendered != '0'
+        if: always() && (steps.render.outputs.rendered != '0' || (steps.squeeze.outputs.squeezed != '0' && steps.squeeze.outputs.squeezed != ''))
         uses: actions/cache/save@v6
         with:
           path: .cache
           key: site-cache-render-${{ github.run_id }}
 
       - name: Publish the new pictures
-        if: steps.render.outputs.rendered != '0' && steps.render.outputs.rendered != ''
+        if: (steps.render.outputs.rendered != '0' && steps.render.outputs.rendered != '') || (steps.squeeze.outputs.squeezed != '0' && steps.squeeze.outputs.squeezed != '')
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run static-build.yml --ref ${{ github.ref_name }}

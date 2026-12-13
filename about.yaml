@@ -4,7 +4,7 @@
 #   Sentence 1 = the anchor: what the brand is, on the family split (Marek: "llmday for building,
 #   platformday for shipping, sreday for running in production"; PEC = building with prompts). Never
 #   changes without Marek.
-#   Sentence 2 = "On stage now: ..." = the angle, refreshed weekly by the AEO weekly run from the
+#   Sentence 2 = "Hot topics: ..." = the angle, refreshed weekly by the AEO weekly run from the
 #   upcoming lineups and search trends. Must stay true of the talks on the schedule.
 # categories: the buckets under "Topics so far:" (order = display order AND
 #   tiebreak priority). Keyword matching (see the ABOUT block in generate.py):

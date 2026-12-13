@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"> 
 <head>
-	<title>Prompt Engineering Conference - The world's first conference about prompt engineering</title>
+	{% set _page_titles = {'mediakit.html': 'Media kit: logos, colours and artwork | Prompt Engineering Conference', 'sponsor.html': 'Sponsor Prompt Engineering Conference: who attends, how it works, how to start | Prompt Engineering Conference', 'host.html': 'Host Prompt Engineering Conference at your office | Prompt Engineering Conference', 'ambassadorship.html': 'Become an ambassador | Prompt Engineering Conference'} %}
+	<title>{{ page_title or _page_titles.get(page) or "Prompt Engineering Conference - The world's first conference about prompt engineering" }}</title>
 	
 	<!-- Meta -->
 	<meta charset="utf-8">
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta name="description" content="Prompt Engineering Conference. The conference in {{ location_string }} will showcase a comprehensive range of topics, including theoretical foundations of prompt engineering, prompt generation methodologies, practical strategies for prompts optimizing, fine-tuning strategies, bias mitigation, innovative techniques, and many more. CFP is open!">
+	{% if page != 'mediakit.html' %}<meta name="description" content="{{ page_description or home_description or 'Prompt Engineering Conference' }}">{% endif %}
 
 	<link rel="apple-touch-icon" sizes="180x180" href="./assets/images/icons/apple-touch-icon.png">
 	<link rel="icon" type="image/png" sizes="32x32" href="./assets/images/icons/favicon-32x32.png">
@@ -266,6 +267,11 @@ section[id] {
             <li class="list-inline-item me-3"><a href="{{ mailto }}"><i class="fas fa-envelope fa-fw"></i></a></li>
             <li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
         </ul>
+        {# AEO (2026-12-12): the organiser line linking the family, and where to submit a talk - never on the sponsor page #}
+        <style>.footer-family { color: rgba(255,255,255,.85); font-size: .85rem; } .footer-family a { color: #fff; font-weight: 600; text-decoration: none; }
+          .footer-family a:hover, .footer-family a:focus { color: #fff; opacity: .75; text-decoration: none; }</style>
+        {% if family_line %}<p class="footer-family mb-2">{{ family_line | safe }}</p>{% endif %}
+        {% if page != 'sponsor.html' %}<p class="footer-family mb-3">Speak at our events: <a href="https://cfp.ninja/">cfp.ninja</a></p>{% endif %}
         
         <ul class="footer-links list-inline mx-auto mb-4">
             <li class="list-inline-item"><a href="https://2024.promptengineering.rocks/code-of-conduct">Code of Conduct</a></li>

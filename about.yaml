@@ -1,5 +1,9 @@
 # "About the conference" panel on every event index page.
 # blurb: paragraph shown when the panel is expanded.
+# blurb: two sentences (Marek 2026-12-12: "concise and moving with the latest keywords").
+#   Sentence 1 = the anchor: what the brand is. Never changes without Marek.
+#   Sentence 2 = "On stage now: ..." = the angle, refreshed weekly by the AEO weekly run from the
+#   upcoming lineups and search trends. Must stay true of the talks on the schedule.
 # categories: the buckets under "Topics so far:" (order = display order AND
 #   tiebreak priority). Keyword matching (see the ABOUT block in generate.py):
 #   - case-insensitive; keywords of <=3 chars match whole words only (plus
@@ -9,12 +13,9 @@
 #   - each talk lands in exactly one category (highest score; earlier category
 #     wins ties); unmatched talks go under "...and more"
 blurb: >-
-  <strong>PEC</strong> is a worldwide series of community events for engineers, researchers
-  and builders working with prompts, context and AI interaction. Across
-  cities around the world, we bring together people designing and operating
-  LLM-powered systems to share real-world techniques, compare approaches and
-  explore how prompt engineering is evolving alongside agents, models and
-  AI-native software.
+  <strong>PEC</strong>, the Prompt Engineering Conference, is an in-person conference
+  on prompt and context engineering, run in London alongside LLMday. On stage now: AI agents,
+  prompting and context, evals and fine-tuning.
 categories:
   - name: Prompt Engineering
     keywords: [prompt engineering, prompting, prompt design, few-shot, zero-shot, chain of thought, system prompt]

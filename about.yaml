@@ -16,7 +16,7 @@
 #     wins ties); unmatched talks go under "...and more"
 blurb: >-
   <strong>PEC</strong>, the Prompt Engineering Conference, is for building with prompts and context:
-  in person, in London, alongside LLMday. On stage now: AI agents, prompting and context
+  in person, in London, alongside LLMday. Hot topics: AI agents, prompting and context
   engineering, evals and fine-tuning.
 categories:
   - name: Prompt Engineering

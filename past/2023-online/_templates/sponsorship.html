@@ -444,14 +444,15 @@
 <section class="sp-section" id="opportunities">
   <div class="container">
     <h2 class="sp-section-title text-center">Sponsorship opportunities</h2>
-    <p class="sp-gbp-note text-center" style="font-size:1.04rem;margin-top:-.8rem;margin-bottom:1.5rem;">Attractive sponsorship pricing. Get in touch and Mark sends it over.</p>
+    <p class="sp-gbp-note text-center" style="font-size:1.04rem;margin-top:-.8rem;margin-bottom:1.5rem;">Pricing in GBP / £ — British Pound Sterling.<br>We are a London-based company organizing conferences worldwide.</p>
     <div class="row justify-content-center g-4 mt-2">
       {% for tier in sponsorship_tiers %}
       <div class="col-12 col-md-4">
         <div class="sp-tier-card">
           <div class="sp-tier-name">{{ tier.name }}</div>
-          {# 2026-12-15: prices are shared by the organiser after first contact, never on the public page #}
-          <div class="sp-tier-price" style="font-size:1.35rem;">{% if tier.price_label and tier.price_label is not mapping and '£' not in tier.price_label %}{{ tier.price_label }}{% else %}Attractive pricing{% endif %}</div>
+          <div class="sp-tier-price">
+            {% if tier.price_label %}{% if tier.price_label is mapping %}{{ tier.price_label[event_size] }}{% else %}{{ tier.price_label }}{% endif %}{% else %}£{{ tier.price[event_size] }}{% endif %}
+          </div>
           <div class="sp-tier-body">
             {% if tier.benefits %}
             <ul class="sp-tier-benefits">

@@ -104,7 +104,7 @@ tiers:
       large: "£1000 + variable"
     benefits:
       - "Your logo on t-shirts, hoodies, socks, etc."
-      - "£10–£30 per person, depending on the item"
+      - "Price per person depends on the item"
 
   - id: startup_discount
     name: "Check eligibility for"

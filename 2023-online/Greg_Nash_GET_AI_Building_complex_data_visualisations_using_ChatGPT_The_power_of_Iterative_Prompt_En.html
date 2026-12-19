@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Prompt Engineering Conference - Online, October 16, 2023</title>
+	<link rel="canonical" href="https://promptengineering.rocks/2023-online/Greg_Nash_GET_AI_Building_complex_data_visualisations_using_ChatGPT_The_power_of_Iterative_Prompt_En">
+	<!-- link previews: _build/og_images.py -->
+	<meta property="og:title" content="Prompt Engineering Conference - Online - October 16, 2023">
+	<meta property="og:description" content="The world&#x27;s first conference about prompt engineering. Probably the most exciting prompt engineering conference in Online!">
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://promptengineering.rocks/2023-online/Greg_Nash_GET_AI_Building_complex_data_visualisations_using_ChatGPT_The_power_of_Iterative_Prompt_En">
+	<meta property="og:site_name" content="Prompt Engineering Conference">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:image" content="https://promptengineering.rocks/og/aff95993d566682a.jpg">
+	<meta property="og:image:secure_url" content="https://promptengineering.rocks/og/aff95993d566682a.jpg">
+	<meta property="og:image:type" content="image/jpeg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="600">
+	<meta property="og:image:alt" content="Prompt Engineering Conference - Online - October 16, 2023">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:site" content="@PromptEngConf">
+	<meta name="twitter:creator" content="@PromptEngConf">
+	<meta name="twitter:title" content="Prompt Engineering Conference - Online - October 16, 2023">
+	<meta name="twitter:description" content="The world&#x27;s first conference about prompt engineering. Probably the most exciting prompt engineering conference in Online!">
+	<meta name="twitter:image" content="https://promptengineering.rocks/og/aff95993d566682a.jpg">
+	<meta name="twitter:image:alt" content="Prompt Engineering Conference - Online - October 16, 2023">
+
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Prompt Engineering Conference conference">
+
+	<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+	<link rel="manifest" href="./assets/site.webmanifest">
+
+	<!-- Google Font -->
+	<link href="https://fonts.googleapis.com/css?family=Montserrat:600,700,800|Roboto:300,400,700&display=swap" rel="stylesheet">
+
+	<!-- FontAwesome JS-->
+	<script defer src="/assets/fontawesome/js/all.min.js"></script>
+
+	<!-- Theme CSS -->
+	<link id="theme-style" rel="stylesheet" href="assets/css/theme.css">
+
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Monoton&display=swap" rel="stylesheet">
+
+
+
+<!-- Twitter conversion tracking base code -->
+<script>
+	!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+	},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+	a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+	twq('config','');
+	</script>
+	<!-- End Twitter conversion tracking base code -->
+	
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TJD11HYWN5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-TJD11HYWN5');
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id="></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', '');
+</script>
+
+<style>
+	.tinted {
+		box-shadow: 0 3000px rgba(30, 30, 90, 0.7) inset;
+	}
+	.retro {
+		font-family: 'Monoton', sans-serif;
+	}
+	.logo {
+		color: white;
+		font-weight: 400;
+	}
+	.logo img {
+		max-width: 400px;
+		height: auto;
+	}
+	.theme-bg-primary {
+		background: #6b40d8;
+	}
+	.hero-block .social-list li, footer .social-list li {
+		font-size: 1.75rem;
+	}
+	.hero-block .social-list li a, footer .social-list li a {
+		color: white;
+		text-decoration: none;
+	}
+	.hero-block .social-list li a:hover, footer .social-list li a:hover {
+		color: white;
+		text-decoration: none;
+	}
+	html {
+		scroll-behavior: smooth;
+	}
+	section[id] {
+		scroll-margin-top: 70px;
+	}
+	#home {
+		scroll-margin-top: 70px;
+	}
+	.hero-cta a, .hero-cta a:hover { text-decoration: none; }
+	:root {
+		--brand: #6b40d8;
+		--brand-light: color-mix(in srgb, #6b40d8 70%, white);
+		--brand-lighter: color-mix(in srgb, #6b40d8 45%, white);
+		--brand-lightest: color-mix(in srgb, #6b40d8 15%, white);
+		--brand-pale: color-mix(in srgb, #6b40d8 10%, white);
+		--brand-dark: color-mix(in srgb, #6b40d8 100%, black 20%);
+		--brand-darker: color-mix(in srgb, #6b40d8 100%, black 35%);
+	}
+</style>
+
+
+<body>
+	<header id="header" class="header fixed-top">
+		<div class="branding">
+			<div class="container-fluid">
+				<nav class="main-nav navbar navbar-expand-lg">
+					<div class="site-logo"><a href="index.html">
+                        <!-- <img class="logo-icon" src="assets/images/logo-white.svg" alt="logo"></a> -->
+                    </div>
+
+					
+
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+
+					<div id="navigation" class="navbar-collapse collapse  justify-content-lg-end me-lg-3">
+						
+						<ul class="nav navbar-nav">
+
+							<li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+							
+							<li class="nav-item"><a class="nav-link" href="index.html#schedule">Schedule</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#speakers">Speakers</a></li>
+							
+							<li class="nav-item"><a class="nav-link" href="index.html#playlist">Playlist</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#sponsors">Sponsors</a></li>
+						</ul><!--//nav-->
+						
+					</div><!--//navabr-collapse-->
+
+				</nav><!--//main-nav-->
+
+			</div><!--//container-->
+		</div><!--//branding-->
+	</header><!--//header-->
+
+	
+	<div id="home" class="hero-block">
+		<div id="hero-carousel" class="hero-carousel carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+			<div class="carousel-inner">
+				
+				<div class="carousel-item tinted active" style="background:url('../photos/pec-1.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-2.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-3.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-4.jpg') no-repeat center; background-size: cover;"></div>
+				
+			</div>
+
+		</div>
+		<div class="container">
+			<div class="hero-text-block text-center" style="max-width: 100%;">
+				<h1 class="logo"><img src="assets/images/logo-token.png" alt="Prompt Engineering Conference" style="max-width: 100%; height: auto;"></h1>
+				
+				<h2 class="text-white">Learn how to interact with the most advanced AI on our planet</h2>
+				<h3 class="text-white"><i class="far fa-calendar-alt me-2"></i>October 16, 2023 <i class="fas fa-map-marker-alt mx-2"></i>Online</h3>
+				<div class="hero-cta mt-5">
+					
+					<a class="btn btn-secondary btn-lg" href="https://www.youtube.com/playlist?list=PLQEYbmzcCfpe-3GLDTtwvfF6MpjLVVFZ1" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="white" style="vertical-align:middle;margin-right:6px"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1C4.5 20.5 12 20.5 12 20.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>Playlist</a>
+					
+					
+			    </div>
+					<ul class="social-list list-inline mt-4">
+						<li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+						<li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+					</ul>
+				
+			</div><!--//hero-text-block-->
+		</div><!--//container-->
+
+	</div><!--//hero-block-->
+	
+
+	<div class="stats-block theme-bg-primary text-white py-4 text-center">
+		<div class="container">
+			<div class="row">
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">1</div>
+						<div class="unit">Day</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">30+</div>
+						<div class="unit">Speakers</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">2</div>
+						<div class="unit">Tracks</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">250+</div>
+						<div class="unit">Attendees</div>
+					</div><!--//item-->
+				</div><!--//col-->
+			</div>
+		</div><!--//container-->
+	</div><!--//stats-block-->
+
+
+<!-- CONTENT -->
+
+
+<style>
+  .talk-content .desc p,
+  .talk-content .desc li {
+    text-align: justify;
+    line-height: 1.75;
+    color: #444;
+    font-size: 0.95rem;
+  }
+  .talk-content .desc {
+    padding-bottom: 0.25rem;
+  }
+  /* Phones: speaker card and abstract stack full width; justified text leaves rivers in a narrow column */
+  @media (max-width: 767.98px) {
+    .talk-content .desc p,
+    .talk-content .desc li { text-align: left; }
+    .talk-speaker .card-img-top { max-width: 320px; margin: 0 auto; }
+  }
+</style>
+
+<section id="speakers-section" class="speakers-section section">
+  <div class="container">
+    <h1 class="section-heading text-center mb-3">Building complex data visualisations using ChatGPT: The power of Iterative Prompt Engineering</h1>
+    <div class="row">
+
+      <div class="col-12 col-md-4 col-lg-3 mb-4" style="align-self:start;">
+        <div class="card rounded-0 talk-speaker">
+          <img src="../speakers/Greg Nash.png" class="card-img-top rounded-0" alt="">
+          <div class="card-body">
+            <h5 class="card-title mb-2">Greg Nash</h5>
+            <div class="card-text mb-3">
+              <div class="meta">GET AI</div>
+            </div><!--//card-text-->
+          </div><!--//card-->
+          <div class="card-footer text-muted">
+            <ul class="social-list list-inline mb-0">
+              
+              <li class="list-inline-item"><a  href="https://www.linkedin.com/in/gregnash78/"><i class="fab fa-linkedin-in fa-fw"></i></a></li>
+              
+              
+            </ul><!--//social-list-->
+          </div>
+        </div><!--//card-->
+      </div><!--//col-->
+
+      <div class="col-12 col-md-8 col-lg-9 mb-4">
+        <div class="card rounded-0 talk-content">
+          <div class="card-body">
+
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Abstract</h5>
+                <p><p>Explore the frontier of data visualization in this session, where we merge the prowess of generative AI with the elegance of Vega-Lite in Microsoft Power BI. Witness the power of Iterative Prompt Engineering as we guide ChatGPT to craft intricate visuals from raw data. Delve into this innovative technique and discover a novel way to tell compelling data stories. Join us for a transformative look at the future of AI-driven data visualization.</p></p>
+              </div>
+              <div class="desc p-2 p-lg-3">
+                <p></p>
+              </div>
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Bio</h5>
+                <p><p>Greg Nash is Director of Cloud &amp; AI Platforms at GET AI and a Microsoft Data Platform MVP. He specializes in helping organizations turn data into actionable insights using Microsoft Fabric, Power BI, and Azure.</p></p>
+              </div>
+
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Video</h5>
+                <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
+                  <iframe src="https://www.youtube.com/embed/qtXONibuDY8" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+              </div>
+              
+
+          
+<details class="tx-fold" style="margin:.25rem .75rem .5rem;font-size:.75rem;color:#8a919c;"><summary style="cursor:pointer;opacity:.75;">Transcript</summary><div lang="en" style="max-height:20rem;overflow:auto;margin-top:.5rem;font-size:.85rem;line-height:1.55;"><p style="margin:0 0 .6em;"><a href="https://youtu.be/qtXONibuDY8?t=0" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">0:00</a> good day folks you're here for another session at the prompt engineering summit we're going to be talking about building complex data visualizations with chat GPT so on to the presentation uh as I said uh my name's Greg Nash I'm a principal consultant at deal Watson Consulting uh I'm certified Azure solution architect I'm a Microsoft MVP in the data platform and uh I for dear Watson Consulting who's a Microsoft solution partner in the data and AI space you can find me on LinkedIn and I run the local pobi Melbourne Meetup uh here in Melbourne Australia if you're interested in pobi uh worth checking out so as we sort of embark on this discussion around the kind of intricate process of building complex visualizations using Vega light and chat GPT I wanted to kickart our thought process with some ins insightful words so first we start off with Thomas Edison who was obviously an inventor who reminds us that what may initially appear as failure is in reality a stepping stone towards Discovery and each attempt or each iteration brings us closer to what doesn't work and guide us guides us towards what does in the spirit of perseverance Winston Churchill uh beautifully ulates the challenges associated with uh with uh</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/qtXONibuDY8?t=95" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">1:35</a> technology and especially sort of large language models I think where the journey towards success is continual it's not a destination but an ongoing journey of refinement and learning uh when we encounter hurdles they're not end points but they nudge Us in the right direction and then in the third quote for today I've got John Cen Maxwell who urges us to embrace failure as component of progress the compon concept of failure failing forward is Central to iterative development and I can tell you that I certainly live my life in this way I uh am happy to try and fail as many things as possible I think that's how you need to be in this space in technology and if you're working in uh the AI space or the generative uh generative AI space or large language models or you're just trying to learn a little bit more about prompt engineering be prepared to embrace failure I think that's particularly important you need to have a positive mindset now in the landscape that I work in in data science and AI where the ability to visually represent complex data data sets is basically what we do and we're doing things that are potentially outside the Realms of what the standard data visualization tools will allow us to do or at least we're trying to do potentially some more complex stuff in today's discussion I'm hoping to equip you an aspiring prompt engineer with a with some knowledge and some strategies to navigate maybe some</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/qtXONibuDY8?t=188" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">3:08</a> more intricate processes as we delve into the principles of using iterative development uh in large language models and explore how building robust and complex Solutions using chat GPT and maybe illuminate the pathway to becoming a more proficient uh prompt engineer uh to start out with though I need to give you a bit of a conceptual foundation so let's crack on and we'll see how we go in terms of uh getting some of these things uh across to you so of course the tools we're going to be using today uh the first one chat GPT I presume you're relatively familiar with this if you're in this space you're looking to improve your either your chat GPT skills or your generative AI prompt engineering skills in general uh obviously it's a large language model uh it's very good at natural language processing and all those good things the second tool that we'll be using is a language is called Vaga light Vaga light is a high level grammar for visually interactive Graphics that means it's a language that we use to describe different uh graphics and it's used across all sorts of different Tools in all sorts of different areas you'll see a lot of the web visualizations data visualizations that you've come across in the past they will have been built in Vaga or Vaga light uh in this case we'll be using a Microsoft tool that Microsoft tool is called powerbi it is the ubiquitous Microsoft data visualization Tool uh you can think of it as Excel with some</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/qtXONibuDY8?t=282" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">4:42</a> steroids attached it's really uh like a really high level data visualization tool from powerbi and inside the powerbi tool we'll be using a a a special visualization called denb which allows us to use Vaga light grammar to describe our data visualizations so denb is our visualization uh framework that allows us to Define our Vaga light specification so on the left hand side here you can see you've got some Vaga Light specs uh that is basically just Json uh we describe what we want to show on the screen in Json in what in this specification on the right hand side the visualization gets rendered into powerbi uh and then on the bottom uh there you can see there's a little table of the data that we've got in our data set that's supplied to the visualization so we've got this language that allows us to describe visualizations and uh lucky for us we've also got a tool called chachu PT that is extremely good at language uh fortunately for me uh chatu PT already knows about Vega light and it already knows about Vega because they've been around for long enough for chat gbt to understand it and really when it comes to prompting and how we going to approach this uh there's obviously a lot of different ways that you can prompt you know these uh these text based language models right you can do sort of text B text completion style prompts so</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/qtXONibuDY8?t=375" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">6:15</a> you can say the quick brown fox and it'll tell you that jumped over the lazy dog that kind of thing uh you can give it instruction based prompts so like these single prompts or multiple choice prompts or you see endot or few shot prompting right where you've got uh a few examples of what you want in terms of a desired output uh you've got Chain of Thought prompting and generated knowledge prompting you've got these different prompting techniques and that you can potentially use to prompt uh your language model the interesting thing and based on the experimentation that I've done so far and I've been trying to break it as much as possible I guess is that uh when you're faced with with something that's more complex than just uh some something relatively straightforward you need to have a prompting strategy that allows you to do that so what do you do if it's too complex for a simple single prompt and the example I've got here is a data visualization that we are trying to build right so I this is a data visualization it's from a uh from a book one of my favorite books on data visualization it's been lifted from The New York Times I believe to show New York City's weather in 2003 and you can see it's a fairly complex kind of bar chart type thing you've got each bar represents the temperature the Min and the max temperature on any given day so you've got your actual high and your actual low is represented by that sort of dark purpley color then the the</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/qtXONibuDY8?t=469" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">7:49</a> lighter kind of uh gray bars in the background they are your alltime Min and alltime maximum temperatures and then there's a darker bar that runs through the middle and that's your normal range so that's one standard deviation up or above or your or your uh your average temperatures throughout that for that time of year if you like then down the bottom you've also got this cumulative rainfall so you've got two charts here sort of stacked on top of each other uh you can see there's some um different numbers and things like that it's uh it's broken up by months uh it goes from -20 to 110° F uh and it's great visualization this this is the type of data visualization we want to build in the world of data visualization it's really really strong in terms of its data density it tells a really great story because you can see the um the the the macro story of how the temperature rises and Falls throughout the year and then you can see the micro story of each day and whether the day was somewhere near the all-time high or was it uh low or you know lower than average for that day and so there's a there's a lot of different sort of uh pieces of information you can glean from a single visualization that makes it a really strong data visualization when you're faced with this type of visualization though like I couldn't write a single chaty PT prompt or or prompting anything really that would allow me to build this in a single go right it's too complicated I I'd have</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/qtXONibuDY8?t=563" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">9:23</a> to I'd have to really think about it and get right and even when we you know when we complet this process and we asked chubbt to generate a prompt it generated most of it but it didn't quite get there right so what do you do when you're faced with a a situation where you're trying to build something that's too complex for a single prompt and I think most Things fall into this category in my opinion there's not too many things and I think a lot of prompt engineering is is is focused on how do we craft the perfect prompt and we have to craft a perfect system prompt we have to craft this one perfect prompt that's going to get this perfect output each time I think that's the wrong way to think about prompting I think the right way to think about prompting is to say that well you can use multiple prompts to get to your outcome right and that's I think you know most people you know it's common sense you kind of use multiple prompts to get to to the place where you want to be so I was faced with this and a and a friend of mine said I'll bet you a beer you can't get chat GPT to build this and I took that as a challenge so this is what I know a lot of bad prompts is better than one perfect prompt and I think we need to embrace a concept of iterative development to be able to achieve this now let's talk a little bit about iterative development because this is not a New Concept uh there's a really great quote</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/qtXONibuDY8?t=655" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">10:55</a> from John Gul uh from a book called the systems Bible it's a b it's a story it's a not a story it's a it's a book about systems and really it talks about how systems are constantly trying to fail on you right there's all these things trying to make things fail and one of the things that John Gul found was that a complex system that works is invariably found to have evolved from a simple system that worked so this is at the heart of our kind of iterative development idea right is that we need to build something very simple that works if if we want to build something complicated start with something simple the inverse Pro proposition is also true that means if you try to design something complex from scratch if you try to write a perfect prompt from scratch it won't work and you can't make it work because there's too much complexity in your end result right and so I think you need to move away from this idea of trying to craft these singular uh perfect prompts and move towards this kind of agile development uh process uh iterative development has been around for a long time you've heard that me just say the word agile agile is an iterative development uh process for software development right we we talk about iterative development in almost everything there's this funny old kind of relationship between agility or agile or iterative development and originality right that I've you know I think about this a lot where if you're trying to build something extremely original need</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/qtXONibuDY8?t=749" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">12:29</a> to be more iterative right and typically a lot of the stuff that we're building using these these large language models and using prompt engineering is a completely new and original thing it's not necessarily something that's been defined before because we're not really going to be using a promp a large language model for that so let's let me let me kind of ram home this uh this idea to you right so if you're building a house it's a pretty unoriginal thing to build thousands and thousands of Millions and millions probably of houses get built every year right and so the way to build a house is relatively well defined it's not a particularly original thing to do that means you can use a pretty kind of un agile way of developing we call this waterfall type development where you just say okay I'm going to do step a and step B and step C and step D and then we're going to have a house at the end of it you wouldn't use a really uh agile way of building a house an agile way to build a house would be say let's build a wall over here oh I don't really like the wall there let's take the wall down and put put it up over here oh now I like the wall here let's build the second wall and let's build the third wall it doesn't really make sense to build a house that way right and so for these low originality well-defined kind of activities you don't necessarily need an iterative kind of approach if you're a comedian and you are trying to build a comedy set and for those of you who are familiar with the likes of say Bill Burr and these other</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/qtXONibuDY8?t=842" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">14:02</a> comedians they go on these long tours of uh of various uh of various venues to work on their comedy set right and they do hundreds and hundreds and hundreds of iterations of the set before they take it to do their Netflix special or whatever it is so you've got these comedians they take a very agile approach to things because they need to basically come up something with something completely original it's incredibly difficult because it's really hard to make people laugh on it at any given time and so you need to go through these hundreds of iterations in order to get to a point where you've got an hour's worth of Comedy that's available to you to use for your set right so so they're almost on the opposite end of the spectrum when it comes to this kind of originality and and Agility kind of curve now if you are in the if you have an unoriginal thing so you say you want to try and build a house and then you try and build it in an agile way like I said before you build a wall and then move the wall and then move the wall again you're kind of wasting money right so that's kind of in the waste of money Zone if you if you if you're not original enough conversely if you're highly original uh having a highly original thing that you're trying to build and you don't you're not agile enough or you don't use an iterative development process you end up in this never finish Zone because the thing changes more quickly than the project can kind of catch up and you see this</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/qtXONibuDY8?t=934" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">15:34</a> happen with people when they try to do software development using waterfall methodology and changes are constantly happening and you just never get to the uh never get to the finish line and so you end up in this never finished zone so there's a bit of a fine balance between this originality and Agility kind of uh uh kind of concept so what we can learn from this is if we have a very clear goal we we're going to have fewer iterations right or we were going to require few fewer iterations so I'm kind of Lucky in this space that this data visualization is already well defined for me right I don't need to uh think about how the thing's going to look I can just copy what I'm doing here already so just that's something to keep in mind when you're doing these types of things the clearer you have in terms of design or a goal the uh the easier it's going to be and the less considerations you're potentially going to have to go through because you're going to have a much easier idea now one of the things particularly when you're interacting with something like chat GPT or a large language model is it's going to go off on tangents by itself right you have to be very clear about what you want to for the the next pie small piece of outcome to happen I think this is why this is the best way to work with these models is because if you try to give it a very large piece of work it's going to potentially go off in a few different directions and if you try and do that over and over again it's going to there's too many possibilities for it to kind of drift away and even just working on the with the tool today I was trying to get it to build some data</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/qtXONibuDY8?t=1026" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">17:06</a> visualizations and I was just giving it too much uh too much to do in one go and it was trying one way and then it's trying a different way and it's trying a different way and I had to come down pair it back to a simple single prompt that um that would work and we'll talk a little bit about that more and I'll give you an example so once we have our clear then we want to make sure that all of the aspects of that goal are ready to go we can call this kind of drafting kind of phase right so this is a standard visualization in powerbi you can see it doesn't look anywhere near like what I want it to look like but at least it works the thing about this data visualization is that it's a simple line chart and I can see that my lines are in the right spot using this you can see that I'm in I'm in Australia so this it sweeps down instead of sweeping upwards like it does in America so we sweep down through the middle of the Year get gets colder through the middle of the year and then hotter at the ends of the year you can see that my high and my low which are the light pink and the light blue lines are above my dark red and dark blue lines which are my Min and Max for that individual day so the the the data generally looks correct which is what we want to ensure that we do before we embark on trying to build something using a large language model we want to make sure that all of the inputs to this are going to be look good and and are correct the last thing you want to do is confuse two things particularly in the world of data visualization where there's a lot of things that can go wrong with the data you can have data quality issues you can have missing values you can have all sorts of strange</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/qtXONibuDY8?t=1119" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">18:39</a> things can happen with the data and so we want to make sure that our data is correct this translates to pretty much everything that you're doing anything that you're doing if you're writing a a movie script or whatever you want to have a clear idea of kind of what you're doing going in and making sure all those inputs are there're ready to go rather than trying to invent too much on the Fly the less you can do the better anyway because you're going to go down less rabbit holes and so like I said we want to start simple and we want to make sure that we can build this thing iteratively and when I say start simple so in the world of data visualization if we look at this this visualization it's it's a vers the top version of the top part of the visualization is essentially a bar chart it's not the same is a reg it's actually a what we call a column chart in the powerbi world where a bar chart runs horizontally and a column chart runs vertically so a column chart these th each one of those kind of uh uh days is actually a column that goes from high to low and you can actually see the the uh the The Legend here in the middle of the uh in the middle of the chart showing you that so each bar is a column or each column is an individual column so we want to create basically a column chart now it's got a Min and a Max and it's got these different layers we need to work that out but let's so the way that we started was just to build a basic column chart so that's what we did so here I just created a a very</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/qtXONibuDY8?t=1213" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">20:13</a> basic column chart on the left hand side I've just got the my Vaga light code on the right hand side uh you can see a basic column chart and I use the maximum temperature as my basic column and it's kind of sweeping down how I would expect it to do and if you could see the whole column which the whole chart there you can see it sweeps back up again at the end of the year so I've got this piece of code that basically works right it's a start it starts and it works there's no errors there's no issues I'm ready to begin kind of iterating now on my code so I start with a very simple working system and then it's really just a matter of doing Simple iterative prompts now I'm pretty irreverent with chat GPT when I talked to it uh I said nice one you're the best here's some Vaga light code now what I said there was to begin this was I said do you know Vega light are you familiar with the with the uh I didn't know whether chat GPD would know it or not and he said yeah yeah I know Vega light and here is the thing and I'm familiar with the syntax and I can help you and I was like nice one you're the best here's some Vega light code I needed to be a column chart not a bar chart can you change it so that was the first thing it started off as a bar chart that ran horizontally and it turned it into a column chart my output was what I got down the bottom and you can see I got a basic column chart that's perfect a simple system and it completely worked so then we needed to move to the next step so my next step I was like well I've got a column chart now that moves that has all my Max values I want to get my Min values now so I want it to be the Min uh being the the lower bounds of the column and the</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/qtXONibuDY8?t=1306" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">21:46</a> max being the higher bounds and I said something to that effect I said awesome that works except we need to change the date to a temporal type on the xais there was a problem with the date and we need to make the column have a Min and max value the Min temperature measure will set the lower bounds of the column and the max temp will set the upper bounds can you do this right so I gave it another very simple kind of uh instruction and I use the output from the previous pomp so I copy and paste the code into the prompt potentially each time if I feel like it's going to forget now one of the things you have to be careful of is that you know chbt only has a certain amount of memory it's going to lose context after after a certain number of prompts particularly if it's generating a reasonable amount of code there's only so far back it can go so you may need to reset the uh reset the the model every now and then and often what I will do is if I feel like I've gone in the wrong direction I will copy and paste that code out of the chat completely I'll start a whole new chat give it a whole new set of context okay we're up to here and this is what we're doing and here's here's the current code and then start again the reason why I do that is is I do feel like it will go down if it goes down a path it will that that that wrong turn will be included in the history and it will always kind of remember that now you can kind of say to it hey forget the last thing you did do you want to you know or maybe can you take the thing from two things you know two prompts ago you don't really want to get into that space so if that does</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/qtXONibuDY8?t=1399" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">23:19</a> happen you feel like it's taken a turn in a direction that you're not happy with or it doesn't it's not going to work you will need to potentially completely restart and reset things and uh if you're in the in the business of Building Solutions in the prompting world and we'll talk maybe a little bit more about you know what I think the implications of that are then you'll need to consider that too is it how do you completely wipe the Slate clean and then start again all right so we got the output that we were expecting we got a Min and a max value in a column chart so this is fantastic so we're using the output from the previous prompt to feed this prompt so then yet another one that works great thanks you rule uh we're going to add a layer that is the average as a line over the top of the column chart the measure is called the alltime average so I had a measure for alltime average basically the way that denb works is it has this data set of values and you you feed it in the values that you want um and so it put this red line over the top it chose the color red I didn't choose the color but I didn't end up using this alltime average value but I did want to see if I could generate the line that showed the all-time average value um and then we did some extra bits and pieces to to fix that up so that worked well as well like I said I've got a little note here chat GPT will sometimes forget some context after a few prompts so it's a good idea to either remind it or restart your chat periodically um and keeping that kind of idea and obviously you know as new versions of these large language models</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/qtXONibuDY8?t=1492" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">24:52</a> come out different models will have different capabilities and capacities uh this will become less and less of a problem hopefully I still think though that going down the rabbit hole thing is going to be a problem for a while because I can't see you being able to ex maybe you'll be able to delete prompts out of History to remove it from the context maybe something like like that will help uh with that uh but essentially we you can see we're iterating iterating getting slightly more towards where we wanted to go so then the next next prompt I said was nice work you're really great I'm I'm always polite we like we like to add another column that represents the alltime high and the alltime low this is the in a lighter color and it sits underneath the main column measure for all time for alltime high the measure for the alltime high is alltime Max and the measure for the alltime low is alltime min now that was probably I would say that's about the limit of things you want to give it in a single prompt so this is what I'm talking about a large number of small simple prompts is going to be more effective than trying to write it all in a single super complex every solve everything at once prompt there's maybe three instructions there I'm adding another column this light gray column that's appeared in the bottom area that shows alltime high and low I told her it's going to be a lighter color I told it's going to sit back so that means it's going to sit underneath the other one so there's a layering kind of aspect to this data visualization stuff so it has to be on a different layer and here's the two measure names and I feel like that's</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/qtXONibuDY8?t=1585" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">26:25</a> probably the maximum number of things you kind of want to give it at any given time if you don't want it to potentially kind of rearrange things another thing that can happen is that it can um it'll it'll it'll summarize code and it'll do things in a way that um to make you know to save tokens and to make life easy for itself if you give it a large chunk of code one of the benefits of this Vaga light code it's relatively small snippet of code each time there's only maybe sort of less 40 or 50 lines in each in each snippet so uh chat GPT can comfortably hold that in the time uh that it that it has now if you if you have a situation where you've got a very large snippet of code then you'll need to potentially only give it Snippets of that code so that means you are responsible for understanding the way that those two pieces interact with each other and all that kind of stuff as well so obviously this is another capacity issue that potentially will get better with time but you do need to be careful about how much you're giving it at any given time so small Snippets and do small iterations is going to be give you the best results from what I've discovered so far anyway in terms of my uh in terms of my working with this tool and then you just keep doing that over and over again I'm not going to bore you with every single prompt there's actually a video and I'll give you the link at the end of the presentation to me on YouTube building this data visualization from</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/qtXONibuDY8?t=1678" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">27:58</a> end to end it goes there's three 1our sessions we we do it in um and you can see every single prompt that I do to make it but in the end when humans and AI work together anything is possible so we'll skip ahead and we ended up with a data visualization that looks like this right so we we solved a whole bunch of issues on the way through to to get to this point and like I said there's no way I could have written a single prompt to give you this data visualization and we tried we told chat hey can you give me a prompt that um that would write this and it and and it it spat something out but it's never going it didn't give it the and then we copied that prompt and pasted it back into jgpt but we didn't get the same outcome and that is just because it's just there's just too much going on here uh you can see we've got that you know I've added this interactivity so you can see what it looks like when it's animated but when you select different years uh we've got three charts now at actually on the on the final visualization we've got these white lines running through the chart we've got these horizontal um dark gray lines showing us the months we've got this total rainfall chart in the middle here that where rain comes down from the roof of the chart with little raindrops on the end of the on the end of the bars there's a cumulative rainfall graph that looks like the original so you can see that a whole lot of stuff now this only took if you had have asked me at the beginning of this uh I didn't know if it was possible or not when I first started this and if you had have asked me at the</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/qtXONibuDY8?t=1771" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">29:31</a> beginning whether uh how long it would take for someone to write to build this kind of as a custom visual you'd expect a quote for a week maybe two weeks to build something like this so for chpt to be able to generate the code required for this in only 3 hours is unbelievably good so that's a really great outcome um since experimenting with this in the mean in in in in the meantime there's been I've had a couple of failures where I've tried to build something that hasn't quite worked and I've had some really good successes again as well so it's not going to be absolutely perfect every time and you know you're going to you're going to run into similarly even when you're just building prompt engineering just for regular uh for regular work you're going to some prompts are really good and they work really easily some prompts are going to be a little bit more difficult um I think that's true here as well that also comes down to how much knowledge you have around the tool now I didn't know anything about Vega light and I didn't know anything about denb or the way that the uh that Json specification I know what I'm talking about when it comes to data Vis visualization I knew what I wanted but I didn't know the syntax of the language which made it a really good although I am to be fair I am familiar with a lot of programming language so I know a lot of kind of programming kind of fundamentals so I think that put me in a good place to be somebody to experiment in this way with this particular language I think there's a certain amount of Base knowledge you need to be able to achieve this type of stuff but it's you don't</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/qtXONibuDY8?t=1863" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">31:03</a> need to go in with having really strong syntactical uh knowledge of the specific language that you're talking about you just need to know the fundamentals I think around these types of things uh some quick tips and tricks about what I discovered while I'm using chatab BT uh the models built on human conversation and if you're polite you get better outcomes there was actually something released from Microsoft just recently where they said um this is true right so that if you have a if you've got a good vibe it's all about the Vibes with the model uh and look I think it's more fun if you do it this way as well and you saw the way that I kind of speak to the to the model with my prompts I'm pretty irreverent um you don't have to spell anything right I love that you just you know write it in and and it'll figure out what you mean most of the time um and if it doesn't it'll probably ask so uh I think I think being FL being friendly and make it fun that's the best way to interact with these language models it's trained on human interaction why not make it a fun interaction uh starting simple like we have you know that's kind of the point of this start with a basic working output and iterate and build complexity into that as you go you will go down the wrong path and if you watch the full video you'll be able to see me I go in the wrong direction a few times uh but we bring it back you know we bring it back and uh and then we start again and and we we get there in the end uh and it doesn't take very long to to set right the great thing about this whole idea and one of the tips here is document your iterations right the fact that you've got this prompt history means that you've got all of the um all</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/qtXONibuDY8?t=1957" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">32:37</a> of the history of the code that you had in the past so you can always go back and pick up the code as you went or if you're using good kind of code based uh uh Version Control Systems like git then that's obviously relatively straightforward as well uh keep your uh keep your mind focused on the end goal always is important uh maintain Clarity and Effectiveness you it is important because it will that there's that rabbit hole effect that tends to happen when you're dealing with things particularly when you're doing things iteratively you you will find yourself straying off into strange places and you need to stay focused on the main goal what are you actually trying to achieve try and iterate towards that rather than trying to iterate towards everything uh and then utilize feedback so you know in this case it was mostly just me I actually did this in front of with a with the community so it's part of the kind of powerbi community we have a session every Friday and um the community were there and they were providing feedback as well about what they thought how they thought things should go uh utilize if you if you're building anything you should always utilize uh end user feedback and analytics as much as possible so do what you can to get it in front of people and ask them how you think you should change it it's much easier to change things iteratively like that with simple user feedback and if you're going for user feedback one tip I'll give you is that you should be specific about the type of feedback that you need right so ensure that you say well what do you think of the color of this not what do you think of this chart or visualization or what do you think of this game or what do you think of this</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/qtXONibuDY8?t=2049" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">34:09</a> software I'm building you know be specific about the type of feedback you need um it's uh it will make a huge difference so that's it hopefully you enjoyed this session on building complex data visualizations using chat GPT uh if you've got any questions then do feel free to hit me up on LinkedIn I am probably in the Discord answering questions right now um hopefully I manage hopefully it's not at a time where I'm in the middle of the night or anything like that uh it's great to see you all thank you so much for coming to my session um if you want to catch up with me then feel free to ping me um I'm more than happy to have a chat particularly about anything to do with prompt engineering I think it's a really great area uh really interesting area to work in and I look forward to hopefully seeing some of the other sessions in the in this uh in this uh conference and also seeing what you guys are doing out there in the in the world and and hopefully uh you can share that with me so thank you very much and yeah we'll see you next time cheers bye</p></div></details>
+</div><!--//card-->
+          <div class="card-footer text-muted">
+          </div>
+        </div><!--//card-->
+      </div><!--//col--> 
+
+    </div><!--//row-->
+  <div class="text-center mt-4 mb-2">
+    <a class="btn btn-secondary btn-lg" href="./">Full lineup and tickets</a>
+  </div>
+  </div><!--//container-->
+
+</section><!--//speakers-section-->
+
+
+
+<section id="sponsors-section" class="sponsors-section section">
+  <div class="container">
+    <h3 class="section-heading text-center mb-3">Sponsors &amp; Partners</h3>
+    <div class="section-intro text-center single-col-max mx-auto mb-5">Want to become a sponsor? Get in touch!</div>
+    <div class="row logos justify-content-center">
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://arato.ai/" target="_blank"><img src="../sponsors/arato.png" style="--trim:33%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.comet.com/" target="_blank"><img src="../sponsors/comet.png" style="--trim:31%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.skool.com/ai-productivity-hub/about" target="_blank"><img src="../sponsors/aiproductivityhub.png" style="--trim:27%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.prompthub.us/" target="_blank"><img src="../sponsors/prompt-hub.png" style="--trim:39%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://packtpub.com/" target="_blank"><img src="../sponsors/packt.png" style="--trim:38%" alt=""></a></div>
+      
+    </div><!--//row-->
+    <div class="sponsors-cta text-center pt-5"><a class="btn-primary btn btn-lg" href="mailto:hello@promptengineering.rocks">Become A Sponsor</a></div>
+  </div><!--//container-->
+</section><!--//sponsors-section-->
+
+
+
+
+
+
+
+<footer class="footer py-5 theme-bg-primary">
+    <div class="container text-center">
+
+        <ul class="social-list list-inline mb-4">
+            <li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+            <li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+        </ul>
+
+    </div><!--//container-->
+</footer>
+
+
+<!-- Javascript -->
+<script src="/assets/plugins/popper.min.js"></script>
+<script src="/assets/plugins/bootstrap/js/bootstrap.bundle.js"></script>
+<script src="/assets/plugins/smoothscroll.min.js"></script>
+<script src="/assets/plugins/gumshoe/gumshoe.polyfills.min.js"></script>
+<script src="/assets/js/main.js"></script>
+
+</body>
+</html>

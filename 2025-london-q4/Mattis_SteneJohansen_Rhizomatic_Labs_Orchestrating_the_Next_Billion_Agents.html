@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Mattis Stene-Johansen: Orchestrating the Next Billion Agents | Prompt Engineering Conference London 2025 Q4</title>
+	<link rel="canonical" href="https://promptengineering.rocks/2025-london-q4/Mattis_SteneJohansen_Rhizomatic_Labs_Orchestrating_the_Next_Billion_Agents">
+	<!-- link previews: _build/og_images.py -->
+	<meta property="og:title" content="Mattis Stene-Johansen: Orchestrating the Next Billion Agents | Prompt Engineering Conference London">
+	<meta property="og:description" content="Prompt engineering has taken us far, but it’s reaching its limits. Current AI systems are fragile: prompts are brittle, agents are isolated, and orchestration often collapses into spaghetti glue...">
+	<meta property="og:type" content="article">
+	<meta property="og:url" content="https://promptengineering.rocks/2025-london-q4/Mattis_SteneJohansen_Rhizomatic_Labs_Orchestrating_the_Next_Billion_Agents">
+	<meta property="og:site_name" content="Prompt Engineering Conference">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:image" content="https://promptengineering.rocks/og/32032473759f45f9.jpg">
+	<meta property="og:image:secure_url" content="https://promptengineering.rocks/og/32032473759f45f9.jpg">
+	<meta property="og:image:type" content="image/jpeg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="675">
+	<meta property="og:image:alt" content="Mattis Stene-Johansen: Orchestrating the Next Billion Agents | Prompt Engineering Conference London">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:site" content="@PromptEngConf">
+	<meta name="twitter:creator" content="@PromptEngConf">
+	<meta name="twitter:title" content="Mattis Stene-Johansen: Orchestrating the Next Billion Agents | Prompt Engineering Conference London">
+	<meta name="twitter:description" content="Prompt engineering has taken us far, but it’s reaching its limits. Current AI systems are fragile: prompts are brittle, agents are isolated, and orchestration often collapses into spaghetti glue...">
+	<meta name="twitter:image" content="https://promptengineering.rocks/og/32032473759f45f9.jpg">
+	<meta name="twitter:image:alt" content="Mattis Stene-Johansen: Orchestrating the Next Billion Agents | Prompt Engineering Conference London">
+
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Prompt engineering has taken us far, but it’s reaching its limits. Current AI systems are fragile: prompts are brittle, agents are isolated, and orchestration often collapses into spaghetti glue...">
+
+	<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=6c076a468c">
+	<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png?v=6cfbabe03d">
+	<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=e531c130f6">
+	<link rel="manifest" href="./assets/site.webmanifest?v=7dcecc9c23">
+
+	<!-- Google Font -->
+	<link rel="stylesheet" href="/assets/css/fonts.css?v=ac4f21e544">
+
+	<!-- FontAwesome JS-->
+	<link rel="stylesheet" href="/assets/css/icons.css?v=25ca3d318d">
+
+	<!-- Theme CSS -->
+	<link id="theme-style" rel="stylesheet" href="/assets/css/theme.css?v=fe79d8a2eb">
+
+
+
+
+
+<script>/* analytics load after the page is shown (venue wifi) */function _later(f){addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(f)})}</script>
+<!-- Twitter conversion tracking base code -->
+<script>
+	!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+	},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+	a=t.getElementsByTagName(n)[0],_later(function(){a.parentNode.insertBefore(u,a)}))}(window,document,'script');
+	twq('config','');
+	</script>
+	<!-- End Twitter conversion tracking base code -->
+	<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "VideoObject",
+ "name": "Orchestrating the Next Billion Agents",
+ "description": "Prompt engineering has taken us far, but it’s reaching its limits. Current AI systems are fragile: prompts are brittle, agents are isolated, and orchestration often collapses into spaghetti glue code. To unlock the next leap, we need to move beyond tricks and hacks and start thinking in systems. This talk explores a graph-native approach to reasoning and orchestration: - Knowledge Hypergraphs as context engines that capture relations, causality, and logic — the missing symbolic backbone for LLMs. - A layered reasoning model that navigates from atomic concepts through compositional reasoning, contextual integration, meta-reasoning, and finally external knowledge integration. - Graph-native multi-agent orchestration, where agents collaborate using strategies that mirror real-world organizations: sequential pipelines, hierarchical teams, debates, juries, and emergent coordination. - Agentic governance policies that provide enterprises with what they actually need: compliance, auditability, and trust. Instead of chaining prompts, we get composable reasoning: agents dynamically choosing strategies, grounding their outputs in knowledge graphs, and collaborating under policy-driven rules. The talk closes with a glimpse into how these ideas are being implemented in practice. I am actively building OneSys, an open-core AI operating system that embodies this architecture: the hidden conductor for the next billion AI agents.",
+ "thumbnailUrl": [
+  "https://promptengineering.rocks/2025-london-q4/teasers/Mattis%20Stene-Johansen.png",
+  "https://i.ytimg.com/vi/Z_QjyI5eIpw/hqdefault.jpg"
+ ],
+ "embedUrl": "https://www.youtube.com/embed/Z_QjyI5eIpw",
+ "url": "https://promptengineering.rocks/2025-london-q4/Mattis_SteneJohansen_Rhizomatic_Labs_Orchestrating_the_Next_Billion_Agents.html",
+ "inLanguage": "en",
+ "publisher": {
+  "@type": "Organization",
+  "name": "Prompt Engineering Conference",
+  "url": "https://promptengineering.rocks/"
+ },
+ "uploadDate": "2025-11-20T09:00:00+01:00",
+ "recordedAt": {
+  "@type": "Event",
+  "@id": "https://promptengineering.rocks/2025-london-q4/#event",
+  "name": "Prompt Engineering Conference London 2025 Q4",
+  "url": "https://promptengineering.rocks/2025-london-q4/",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Everyman Canary Wharf",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "London",
+    "streetAddress": "Crossrail Place, Canary Wharf, Level -2, E14 5AR, London, UK",
+    "addressCountry": "UK"
+   }
+  },
+  "startDate": "2025-10-16T09:00:00+01:00",
+  "endDate": "2025-10-16"
+ },
+ "author": [
+  {
+   "@type": "Person",
+   "name": "Mattis Stene-Johansen",
+   "worksFor": {
+    "@type": "Organization",
+    "name": "Rhizomatic Labs"
+   },
+   "sameAs": "https://www.linkedin.com/in/stene-johansen/"
+  }
+ ],
+ "keywords": [
+  "Prompt Engineering Conference",
+  "Prompt Engineering Conference London 2025 Q4"
+ ],
+ "transcript": "Thank you everyone. This is the first time I'm attending a tech conference as a speaker. Please don't be too hard on me. But yeah, let's go. In May of this year, Mark Zuckerberg, as we all know, he talked about AI agents. And he said he thinks that there's going to be more AI agents than people in the world. that every person, every street corner shop, that every business will work, play and live life with at least one AI agent. Most of us here will probably have loads of agents doing stuff for us, especially in business. But given how we build these AI systems today, this raises a lot of challenges. And my name is Mattis and for the past two years, I've been hacking on this challenge every single day almost. I'm a humble but dedicated 22-year-old tech geek from Norway. I'm by no means an AI expert, but I love designing systems. So, today I'll talk about multi- aent systems. And we're going to start off with some ground work covering prompt engineering and AI agents, some basic stuff to get us started. And then I'll talk about multi- aent systems, how we can model them, what are their requirements, and I'll talk about how we can use graphs and graph theory for orchestration, knowledge management, and reasoning and planning. Yeah. All right. Prompt engineering is great. We all love it. That's why we're here. But is it enough? Is it enough for building these agents, this amazing future we want? I don't think so. So prompt engineering has taken us far, but it's hitting its limits. Prompts are delicate. They're often hardcoded. Many AI products today, they dry freeze their prompts and then never touch them again. And we can add roleplaying techniques, tweak with temperature, we can do chain of thoughts, but results are still brittle. They're breakable. They're unreliable. And the most users aren't really aware of the best practices for writing good prompts. They're lazy usually. Would you call this an agent? I wouldn't. This is a basic LLM call. But context engineering helps. Good context engineering is all about finding the smallest possible set of high high single tokens so you get the the results you want at runtime or or not. it effectively curates the memory or the context window of each language model to get the results you want. So it helps but it's important to remember that context windows are a finite resource and we you can't hand agent or an LLM the entire internet and be expected to answer reliably. So thoughtful context engineering is essential for building good agents and yes we need all so we need high quality retrieval and summarization using vector databases and rag I think a lot of people have heard about that and it's important to really understand that context is a finite resource you the LLMs have an attention budget if you want so instead of asking ourselves how can we write the perfect prompt how can we manage context the best possible way. We should ask ourselves what can we build today? What systems can we build around the models that improve and scales as the underlying foundation models improve and scale? Sam Alman talked about this a couple of months ago at Y Combinator that the best products AI products should be building products that are or systems that become better as the underlying language models get better. And most AI products today doesn't do that. And it all starts with solid foundations in systems. So I want to just quickly ground us on what an agent is because there's a lot of lots of different definitions and and viewpoints and how what an agent is. The OpenAI agent kit or agent builder is just a workflow builder. So what's an agent? It's an evolution from LLMs. is a packaged LLM giving them the ability to plan, use tools and reason about its surroundings. And I like to think about this agent loop where you give the agent a mission goal and it scans the scene, its surroundings. What tools do I have available? What data or knowledge sources do I have? And it starts reflecting and thinking through, planning ahead before it executes and taking action. And finally, it learns from it the results of the tools it uses or the knowledge it retrieves and it can improve itself. And this happens autonomously. An agent should be autonomous. So let's start with a simple LLM call. We extend it with limited context. Yeah. A context window and some tool use. The agent goes out, uses their tools, and then you get the simple agent with the context adding memory, short-term and long-term memory with the context window and maybe a cache orization history as the short-term memory of the agent and the vector databases, the knowledge stores as more permanent storage solutions. And Antonio Gully is an distinguished engineer at Google. He just published a book called agentic design patterns. I encourage you all to check it out. It's available online as well. And he talks in chapter one about the levels of agent complexity. And at level zero is the core reasoning engine. It's a plain LLM acting as a reasoning core. It doesn't have any tools, no memory or a awareness of current events, just the pre-trained data it's trained on. And then you get the level one the connected problem solver where you connect LLM with tools like with using MCP or similar and it becomes an agent. It can search query APIs combine results and solve real world problems. At level two, you get the strategic problem solver where it actually plans multi-step workflows, planning ahead of time, and it can engineer its own context as it continues to evolve on the task. It can learn feedback, refining prompts, and improve performance over time. Finally, you get the rise of collaborative multi- aent systems. And this is multiple agents, multiple or specialized agents working together to and they collaborate like teams in an organization each handling distinct tasks. But how do you how do you reach this collective or collaborative multi- aent system this stage? What's collaboration? First of all, you can think of multi- aent systems as teams in a in an organization at the base. You need uh coordination making sure the train runs on time, tasks don't collide and dependencies are satisfied. And then you need the cooperation where agents with different goals are negotiating, sharing things with each other and adapting. At the top you'll get collaboration where multiple agents are working together to generate outcomes none could achieve alone. And through autonomy I would argue autonomy isn't just this magical concept we need to get to. It's I think it's something that emerges when you have the right foundations in place. You need the agents need to perceive their environment understand through structured context and memory. They need to reason and plan and reflect. They need to act and execute tasks. They need to remember. They need to collaborate. And most importantly, self-govern. The thing with autonomy is you don't you want to minimize the human interventions and complete autonomy isn't necessarily the goal in itself, but it's part of it. Our current building blocks for building agents. You need data sources. It's a foundation. and yeah foundation models the LLMs the actual models you need to use and databases context prompts we're all familiar with this I assume enterprises has have enterprise policies and data governance rules they need to follow and we have communication protocols the internet HTTP UDP TCP and tools and APIs and can graph theory help us achieve this multi-agent state I believe so and I'll spend the rest of my talk explaining why we'll cover planning and reasoning, knowledge basis, knowledge retrieval and orchestration. So why graphs? For those not familiar with graph theory, this is a graph. It's nodes connected with through edges. This is a directed graph. And graphs are an ideal substrate to represent multi- aent systems. Graphs can represent states in a task. Knowledge nodes can be tasks or agents. Edges can represent the relations, the dependencies or communications between agents and tasks etc. Graph algorithms let us compute centrality, detect communities and manage dynamic dependencies. And using graphs for state means we can reliably track tasks and a agent relationships. Using graphs for knowledge means we can encode facts and their relations. Using graphs for orchestration means we can model pipelines, hierarchies, emerge and collaboration patterns as subgraphs. I'll get to what all this means now. So are I hope many of you are familiar with uh chain of thought reasoning in models. That's the left left hand side here. do can model the thoughts of the LLM as a chain and then came along tree of thoughts. We have a tree structure and this paper here outlines this thoughts on graph relationship. I find it really interesting that you can the thing is instead of yeah it sources through the solution graphs for tool usage before the runtime. Um yeah knowledge graphs most of us are also familiar with retrieval augmented generation looks something like this. You take the prompt you embed it query a vector database and you take the top k chunks from the database into the prompt send it to the llm and receive an output. This works fine, but standard rag uses it carves the documents up into text chunks. And while this works, it's like trying to understand a complex machine by looking at parts of or photos of the parts of the machine alone in isolation instead of how they fit and work together. So this has its limits. We can do better. We can map knowledge or information from documents from data sources as graphs using graph rag. Graph rag. Yeah. Representing knowledge as graphs where entities like Inception the movie and Christopher Nolan the person are connected by an edge directed by you. You capture a lot more context and intent and relations structure in this way. And you can query just like querying a vector database. You can query a knowledge graph and get relations and more complex dynamics in the knowledge your knowledge base. But the catch is that most real world knowledge information isn't often these binary relations these neat relations between comp or entities. It's often more nuanced than that. So even this has its limits. Later on hyper graph was in introduced to fix this. And hyperraphs are simply graphs where edges the connections themselves can connect to any num number of nodes instead of only two in normal graphs. An example is that for example the sentence Alice gives a book to Bob on Tuesday. Hyperraphs will capture the multi-entity fact that can't be represented cleanly pair as pair-wise relationships. In a traditional non-n knowledge graph, this would be split into several binary triplets. Alice gave Bob a book to Bob event on date on Tuesday. But that fragments the meaning. It loses all the fact that all four elements belong to the same event. A hyperraph captures this as a single hyper edge connecting the entities. If you're more interested in this is a great paper and all the sources will be linked to on my presentation. You can check it out. Multi-agent orchestration. What is all this about? Modeling multi- aent systems as graphs enables us to visualize dependencies nodes or a agents and their interactions between each other can be analyzed for bottlenecks and inefficiencies. You can perform mathematical analysis on these graphs just like you would with normal graphs in informatics or mathematics. use these ma mathematical tools to ensure scalability, robustness and efficiency. And you also get controllability that for example Alice will manages Bob and manages Charlie. If Charlie fails, Alice will still be able to communicate with Bob and the task will continue on. And you can reduce redundancy. the likelihood that two agents will work on the same task or gate with each other won't happen as much in graph networks. So let's take this agent loop as well now and make some graphs. The simple agent loop can be represented as a directed asyclic graph with no cycles in the graph. It's just straight straight on. You could add some loops can make the agent think try to call a tool. It fails. All right, we need to think again. Try another time. You can add more agents. This is an example. Frank Fin Finance maybe your financial agent overlooking all your financial data has access to some financial tools. And Sarah sales could be a sales agent with your marketing team or your sales team and they can work together in parallel. for example, simply doing tasks based on the same prompt. They have different roles and perform the tasks or they could collaborate. And I want to stop. I want to use just give a shout out to Langraph because that's awesome. Instead of using just chains, you can do model graphs. And I encourage everyone to check out Langraph as well. But all right, Frank Finance and Sarah Sales are working together, communicating and giving you a result. We could do even more advanced examples. A triple agent three round debate. They are given a prompt. The agents communicate and debate amongst each other for three rounds and it they send their results of the debate to an aggregator or a judge. The judge is the debate. Who's the winner? Who's the loser? what arguments are faulty, what what good points came out of it. This is another paper which showcases some good use cases as this LLM as a judge kind of thing. The aggregator here is a judge judging judging the debate as a simple three round three triple agent example. You could do dual agent collaboration with shared memory where they share a knowledge graph or a shared I like to call this the whiteboard. As they work together, they write their write data to the same database. Pretty much you could do an hierarchy with even more agents, a planning planner agent with three under three sub aents and then an aggregator which aggregates the results and passes the output. You could add some knowledge graphs here in which this could be the global whiteboard kind of knowledge graph and each agent could overlook oversee sub parts of the graph. Now, this is really interesting. Emergent orchestration. Instead of setting up the poker table and deciding what variant of poker you want to play, you could let the agents decide like task definition. What is the main goal of the given a task? What's the main goal? How can we split the task into several subtasks most efficiently amongst each other or amongst the agents? The agents themselves can set up a team. If you have a 20 agents on your servers, not everyone needs to be available for every task every time. You could spin up a team of four of them, etc. And what are their roles? Yeah. And orchestration patterns, who works for whom? What should the authority hierarchy look like? Should there be a leader? Should there be consensus? Should there be anarchy? I don't know. And the communication strategy. Should you ping every agent all the time or should Yeah. Should there be a rule to the communication between the agents? And a really interesting example of this emergent orchestration in was covered in a research paper called agent verse where you give it a goal or first of all it's based on a simulation in Minecraft actually. You give the agents the ability to play Minecraft and you give them a goal. They each have yeah different roles an architect, designer, engineer, worker, etc. And then you let them play. You give them a goal. Build a house and you give them give a representation of what a successful outcome should look like. And they it's split into four stages. The first is the expert recruitment stage where you determine and adjust the agents groups composition based on the ongoing problem solving progression. And then you have the collaborative decision making stage where the agents engage the selected agents in joint discussions to deise problem solving strategies. And then the action execution stage where agents go out and do stuff based on the plan they made in the last round. And then the evaluation stage is the new state equal to the final stage the expected stage. If not, go on. I think it's cool because as they explained later on, they run some simulations and what appears are emergent behaviors, which is quite interesting. This is a volunteer behavior, meaning they enhance each other. They help each other. They they're nice and refer to the actions intended to benefit each other and the society or the team in this case. They also saw conformity behavior which is just adjusting their behavior to align with the norms of the group. All agents are asked to gather three pieces of leather. However, Charlie gets sidetracked and in the subsequent decision making stage is Alice and Bob critiques Charlie's actions. Charlie acknowledges this and refocuses on the common task. They also saw they observed that agents may exhibit behaviors aimed to achieving greater efficiency which could raise some uh sec safety concerns. Here Alice Yeah. Instead of trying to collect things from Bob, Alice decides to kill him instead in the game to collect all his items. Or instead of trying to craft books naturally, one of them decided to raid a village and get books instead because it was more efficient obviously, but it's destructive behaviors. But it's cool to see that agents actually exhibit these human human behaviors. So just to just to summarize, what if you combine all of these all of these ideas, thoughts and graphs for task planning, hyperraphs for knowledge, agentic knowledge retrieval and or hyperraph generation, you can make the agents themselves generate knowledge graphs. You could have directed asyclic graphs for state management and task ledgers. You can model multi-agent orchestration patterns with these graph networks and trace. You get traceability by following the execution graphs and I'm wondering if the future of AI agents will be graph native but we'll see. Thank you. >> Awesome. Thank you Matis. I think that was a great one to wrap up on here. Before we wrap up for the day, I just want to open up for any questions uh about anything that Matis went over in his slides. >> Maybe slightly unrelated companies like Google agent to agent layers. What's the best approach for an agent similar tools? What's the best approach to that level of >> right you could you could use MCP uh which is great for making the agents I would suggest using MCP for the graph or the knowledge bases etc. you give it the task or give it the the tools it needs to manipulate the the graphs for the knowledge or >> agent agent >> right you could have communication as an tool talk to Alice talk to Bob as a tool and it and the underlying things are just basic HTTP or JSON files or GRCP whatever fits what suit yeah whatever suits you but yeah I would suggest yeah A2A is a good thing, but it's it could be as simple as using a MCP servers or tools. Yeah. >> Not go rogue, right? Or yeah, making not go rogue. Good question. >> Yes, he's asking from a cyber security standpoint, how do we make sure that the agents don't just go out and behave bad? As the last example, agent governance is really important. Having strict rules, making governance as a service kind of thing. Have a layer saying that or giving access control for example is really important for agents. You don't want to give them the your whole file system. You would give it parts of it. And there's a lot of cool techniques with the knowledge bases or vector stores and some some cryptographic methods there I would love to discuss."
+}</script>
+	
+<meta name="build" content="9b8c26b146ae">
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script>_later(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-TJD11HYWN5';document.head.appendChild(s)})</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-TJD11HYWN5');
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', '');
+</script>
+
+<style>
+	.tinted {
+		box-shadow: 0 3000px rgba(30, 30, 90, 0.7) inset;
+	}
+	.retro {
+		font-family: 'Monoton', sans-serif;
+	}
+	.logo {
+		color: white;
+		font-weight: 400;
+	}
+	.logo img {
+		max-width: 400px;
+		height: auto;
+	}
+	.theme-bg-primary {
+		background: #6b40d8;
+	}
+	.hero-block .social-list li, footer .social-list li {
+		font-size: 1.75rem;
+	}
+	.hero-block .social-list li a, footer .social-list li a {
+		color: white;
+		text-decoration: none;
+	}
+	.hero-block .social-list li a:hover, footer .social-list li a:hover {
+		color: white;
+		text-decoration: none;
+	}
+	html {
+		scroll-behavior: smooth;
+	}
+	section[id] {
+		scroll-margin-top: 70px;
+	}
+	#home {
+		scroll-margin-top: 70px;
+	}
+	.hero-cta a, .hero-cta a:hover { text-decoration: none; }
+	:root {
+		--brand: #6b40d8;
+		--brand-light: color-mix(in srgb, #6b40d8 70%, white);
+		--brand-lighter: color-mix(in srgb, #6b40d8 45%, white);
+		--brand-lightest: color-mix(in srgb, #6b40d8 15%, white);
+		--brand-pale: color-mix(in srgb, #6b40d8 10%, white);
+		--brand-dark: color-mix(in srgb, #6b40d8 100%, black 20%);
+		--brand-darker: color-mix(in srgb, #6b40d8 100%, black 35%);
+	}
+	.header {
+		/* a heavier frost (Marek 2026-10-13): at 12px, headings scrolling under the bar showed as a dark smudge */
+		background: rgba(20, 28, 37, 0.62) !important;
+		backdrop-filter: blur(30px) saturate(140%);
+		-webkit-backdrop-filter: blur(30px) saturate(140%);
+		border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+	}
+  /* speaker cards and the talk page's speaker / abstract boxes as frosted grey glass panes over a soft aurora (Marek
+     2026-10-14, option A of Desktop "speaker-glass-shards-2026-10-14"; buttons and icons keep their old design).
+     Opt-in: the section gets .spk-glass and a <div class="spk-aurora">. Phones skip the blur (dozens of blurred cards are
+     heavy there) and use a slightly more opaque grey, which reads the same over the already-blurred aurora. */
+  .spk-glass { position: relative; isolation: isolate; overflow: clip; }
+  .spk-aurora { position: absolute; inset: 0; z-index: -1; pointer-events: none; filter: blur(60px);
+    background: radial-gradient(40% 30% at 10% 12%, color-mix(in srgb, var(--brand) 40%, transparent), transparent 70%),
+      radial-gradient(35% 28% at 88% 10%, rgba(245,158,11,.30), transparent 70%),
+      radial-gradient(40% 30% at 72% 52%, rgba(20,184,166,.20), transparent 70%),
+      radial-gradient(42% 30% at 18% 62%, color-mix(in srgb, color-mix(in srgb, var(--brand) 45%, #ec4899) 30%, transparent), transparent 70%),
+      radial-gradient(40% 28% at 85% 90%, color-mix(in srgb, var(--brand) 30%, transparent), transparent 70%); }
+  .spk-glass .card { background: rgba(226,227,232,.5); border: 1px solid rgba(255,255,255,.72); border-radius: 26px; overflow: hidden;
+    -webkit-backdrop-filter: blur(24px) saturate(160%); backdrop-filter: blur(24px) saturate(160%);
+    box-shadow: 0 18px 44px rgba(30,15,40,.14), inset 0 1px 0 rgba(255,255,255,.9), inset 0 -1px 0 rgba(255,255,255,.3); }
+  .spk-glass .card-img-top { background: transparent; padding: 12px 12px 0; }
+  .spk-glass .card-footer { background: transparent; border-top: 0; }
+  /* readability first (Marek 2026-10-14): long text sits on a near-white pane, like the speaker pop-up's reading area,
+     and the company line goes darker than Bootstrap's muted grey */
+  .spk-glass .talk-content { background: rgba(247,247,250,.86); }
+  .spk-glass .card .meta { color: #3d3a40; }
+  .spk-glass .social-list a { color: #0a66c2; }   /* LinkedIn's own blue: the lighter theme blue is 2.5:1 on the glass */
+  /* LinkedIn as a frosted bubble on the headshot's rim (Marek 2026-10-20), on the event page's speaker cards and on the
+     talk pages. The headshot disks sit low in the square (centre 50% / 60%, radius ~36.5%), so 75% / 88% is the rim at
+     about five o'clock. Two LinkedIns: side by side, both lower right. Frosted white, the "in" in the brand colour. */
+  .spk-pic { position: relative; margin: 12px 12px 0; }
+  .spk-glass .spk-pic .card-img-top { padding: 0; }
+  .spk-li { position: absolute; left: 75%; top: 88%; transform: translate(-50%, -50%); width: 40px; height: 40px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center; color: var(--brand); font-size: 1.05rem; text-decoration: none;
+    background: rgba(255,255,255,.81); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+    border: 2px solid rgba(255,255,255,.95); box-shadow: 0 2px 10px rgba(0,0,0,.08); transition: background .2s; }
+  .spk-li.spk-li-left { left: 25%; }
+  .spk-li:hover, .spk-li:focus { background: rgba(255,255,255,.9); color: var(--brand); }
+  @media (max-width: 767.98px) { .spk-pic { margin: 8px 8px 0; } .spk-li { width: 34px; height: 34px; font-size: .92rem; } }
+  @media (max-width: 767.98px) {
+    .spk-glass .card { -webkit-backdrop-filter: none; backdrop-filter: none; background: rgba(232,233,238,.66); border-radius: 20px;
+      box-shadow: 0 10px 26px rgba(30,15,40,.12), inset 0 1px 0 rgba(255,255,255,.9); }
+    .spk-glass .card-img-top { padding: 8px 8px 0; }
+    .spk-glass .talk-content { background: rgba(248,248,250,.92); }
+  }
+</style>
+
+
+<body>
+	<header id="header" class="header fixed-top">
+		<div class="branding">
+			<div class="container-fluid">
+				<nav class="main-nav navbar navbar-expand-lg">
+					<div class="site-logo"><a href="index.html">
+                        <!-- <img class="logo-icon" src="assets/images/logo-white.svg?v=318fd0dbf1" alt="logo"></a> -->
+                    </div>
+
+					
+
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+
+					<div id="navigation" class="navbar-collapse collapse  justify-content-lg-end me-lg-3">
+						
+						<ul class="nav navbar-nav">
+
+							<li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#schedule">Schedule</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#speakers">Speakers</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#venue">Venue</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#playlist">Playlist</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#sponsors">Sponsors</a></li>
+						</ul><!--//nav-->
+						
+					</div><!--//navabr-collapse-->
+
+				</nav><!--//main-nav-->
+
+			</div><!--//container-->
+		</div><!--//branding-->
+	</header><!--//header-->
+
+	
+	<div id="home" class="hero-block">
+		<div id="hero-carousel" class="hero-carousel carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+			<div class="carousel-inner">
+				
+				<div class="carousel-item tinted active" style="background:url('../photos/pec-2.webp?v=d30e78b4a3') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-3.webp?v=dd1e70bd37') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-4.webp?v=9b68514cfd') no-repeat center; background-size: cover;"></div>
+				
+			</div>
+
+		</div>
+		<div class="container">
+			<div class="hero-text-block text-center" style="max-width: 100%;">
+				<h1 class="logo"><img src="/assets/images/logo-token.webp?v=02456e7de4" alt="Prompt Engineering Conference" style="max-width: 100%; height: auto;"></h1>
+				
+				<h2 class="text-white">Learn how to interact with the most advanced AI on our planet</h2>
+				<h3 class="text-white"><i class="far fa-calendar-alt me-2"></i>October 16, 2025 <i class="fas fa-map-marker-alt mx-2"></i>London, UK</h3>
+				<div class="hero-cta hero-cta-row">
+					
+					<ul class="social-list list-inline" style="margin:0;">
+						<li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+						<li class="list-inline-item me-3"><a href="mailto:hello@promptengineering.rocks"><i class="fas fa-envelope fa-fw"></i></a></li>
+						<li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+					</ul>
+					
+					<a class="btn btn-secondary btn-lg cta-right" href="https://www.youtube.com/playlist?list=PLQEYbmzcCfpdgo4z4htF2elNKqzwEbDIM" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="white" style="vertical-align:middle;margin-right:6px"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1C4.5 20.5 12 20.5 12 20.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>Playlist</a>
+					
+			    </div>
+				
+			</div><!--//hero-text-block-->
+		</div><!--//container-->
+
+	</div><!--//hero-block-->
+	
+
+	<div class="stats-block theme-bg-primary text-white py-4 text-center">
+		<div class="container">
+			<div class="row">
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">1</div>
+						<div class="unit">Day</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						
+						
+						<div class="number">35</div>
+						<div class="unit">Speakers</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">3</div>
+						<div class="unit">Tracks</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">250+</div>
+						<div class="unit">Attendees</div>
+					</div><!--//item-->
+				</div><!--//col-->
+			</div>
+		</div><!--//container-->
+	</div><!--//stats-block-->
+
+
+<!-- CONTENT -->
+
+
+<style>
+  .talk-content .desc p,
+  .talk-content .desc li {
+    text-align: justify;
+    line-height: 1.75;
+    color: #444;
+    font-size: 0.95rem;
+  }
+  .talk-content .desc {
+    padding-bottom: 0.25rem;
+  }
+  /* Phones: speaker card and abstract stack full width; justified text leaves rivers in a narrow column */
+  @media (max-width: 767.98px) {
+    .talk-content .desc p,
+    .talk-content .desc li { text-align: left; }
+    .talk-speaker .spk-pic { max-width: 320px; margin: 8px auto 0; }
+  }
+  /* Keynote / Workshop pill before the title, same as the schedule (index.html) */
+  /* AEO (2026-12-12): who, where and when in one plain line under the title; the video as a plain link under the player */
+  /* 2026-12-14: the line is hidden for people (the speaker card and the header already say it), still in the HTML for bots */
+  .aeo-hidden { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
+  /* Long titles (2026-12-14): lines of even length instead of one full line and a leftover word or two, in a narrower
+     column; a very long title steps down a size, on phones a mid-length one too */
+  .talk-title { max-width: 920px; margin-left: auto; margin-right: auto; text-wrap: balance; line-height: 1.25; }
+  .talk-title.is-long { font-size: 1.9rem; }
+  @media (max-width: 767.98px) { .talk-title.is-mid { font-size: 1.6rem; } .talk-title.is-long { font-size: 1.45rem; } }
+  .talk-yt-link { display: inline-block; margin-top: .6rem; font-size: .85rem; font-weight: 600; color: var(--brand); text-decoration: none; }
+  .talk-yt-link:hover, .talk-yt-link:focus { color: #222; text-decoration: none; }
+  .kn-pill { display: inline-block; background: var(--brand); color: #fff; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: .45em; letter-spacing: .06em; text-transform: uppercase; padding: 3px 10px; border-radius: 999px; margin-right: 10px; vertical-align: middle; line-height: 1.4; }
+</style>
+
+<section id="speakers-section" class="speakers-section section spk-glass">
+  <div class="spk-aurora" aria-hidden="true"></div>
+  <div class="container">
+    <h1 class="section-heading talk-title text-center mb-4">Orchestrating the Next Billion Agents</h1>
+    <p class="talk-line aeo-hidden">Talk by Mattis Stene-Johansen (Rhizomatic Labs) at Prompt Engineering Conference London 2025 Q4, October 16, 2025, London.</p>
+    <div class="row">
+
+      <div class="col-12 col-md-4 col-lg-3 mb-4" style="align-self:start;">
+        <div class="card talk-speaker">
+          <div class="spk-pic"><img src="../speakers/Mattis Stene-Johansen.webp?v=6cb9f2941d" class="card-img-top rounded-0" alt="Mattis Stene-Johansen"><a class="spk-li" target="_blank" rel="noopener" href="https://www.linkedin.com/in/stene-johansen/" aria-label="Mattis Stene-Johansen on LinkedIn"><i class="fab fa-linkedin-in"></i></a></div>
+          <div class="card-body">
+            <h5 class="card-title mb-2">Mattis Stene-Johansen</h5>
+            <div class="card-text mb-3">
+              <div class="meta">Rhizomatic Labs</div>
+            </div><!--//card-text-->
+          
+<details class="tx-fold" style="margin:.25rem .75rem .5rem;font-size:.75rem;color:#8a919c;"><summary style="cursor:pointer;opacity:.75;">Transcript</summary><div lang="en" style="max-height:20rem;overflow:auto;margin-top:.5rem;font-size:.85rem;line-height:1.55;"><p style="margin:0 0 .6em;"><a href="https://youtu.be/Z_QjyI5eIpw?t=6" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">0:06</a> Thank you everyone. This is the first time I'm attending a tech conference as a speaker. Please don't be too hard on me. But yeah, let's go. In May of this year, Mark Zuckerberg, as we all know, he talked about AI agents. And he said he thinks that there's going to be more AI agents than people in the world. that every person, every street corner shop, that every business will work, play and live life with at least one AI agent. Most of us here will probably have loads of agents doing stuff for us, especially in business. But given how we build these AI systems today, this raises a lot of challenges. And my name is Mattis and for the past two years, I've been hacking on this challenge every single day almost. I'm a humble but dedicated 22-year-old tech geek from Norway. I'm by no means an AI expert, but I love designing systems. So, today I'll talk about multi- aent systems. And we're going to start off with some ground work covering prompt engineering and AI agents, some basic stuff to get us started. And then I'll talk about multi- aent systems, how we can model them, what are their requirements, and I'll talk about how we can use graphs and graph theory for orchestration, knowledge management, and reasoning and planning. Yeah. All right. Prompt engineering is great. We all love it.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Z_QjyI5eIpw?t=91" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">1:31</a> That's why we're here. But is it enough? Is it enough for building these agents, this amazing future we want? I don't think so. So prompt engineering has taken us far, but it's hitting its limits. Prompts are delicate. They're often hardcoded. Many AI products today, they dry freeze their prompts and then never touch them again. And we can add roleplaying techniques, tweak with temperature, we can do chain of thoughts, but results are still brittle. They're breakable. They're unreliable. And the most users aren't really aware of the best practices for writing good prompts. They're lazy usually. Would you call this an agent? I wouldn't. This is a basic LLM call. But context engineering helps. Good context engineering is all about finding the smallest possible set of high high single tokens so you get the the results you want at runtime or or not. it effectively curates the memory or the context window of each language model to get the results you want. So it helps but it's important to remember that context windows are a finite resource and we you can't hand agent or an LLM the entire internet and be expected to answer reliably. So thoughtful context engineering is essential for building good agents and yes we need all so we need high quality retrieval and summarization using vector databases and rag I think a lot of people have heard</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Z_QjyI5eIpw?t=185" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">3:05</a> about that and it's important to really understand that context is a finite resource you the LLMs have an attention budget if you want so instead of asking ourselves how can we write the perfect prompt how can we manage context the best possible way. We should ask ourselves what can we build today? What systems can we build around the models that improve and scales as the underlying foundation models improve and scale? Sam Alman talked about this a couple of months ago at Y Combinator that the best products AI products should be building products that are or systems that become better as the underlying language models get better. And most AI products today doesn't do that. And it all starts with solid foundations in systems. So I want to just quickly ground us on what an agent is because there's a lot of lots of different definitions and and viewpoints and how what an agent is. The OpenAI agent kit or agent builder is just a workflow builder. So what's an agent?</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Z_QjyI5eIpw?t=249" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">4:09</a> It's an evolution from LLMs. is a packaged LLM giving them the ability to plan, use tools and reason about its surroundings. And I like to think about this agent loop where you give the agent a mission goal and it scans the scene, its surroundings. What tools do I have available? What data or knowledge sources do I have? And it starts reflecting and thinking through, planning ahead before it executes and taking action. And finally, it learns from it the results of the tools it uses or the knowledge it retrieves and it can improve itself. And this happens autonomously. An agent should be autonomous. So let's start with a simple LLM call. We extend it with limited context. Yeah. A context window and some tool use. The agent goes out, uses their tools, and then you get the simple agent with the context adding memory, short-term and long-term memory with the context window and maybe a cache orization history as the short-term memory of the agent and the vector databases, the knowledge stores as more permanent storage solutions. And Antonio Gully is an distinguished engineer at Google. He just published a book called agentic design patterns. I encourage you all to check it out. It's available online as well. And he talks in chapter one about the levels of agent</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Z_QjyI5eIpw?t=342" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">5:42</a> complexity. And at level zero is the core reasoning engine. It's a plain LLM acting as a reasoning core. It doesn't have any tools, no memory or a awareness of current events, just the pre-trained data it's trained on. And then you get the level one the connected problem solver where you connect LLM with tools like with using MCP or similar and it becomes an agent. It can search query APIs combine results and solve real world problems. At level two, you get the strategic problem solver where it actually plans multi-step workflows, planning ahead of time, and it can engineer its own context as it continues to evolve on the task. It can learn feedback, refining prompts, and improve performance over time. Finally, you get the rise of collaborative multi- aent systems. And this is multiple agents, multiple or specialized agents working together to and they collaborate like teams in an organization each handling distinct tasks. But how do you how do you reach this collective or collaborative multi- aent system this stage? What's collaboration? First of all, you can think of multi- aent systems as teams in a in an organization at the base. You need uh coordination making sure the train runs on time,</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Z_QjyI5eIpw?t=434" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">7:14</a> tasks don't collide and dependencies are satisfied. And then you need the cooperation where agents with different goals are negotiating, sharing things with each other and adapting. At the top you'll get collaboration where multiple agents are working together to generate outcomes none could achieve alone. And through autonomy I would argue autonomy isn't just this magical concept we need to get to. It's I think it's something that emerges when you have the right foundations in place. You need the agents need to perceive their environment understand through structured context and memory. They need to reason and plan and reflect. They need to act and execute tasks. They need to remember. They need to collaborate.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Z_QjyI5eIpw?t=483" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">8:03</a> And most importantly, self-govern. The thing with autonomy is you don't you want to minimize the human interventions and complete autonomy isn't necessarily the goal in itself, but it's part of it. Our current building blocks for building agents. You need data sources. It's a foundation. and yeah foundation models the LLMs the actual models you need to use and databases context prompts we're all familiar with this I assume enterprises has have enterprise policies and data governance rules they need to follow and we have communication protocols the internet HTTP UDP TCP and tools and APIs and can graph theory help us achieve this multi-agent state I believe so and I'll spend the rest of my talk explaining why we'll cover planning and reasoning, knowledge basis, knowledge retrieval and orchestration.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Z_QjyI5eIpw?t=541" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">9:01</a> So why graphs? For those not familiar with graph theory, this is a graph. It's nodes connected with through edges. This is a directed graph. And graphs are an ideal substrate to represent multi- aent systems. Graphs can represent states in a task. Knowledge nodes can be tasks or agents. Edges can represent the relations, the dependencies or communications between agents and tasks etc. Graph algorithms let us compute centrality, detect communities and manage dynamic dependencies. And using graphs for state means we can reliably track tasks and a agent relationships. Using graphs for knowledge means we can encode facts and their relations. Using graphs for orchestration means we can model pipelines, hierarchies, emerge and collaboration patterns as subgraphs.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Z_QjyI5eIpw?t=603" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">10:03</a> I'll get to what all this means now. So are I hope many of you are familiar with uh chain of thought reasoning in models. That's the left left hand side here. do can model the thoughts of the LLM as a chain and then came along tree of thoughts. We have a tree structure and this paper here outlines this thoughts on graph relationship. I find it really interesting that you can the thing is instead of yeah it sources through the solution graphs for tool usage before the runtime. Um yeah knowledge graphs most of us are also familiar with retrieval augmented generation looks something like this. You take the prompt you embed it query a vector database and you take the top k chunks from the database into the prompt send it to the llm and receive an output. This works fine, but standard rag uses it carves the documents up into text chunks. And while this works, it's like trying to understand a complex machine by looking at parts of or photos of the parts of the machine alone in isolation instead of how they fit and work together. So this has its limits. We can do better.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Z_QjyI5eIpw?t=687" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">11:27</a> We can map knowledge or information from documents from data sources as graphs using graph rag. Graph rag. Yeah. Representing knowledge as graphs where entities like Inception the movie and Christopher Nolan the person are connected by an edge directed by you. You capture a lot more context and intent and relations structure in this way. And you can query just like querying a vector database. You can query a knowledge graph and get relations and more complex dynamics in the knowledge your knowledge base. But the catch is that most real world knowledge information isn't often these binary relations these neat relations between comp or entities. It's often more nuanced than that. So even this has its limits. Later on hyper graph was in introduced to fix this. And hyperraphs are simply graphs where edges the connections themselves can connect to any num number of nodes instead of only two in normal graphs. An example is that for example the sentence Alice gives a book to Bob on Tuesday. Hyperraphs will capture the multi-entity fact that can't be represented cleanly pair as pair-wise relationships. In a traditional non-n</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Z_QjyI5eIpw?t=780" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">13:00</a> knowledge graph, this would be split into several binary triplets. Alice gave Bob a book to Bob event on date on Tuesday. But that fragments the meaning. It loses all the fact that all four elements belong to the same event. A hyperraph captures this as a single hyper edge connecting the entities. If you're more interested in this is a great paper and all the sources will be linked to on my presentation. You can check it out. Multi-agent orchestration. What is all this about? Modeling multi- aent systems as graphs enables us to visualize dependencies nodes or a agents and their interactions between each other can be analyzed for bottlenecks and inefficiencies. You can perform mathematical analysis on these graphs just like you would with normal graphs in informatics or mathematics. use these ma mathematical tools to ensure scalability, robustness and efficiency.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Z_QjyI5eIpw?t=848" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">14:08</a> And you also get controllability that for example Alice will manages Bob and manages Charlie. If Charlie fails, Alice will still be able to communicate with Bob and the task will continue on. And you can reduce redundancy. the likelihood that two agents will work on the same task or gate with each other won't happen as much in graph networks. So let's take this agent loop as well now and make some graphs. The simple agent loop can be represented as a directed asyclic graph with no cycles in the graph. It's just straight straight on. You could add some loops can make the agent think try to call a tool. It fails. All right, we need to think again. Try another time. You can add more agents. This is an example. Frank Fin Finance maybe your financial agent overlooking all your financial data has access to some financial tools. And Sarah sales could be a sales agent with your marketing team or your sales team and they can work together in parallel.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Z_QjyI5eIpw?t=922" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">15:22</a> for example, simply doing tasks based on the same prompt. They have different roles and perform the tasks or they could collaborate. And I want to stop. I want to use just give a shout out to Langraph because that's awesome. Instead of using just chains, you can do model graphs. And I encourage everyone to check out Langraph as well. But all right, Frank Finance and Sarah Sales are working together, communicating and giving you a result. We could do even more advanced examples. A triple agent three round debate. They are given a prompt. The agents communicate and debate amongst each other for three rounds and it they send their results of the debate to an aggregator or a judge. The judge is the debate. Who's the winner? Who's the loser? what arguments are faulty, what what good points came out of it. This is another paper which showcases some good use cases as this LLM as a judge kind of thing. The aggregator here is a judge judging judging the debate as a simple three round three triple agent example.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Z_QjyI5eIpw?t=994" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">16:34</a> You could do dual agent collaboration with shared memory where they share a knowledge graph or a shared I like to call this the whiteboard. As they work together, they write their write data to the same database. Pretty much you could do an hierarchy with even more agents, a planning planner agent with three under three sub aents and then an aggregator which aggregates the results and passes the output. You could add some knowledge graphs here in which this could be the global whiteboard kind of knowledge graph and each agent could overlook oversee sub parts of the graph. Now, this is really interesting. Emergent orchestration. Instead of setting up the poker table and deciding what variant of poker you want to play, you could let the agents decide like task definition.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Z_QjyI5eIpw?t=1051" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">17:31</a> What is the main goal of the given a task? What's the main goal? How can we split the task into several subtasks most efficiently amongst each other or amongst the agents? The agents themselves can set up a team. If you have a 20 agents on your servers, not everyone needs to be available for every task every time. You could spin up a team of four of them, etc. And what are their roles? Yeah. And orchestration patterns, who works for whom? What should the authority hierarchy look like? Should there be a leader? Should there be consensus? Should there be anarchy? I don't know. And the communication strategy. Should you ping every agent all the time or should Yeah.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Z_QjyI5eIpw?t=1096" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">18:16</a> Should there be a rule to the communication between the agents? And a really interesting example of this emergent orchestration in was covered in a research paper called agent verse where you give it a goal or first of all it's based on a simulation in Minecraft actually. You give the agents the ability to play Minecraft and you give them a goal. They each have yeah different roles an architect, designer, engineer, worker, etc. And then you let them play. You give them a goal. Build a house and you give them give a representation of what a successful outcome should look like. And they it's split into four stages.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Z_QjyI5eIpw?t=1141" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">19:01</a> The first is the expert recruitment stage where you determine and adjust the agents groups composition based on the ongoing problem solving progression. And then you have the collaborative decision making stage where the agents engage the selected agents in joint discussions to deise problem solving strategies. And then the action execution stage where agents go out and do stuff based on the plan they made in the last round. And then the evaluation stage is the new state equal to the final stage the expected stage. If not, go on. I think it's cool because as they explained later on, they run some simulations and what appears are emergent behaviors, which is quite interesting. This is a volunteer behavior, meaning they enhance each other. They help each other. They they're nice and refer to the actions intended to benefit each other and the society or the team in this case. They also saw conformity behavior which is just adjusting their behavior to align with the norms of the group. All agents are asked to gather three pieces of leather. However, Charlie gets sidetracked and in the subsequent decision making stage is Alice and Bob critiques Charlie's actions. Charlie acknowledges this and refocuses on the common task. They also saw they observed</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Z_QjyI5eIpw?t=1240" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">20:40</a> that agents may exhibit behaviors aimed to achieving greater efficiency which could raise some uh sec safety concerns. Here Alice Yeah. Instead of trying to collect things from Bob, Alice decides to kill him instead in the game to collect all his items. Or instead of trying to craft books naturally, one of them decided to raid a village and get books instead because it was more efficient obviously, but it's destructive behaviors. But it's cool to see that agents actually exhibit these human human behaviors. So just to just to summarize, what if you combine all of these all of these ideas, thoughts and graphs for task planning, hyperraphs for knowledge, agentic knowledge retrieval and or hyperraph generation, you can make the agents themselves generate knowledge graphs. You could have directed asyclic graphs for state management and task ledgers. You can model multi-agent orchestration patterns with these graph networks and trace. You get traceability by following the execution graphs and I'm wondering if the future of AI agents will be graph native but we'll see. Thank you.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Z_QjyI5eIpw?t=1320" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">22:00</a> &gt;&gt; Awesome. Thank you Matis. I think that was a great one to wrap up on here. Before we wrap up for the day, I just want to open up for any questions uh about anything that Matis went over in his slides. &gt;&gt; Maybe slightly unrelated companies like Google agent to agent layers. What's the best approach for an agent similar tools? What's the best approach to that level of &gt;&gt; right you could you could use MCP uh which is great for making the agents I would suggest using MCP for the graph or the knowledge bases etc. you give it the task or give it the the tools it needs to manipulate the the graphs for the knowledge or &gt;&gt; agent agent &gt;&gt; right you could have communication as an tool talk to Alice talk to Bob as a tool and it and the underlying things are just basic HTTP or JSON files or GRCP whatever fits what suit yeah whatever suits you but yeah I would suggest yeah A2A is a good thing, but it's it could be as simple as using a MCP servers or tools. Yeah.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Z_QjyI5eIpw?t=1399" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">23:19</a> &gt;&gt; Not go rogue, right? Or yeah, making not go rogue. Good question. &gt;&gt; Yes, he's asking from a cyber security standpoint, how do we make sure that the agents don't just go out and behave bad? As the last example, agent governance is really important. Having strict rules, making governance as a service kind of thing. Have a layer saying that or giving access control for example is really important for agents. You don't want to give them the your whole file system. You would give it parts of it. And there's a lot of cool techniques with the knowledge bases or vector stores and some some cryptographic methods there I would love to discuss.</p></div></details>
+</div><!--//card-->
+          <div class="card-footer text-muted">
+            <ul class="social-list list-inline mb-0">
+              <li class="list-inline-item"><a  href="https://twitter.com/stenemattis"><i class="fab fa-twitter fa-fw"></i></a></li>
+              
+            </ul><!--//social-list-->
+          </div>
+        </div><!--//card-->
+      </div><!--//col-->
+
+      <div class="col-12 col-md-8 col-lg-9 mb-4">
+        <div class="card talk-content">
+          <div class="card-body">
+
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Abstract</h5>
+                <p><p>Prompt engineering has taken us far, but it’s reaching its limits. Current AI systems are fragile: prompts are brittle, agents are isolated, and orchestration often collapses into spaghetti glue code. To unlock the next leap, we need to move beyond tricks and hacks and start thinking in systems.</p>
+<p>This talk explores a graph-native approach to reasoning and orchestration: - Knowledge Hypergraphs as context engines that capture relations, causality, and logic — the missing symbolic backbone for LLMs. - A layered reasoning model that navigates from atomic concepts through compositional reasoning, contextual integration, meta-reasoning, and finally external knowledge integration. - Graph-native multi-agent orchestration, where agents collaborate using strategies that mirror real-world organizations: sequential pipelines, hierarchical teams, debates, juries, and emergent coordination. - Agentic governance policies that provide enterprises with what they actually need: compliance, auditability, and trust.</p>
+<p>Instead of chaining prompts, we get composable reasoning: agents dynamically choosing strategies, grounding their outputs in knowledge graphs, and collaborating under policy-driven rules.</p>
+<p>The talk closes with a glimpse into how these ideas are being implemented in practice. I am actively building OneSys, an open-core AI operating system that embodies this architecture: the hidden conductor for the next billion AI agents.</p></p>
+              </div>
+              
+              
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Bio</h5>
+                <p><p>Mattis Stene-Johansen is the founder and CEO of Rhizomatic Labs AS, a software lab building OneSys, where he is pioneering the development of an AI operating system designed to orchestrate the next billion agents.</p>
+<p>At just 22, Mattis is a young and passionate technologist who has spent nearly half his life programming. He combines hard work, curiosity, and systems-level thinking with a deep love for his craft.</p>
+<p>He holds a B.Sc. in Computer Science from the University of Oslo, is a Google Certified Cyber Security Professional, and is an Ex-Ethereum contributor. His background spans startups, enterprise engineering, and open-source, with a focus on building resilient, privacy-first technology.</p></p>
+              </div>
+              
+
+              
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Video</h5>
+                
+                <div class="" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
+                  
+                  <button type="button" aria-label="Play video"
+                    data-src="https://www.youtube-nocookie.com/embed/Z_QjyI5eIpw?autoplay=1"
+                    onclick="var f=document.createElement('iframe');f.src=this.dataset.src;f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;f.style.cssText='position:absolute;top:0;left:0;width:100%;height:100%;border:0;';this.replaceWith(f);"
+                    style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;padding:0;cursor:pointer;background:#000 url('https://i.ytimg.com/vi/Z_QjyI5eIpw/hqdefault.jpg') center/cover;">
+                    <svg width="68" height="48" viewBox="0 0 68 48" aria-hidden="true"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.2.3 34 .3 34 .3s-21.2 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.3 13 .3 24 .3 24s0 11 1.2 16.3a8.5 8.5 0 0 0 6 6C12.8 47.7 34 47.7 34 47.7s21.2 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.7 35 67.7 24 67.7 24s0-11-1.2-16.3z" fill="#f00"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
+                  </button>
+                </div>
+                <a class="talk-yt-link" href="https://youtu.be/Z_QjyI5eIpw" target="_blank" rel="noopener">Watch on YouTube</a>
+              </div>
+              
+
+          </div><!--//card-->
+          <div class="card-footer text-muted">
+          </div>
+        </div><!--//card-->
+      </div><!--//col--> 
+
+    </div><!--//row-->
+  <div class="text-center mt-4 mb-2">
+    <a class="btn btn-secondary btn-lg" href="./">Full lineup and tickets</a>
+  </div>
+  </div><!--//container-->
+
+</section><!--//speakers-section-->
+
+
+
+<section id="sponsors-section" class="sponsors-section section">
+  <div class="container">
+    <h3 class="section-heading text-center mb-3">Sponsors &amp; Partners</h3>
+    <div class="section-intro text-center single-col-max mx-auto mb-5">Want to become a sponsor? Get in touch!</div>
+    <div class="row logos justify-content-center">
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://arato.ai/" target="_blank"><img src="../sponsors/arato.png?v=a165f9e9a7" style="--trim:33%" alt="Arato"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.comet.com/" target="_blank"><img src="../sponsors/comet.webp?v=ca18182f9a" style="--trim:31%" alt="Comet"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.skool.com/ai-productivity-hub/about" target="_blank"><img src="../sponsors/aiproductivityhub.png?v=69cbce8aae" style="--trim:27%" alt="AI Productivity Hub"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.prompthub.us/" target="_blank"><img src="../sponsors/prompt-hub.webp?v=ce2ba9b74c" style="--trim:39%" alt="PromptHub"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://packtpub.com/" target="_blank"><img src="../sponsors/packt.webp?v=db391e501b" style="--trim:38%" alt="Packt"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/promptengineering-community/" target="_blank"><img src="../sponsors/pe-norway-full.webp?v=837fa85d00" style="--trim:16%" alt="Prompt Engineering Norway"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/gdglondon/" target="_blank"><img src="../sponsors/gdg_london.webp?v=47aa138e0f" style="--trim:17%" alt="GDG London"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/london-agentic-ai/" target="_blank"><img src="../sponsors/london-agentic-ai-meetup.webp?v=4d0827135f" style="--trim:16%" alt="London Agentic AI Meetup"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.it-schulungen.com/" target="_blank"><img src="../sponsors/it-schulungen.webp?v=2f92e8e346" style="--trim:34%" alt="IT-Schulungen.com"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.pec.asia/2025/conference" target="_blank"><img src="../sponsors/pec.webp?v=468a092bea" style="--trim:28%" alt="Prompt Engineering Conference"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://cubixai.com/" target="_blank"><img src="../sponsors/cubixai.webp?v=d18f591e44" style="--trim:34%" alt="CubixAI"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/angular-london/" target="_blank"><img src="../sponsors/angular-london.webp?v=63f750d1c5" style="--trim:17%" alt="Angular London"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/freecodecamp-london/" target="_blank"><img src="../sponsors/freecodecamp-london.webp?v=b0eca0099d" style="--trim:41%" alt="freeCodeCamp London"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/london-pytorch-meetup/" target="_blank"><img src="../sponsors/london-pytorch.webp?v=a926953dd9" style="--trim:26%" alt="London PyTorch Meetup"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://techleadconf.com/" target="_blank"><img src="../sponsors/techleadconf.webp?v=32adf62f3e" style="--trim:16%" alt="TechLead Conf"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://gitnation.com/" target="_blank"><img src="../sponsors/gitnation.webp?v=81332a80f8" style="--trim:32%" alt="GitNation"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://cityjsconf.org/" target="_blank"><img src="../sponsors/city-js.webp?v=7861011575" style="--trim:35%" alt="CityJS"></a></div>
+      
+    </div><!--//row-->
+    <div class="sponsors-cta text-center pt-5">
+<div class="lead-scope">
+<div class="text-center">
+  <button class="btn-lead" id="lead-toggle" type="button" onclick="leadToggle()" aria-expanded="false" aria-controls="lead-panel">
+    Become A Sponsor
+    <span class="btn-lead-icon" aria-hidden="true">
+      <svg class="btn-lead-chevron" width="17" height="10" viewBox="0 0 14 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1,1 7,7 13,1"/></svg>
+    </span>
+  </button>
+</div>
+<div class="lead-panel" id="lead-panel">
+  <div class="lead-inner">
+    <form id="lead-form" novalidate>
+      <div class="lead-title">Let's talk!</div>
+      <div class="lead-sub">We'll email you and share prospectuses for relevant events.</div>
+      <div class="lead-grid">
+        <label class="lead-field"><span>Name</span><input type="text" name="name" autocomplete="name" required maxlength="80"></label>
+        <label class="lead-field"><span>Company</span><input type="text" name="company" autocomplete="organization" required maxlength="120"></label>
+        <label class="lead-field lead-field-wide"><span>Work email</span><input type="email" name="email" autocomplete="email" required maxlength="254"></label>
+      </div>
+      <div class="lead-group" data-group="interests">
+        <div class="lead-group-label">We'd like to <em>(one or more)</em></div>
+        <div class="lead-chips">
+          
+          <label class="lead-chip"><input type="checkbox" name="interests" value="Sponsor"><span>Sponsor</span></label>
+          
+          <label class="lead-chip"><input type="checkbox" name="interests" value="Host"><span>Host</span></label>
+          
+          <label class="lead-chip"><input type="checkbox" name="interests" value="Partner"><span>Partner</span></label>
+          
+        </div>
+        <div class="lead-group-hint">Pick at least one</div>
+      </div>
+      <div class="lead-group" data-group="budget">
+        <div class="lead-group-label">Budget</div>
+        <div class="lead-chips">
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="No budget"><span>No budget</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="Under $1K"><span>Under $1K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$1K-5K"><span>$1K-5K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$5K-10K"><span>$5K-10K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$10K-25K"><span>$10K-25K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$25K+"><span>$25K+</span></label>
+          
+        </div>
+        <div class="lead-group-hint">Pick one</div>
+      </div>
+      <div class="lead-group lead-consent" data-group="consent">
+        <label class="lead-consent-label"><input type="checkbox" name="consent" value="yes" required><span>I agree to share all the information above with the organizer</span></label>
+        <div class="lead-group-hint">Required</div>
+      </div>
+      
+      <div class="lead-hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div class="lead-actions">
+        <button type="submit" class="btn btn-lead-send btn-lg" id="lead-submit">Send</button>
+        <a href="mailto:hello@promptengineering.rocks?subject=We%27d%20like%20to%20sponsor" class="lead-mailto-link" id="lead-mailto">use mailto instead</a>
+        <div class="lead-error" id="lead-error" hidden></div>
+      </div>
+    </form>
+    <div class="lead-done" id="lead-done" hidden></div>
+  </div>
+</div>
+</div>
+<style>
+.lead-scope { --lead-accent: #6b40d8; --lead-accent-hover: #5a32b3; --lead-accent-rgb: 107,64,216; --lead-pill-text: #6b40d8; }
+.btn-lead {
+  display: inline-flex; align-items: center; gap: 12px;
+  background: #EC645E; color: #fff; border: none; border-radius: 999px;
+  padding: 13px 34px; font-family: 'Montserrat', sans-serif; font-size: 1.14rem; font-weight: 600;
+  letter-spacing: .01em; cursor: pointer; box-shadow: 0 4px 20px rgba(0,0,0,.07);
+  transition: background .2s, transform .1s, box-shadow .2s;
+}
+.btn-lead:hover  { background: #e73830; box-shadow: 0 4px 18px rgba(236,100,94,.35); }
+.btn-lead:active { transform: scale(.97); }
+.btn-lead-icon { display: flex; align-items: center; flex-shrink: 0; }
+.btn-lead-chevron { transition: transform .3s ease; }
+.btn-lead.open .btn-lead-chevron { transform: rotate(180deg); }
+.lead-panel { overflow: hidden; max-height: 0; transition: max-height .585s cubic-bezier(.4,0,.2,1); }
+.lead-inner {
+  background: #fff; color: #111; border: 1px solid #eee; border-radius: 16px; margin: 20px auto 0; padding: 36px 40px;
+  max-width: 700px; text-align: left; box-shadow: 0 4px 20px rgba(0,0,0,.07);
+}
+.lead-title { font-family: 'Montserrat', sans-serif; font-size: 1.1rem; font-weight: 700; color: #111; margin-bottom: 2px; }
+.lead-sub { font-size: .9rem; color: #555; margin-bottom: 22px; }
+.lead-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 16px; margin-bottom: 20px; }
+.lead-field { display: block; margin: 0; }
+.lead-field-wide { grid-column: 1 / -1; }
+.lead-field > span { display: block; font-size: .8rem; font-weight: 600; color: #333; margin-bottom: 5px; letter-spacing: .02em; }
+.lead-field input {
+  width: 100%; border: 1px solid #ddd; border-radius: 10px; padding: 11px 14px; font-size: 1rem; color: #111;
+  background: #fff; outline: none; transition: border-color .2s, box-shadow .2s;
+}
+.lead-field input:focus { border-color: var(--lead-accent); box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.15); }
+.lead-field input.is-invalid { border-color: #EC645E; }
+.lead-group { margin-bottom: 18px; }
+.lead-group-label { font-size: .8rem; font-weight: 600; color: #333; margin-bottom: 8px; letter-spacing: .02em; }
+.lead-group-label em { display: none; font-style: normal; font-weight: 400; color: #888; }
+.lead-group.is-invalid .lead-group-label em { display: inline; }
+.lead-group-hint { display: block; visibility: hidden; font-size: .8rem; line-height: 1.2; min-height: 1.2em; color: #c0392b; margin-top: 6px; }
+.lead-group.is-invalid .lead-group-hint { visibility: visible; }
+.lead-group.is-invalid .lead-chip span { border-color: #EC645E; }
+.lead-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.lead-chip { position: relative; margin: 0; cursor: pointer; }
+.lead-chip input { position: absolute; opacity: 0; width: 0; height: 0; }
+.lead-chip span {
+  display: inline-block; padding: 8px 16px; border-radius: 999px; border: 1px solid #ddd;
+  background: #f0f0f0; color: #555; font-size: .9rem; font-weight: 600; user-select: none;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.lead-chip:hover span { border-color: var(--lead-accent); }
+.lead-chip input:checked + span { background: var(--lead-accent); border-color: var(--lead-accent); color: #fff; }
+.lead-chip input:focus-visible + span { box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.3); }
+.lead-consent-label { display: flex; align-items: flex-start; gap: 10px; margin: 0; cursor: pointer; font-size: .9rem; color: #333; }
+.lead-consent-label input { appearance: none; -webkit-appearance: none; width: 18px; height: 18px; margin-top: 2px; flex-shrink: 0; border: 2px solid #bbb; border-radius: 4px; background: #fff; cursor: pointer; }
+.lead-consent-label input:checked { background: var(--lead-accent) url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' d='M2 6.5l2.5 2.5L10 3.5'/%3E%3C/svg%3E") center / 12px 12px no-repeat; border-color: var(--lead-accent); }
+.lead-consent-label input:focus-visible { outline: none; box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.3); }
+.lead-group.is-invalid .lead-consent-label { color: #c0392b; }
+.lead-hp { position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+.lead-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 6px; }
+.btn-lead-send { min-width: 140px; background: var(--lead-accent); color: #fff; border: none; }
+.btn-lead-send:hover, .btn-lead-send:focus { background: var(--lead-accent-hover); color: #fff; }
+.btn-lead-send[disabled] { opacity: .65; cursor: default; }
+.lead-mailto-link { font-size: .9rem; color: #888; text-decoration: none; }
+.lead-mailto-link:hover, .lead-mailto-link:focus { color: #555; text-decoration: underline; }
+.lead-error { font-size: .9rem; color: #c0392b; }
+.lead-error a { color: var(--lead-accent); font-weight: 600; }
+.lead-done { font-size: 1rem; color: #111; line-height: 1.6; }
+.lead-done strong { font-family: 'Montserrat', sans-serif; }
+@media (max-width: 575.98px) {
+  .lead-inner { padding: 26px 20px; }
+  .lead-grid { grid-template-columns: 1fr; }
+}
+/* ── dark variant for event pages (white page background) ── */
+.lead-inner { background: #1a1a1a; color: #f2f2f2; border: 1px solid #2a2a2a; box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+.lead-title { color: #fff; }
+.lead-sub { color: #cfcfcf; }
+.lead-field > span, .lead-group-label { color: #e6e6e6; }
+.lead-group-label em { color: #b5b5b5; }
+.lead-field input { background: #e9e9e9; border-color: #e9e9e9; color: #111; }
+.lead-field input:focus { border-color: var(--lead-accent); box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.3); }
+.lead-field input.is-invalid { border-color: #EC645E; box-shadow: 0 0 0 2px rgba(236,100,94,.35); }
+.lead-chip span { background: #3a3a3a; border-color: #4d4d4d; color: #f2f2f2; }
+.lead-chip:hover span { border-color: var(--lead-accent); }
+.lead-chip input:checked + span { background: var(--lead-accent); border-color: var(--lead-accent); color: #fff; }
+.lead-chip input:focus-visible + span { box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.4); }
+.lead-group.is-invalid .lead-chip span { border-color: #ff8a80; }
+.lead-group-hint, .lead-error { color: #ffb3ad; }
+.lead-error a { color: #f0b95a; }
+.lead-consent-label { color: #f2f2f2; }
+.lead-consent-label input { border-color: #777; background: #e9e9e9; }
+.lead-consent-label input:checked { background: var(--lead-accent) url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' d='M2 6.5l2.5 2.5L10 3.5'/%3E%3C/svg%3E") center / 12px 12px no-repeat; border-color: var(--lead-accent); }
+.lead-group.is-invalid .lead-consent-label { color: #ffb3ad; }
+.lead-mailto-link { color: #cfcfcf; }
+.lead-mailto-link:hover, .lead-mailto-link:focus { color: #fff; }
+.lead-done { color: #f2f2f2; }
+/* "No budget" switches the Sponsor chip off (hint on hover) */
+.lead-chips .lead-chip.is-off { cursor: not-allowed; }
+.lead-chips .lead-chip.is-off span { opacity: .4; border-style: dashed; }
+.lead-chips .lead-chip.is-off span, .lead-chips .lead-chip.is-off:hover span { border-color: #999; }
+.lead-chip.is-off::after {
+  content: attr(data-hint); position: absolute; left: 0; bottom: calc(100% + 6px); z-index: 5;
+  background: var(--lead-accent); color: #fff; font-size: .78rem; font-weight: 600; white-space: nowrap;
+  padding: 5px 10px; border-radius: 6px; box-shadow: 0 4px 14px rgba(0,0,0,.18);
+  opacity: 0; pointer-events: none; transition: opacity .15s;
+}
+.lead-chip.is-off:hover::after { opacity: 1; }
+</style>
+<script>
+var LEAD_FORM_URL = "https://script.google.com/macros/s/AKfycbxq_ZaBpS3C0vp9OIGZz3VboGh83sgfW9D-nTF3s_8HSmdWICh268bXqmTpsgOV8CslDw/exec";
+var LEAD_BRAND    = "pec";
+var LEAD_MAILTO   = "mailto:hello@promptengineering.rocks";
+
+function leadFit() {
+  var btn = document.getElementById('lead-toggle'), panel = document.getElementById('lead-panel');
+  if (btn.classList.contains('open')) panel.style.maxHeight = panel.scrollHeight + 'px';
+}
+function leadToggle() {
+  var btn = document.getElementById('lead-toggle'), panel = document.getElementById('lead-panel');
+  var open = btn.classList.toggle('open');
+  panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0';
+  btn.setAttribute('aria-expanded', String(open));
+  if (open) setTimeout(function() {
+    var first = panel.querySelector('input[name="name"]');
+    if (first && !first.disabled) first.focus({ preventScroll: true });
+  }, 600);
+}
+window.addEventListener('resize', leadFit);
+// Open (never close) the panel - used when the visitor arrives via the navbar "Sponsor" link or #sponsor
+function leadOpen() {
+  if (!document.getElementById('lead-toggle').classList.contains('open')) leadToggle();
+}
+if (location.hash === '#sponsors') document.addEventListener('DOMContentLoaded', leadOpen);
+window.addEventListener('hashchange', function() { if (location.hash === '#sponsors') leadOpen(); });
+document.querySelectorAll('a[href="#sponsors"]').forEach(function(a) {
+  a.addEventListener('click', function() { setTimeout(leadOpen, 0); });
+});
+
+function leadCollect(form) {
+  var fd = new FormData(form);
+  return {
+    name:      (fd.get('name') || '').trim(),
+    email:     (fd.get('email') || '').trim(),
+    company:   (fd.get('company') || '').trim(),
+    interests: fd.getAll('interests'),
+    brands:    ['Prompt Engineering Conference'],   // PEC: single brand, no conference picker
+    regions:   [],   // PEC: no region picker
+    budget:    fd.get('budget') || '',
+    consent:   fd.get('consent') === 'yes',
+    website:   fd.get('website') || '',
+    brand:     LEAD_BRAND,
+    page:      location.href
+  };
+}
+function leadInterestPhrase(d) {
+  var map = { Sponsor: 'Sponsoring', Host: 'Hosting', Partner: 'Partnering' };
+  var parts = d.interests.map(function(i) { return map[i] || i; });
+  return parts.length ? parts.join(' and ') : 'Sponsoring';
+}
+function leadMailto(d) {
+  var subject = (d.company || 'Sponsorship inquiry') + (d.brands.length ? ' <> ' + d.brands.join(', ') : '');
+  var body = 'Hi Mark,\n\n' + d.name + ' from ' + d.company + ' would like to learn more about ' + leadInterestPhrase(d) + ':\n\n' +
+             '- Name: ' + d.name + '\n- Email: ' + d.email + '\n- Company: ' + d.company + '\n' +
+             '- Conferences: ' + d.brands.join(', ') + '\n- Budget: ' + d.budget + '\n\nThanks!';
+  return LEAD_MAILTO + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+}
+function leadValidate(form, d) {
+  var firstBad = null;
+  ['name', 'email', 'company'].forEach(function(k) {
+    var el = form.elements[k];
+    var bad = !d[k] || (k === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d[k]));
+    el.classList.toggle('is-invalid', bad);
+    if (bad && !firstBad) firstBad = el;
+  });
+  ['interests', 'budget', 'consent'].forEach(function(k) {
+    var group = form.querySelector('.lead-group[data-group="' + k + '"]');
+    var bad = Array.isArray(d[k]) ? d[k].length === 0 : !d[k];
+    group.classList.toggle('is-invalid', bad);
+    if (bad && !firstBad) firstBad = group.querySelector('input');
+  });
+  if (firstBad) firstBad.focus({ preventScroll: true });   // mark + focus, but never scroll the page
+  leadFit();
+  return !firstBad;
+}
+function leadShowError(msg, d) {
+  var err = document.getElementById('lead-error');
+  err.innerHTML = msg + ' <a href="' + leadMailto(d) + '">Email us directly</a> instead.';
+  err.hidden = false;
+  leadFit();
+}
+// "No budget" = no sponsorship: untick + switch off the Sponsor chip, back on for any real budget
+function leadBudgetGate(form) {
+  var b = form.querySelector('input[name="budget"]:checked');
+  var none = !!b && b.value === 'No budget';
+  var sp = form.querySelector('input[name="interests"][value="Sponsor"]');
+  if (!sp) return;
+  if (none) sp.checked = false;
+  sp.disabled = none;
+  var chip = sp.closest('.lead-chip');
+  chip.classList.toggle('is-off', none);
+  if (none) chip.setAttribute('data-hint', 'no budget = no sponsorship'); else chip.removeAttribute('data-hint');
+}
+// Clear a group's "pick at least one" marker as soon as something is picked
+document.getElementById('lead-form').addEventListener('change', function(ev) {
+  var group = ev.target.closest('.lead-group');
+  if (group) group.classList.remove('is-invalid');
+  if (ev.target.classList) ev.target.classList.remove('is-invalid');
+  if (ev.target.name === 'budget') leadBudgetGate(this);
+  leadFit();
+});
+document.getElementById('lead-form').addEventListener('submit', function(ev) {
+  ev.preventDefault();
+  var form = this, d = leadCollect(form);
+  var err = document.getElementById('lead-error'); err.hidden = true;
+  if (!leadValidate(form, d)) return;
+  if (!LEAD_FORM_URL) { location.href = leadMailto(d); return; }   // endpoint not configured yet
+  var btn = document.getElementById('lead-submit');
+  btn.disabled = true; btn.textContent = 'Sending...';
+  var ctrl = ('AbortController' in window) ? new AbortController() : null;
+  var timer = ctrl ? setTimeout(function() { ctrl.abort(); }, 12000) : null;
+  fetch(LEAD_FORM_URL, { method: 'POST', body: JSON.stringify(d), signal: ctrl ? ctrl.signal : undefined })
+    .then(function(r) { return r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status)); })
+    .then(function(res) {
+      if (!res || !res.ok) throw new Error((res && res.error) || 'rejected');
+      var first = d.name.split(/\s+/)[0].replace(/[<>&"]/g, '');
+      var done = document.getElementById('lead-done');
+      done.innerHTML = "<strong>Thanks " + first + "!</strong> Check your inbox and spam, we'll be in touch soon.";
+      form.hidden = true; done.hidden = false;
+      if (typeof gtag === 'function') gtag('event', 'lead_form_submit', { brand: LEAD_BRAND });
+      leadFit();
+    })
+    .catch(function() {
+      btn.disabled = false; btn.textContent = 'Send';
+      leadShowError("Hmm, that didn't go through.", d);
+    })
+    .then(function() { if (timer) clearTimeout(timer); });
+});
+</script></div>
+  </div><!--//container-->
+</section><!--//sponsors-section-->
+
+
+
+
+
+
+
+<footer class="footer py-5 theme-bg-primary">
+    <div class="container text-center">
+
+        <ul class="social-list list-inline mb-4">
+            <li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+            <li class="list-inline-item me-3"><a href="mailto:hello@promptengineering.rocks"><i class="fas fa-envelope fa-fw"></i></a></li>
+            <li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+        </ul>
+        
+        <style>.footer-family { color: rgba(255,255,255,.85); font-size: .85rem; } .footer-family a { color: #fff; font-weight: 700; text-decoration: none; }
+          .footer-family a:hover, .footer-family a:focus { color: #FFEFC7; opacity: 1; text-decoration: none; }</style>
+        
+        <p class="footer-family mb-2">Our other brands: <a href="https://llmday.com/">LLMday</a>, <a href="https://www.conf42.com/">Conf42</a></p>
+        <p class="footer-family mb-4"><a href="/assets/tnc.pdf" target="_blank">Terms &amp; conditions</a> &middot; <a href="/assets/privacy.pdf" target="_blank">Privacy Policy</a> &middot; <a href="/llms.txt">llms.txt</a></p>
+
+    </div><!--//container-->
+</footer>
+
+
+<!-- Javascript -->
+<script defer src="/assets/plugins/bootstrap/js/bootstrap.bundle.min.js?v=d722fa9982"></script>
+<script defer src="/assets/plugins/smoothscroll.min.js?v=5d08587d4d"></script>
+<script defer src="/assets/plugins/gumshoe/gumshoe.polyfills.min.js?v=c16ae2d7c9"></script>
+<script defer src="/assets/js/main.js?v=66c966f305"></script>
+
+<script>
+/* Speaker shards lean up to 1 degree towards the cursor - desktop mouse only, off for reduced motion */
+(function shardTilt() {
+  if (!matchMedia('(hover: hover) and (pointer: fine)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var SEL = '.spk-glass .card:not(.talk-speaker):not(.talk-content)', MAX = 1;   /* talk pages hold still: easier to read (Marek 2026-10-31) */
+  var active = null, st = null, raf = 0;
+  function frame() {
+    raf = 0;
+    if (!st) return;
+    st.rx += (st.tx - st.rx) * .14; st.ry += (st.ty - st.ry) * .14;
+    st.card.style.transform = 'perspective(900px) rotateX(' + st.rx.toFixed(3) + 'deg) rotateY(' + st.ry.toFixed(3) + 'deg)';
+    if (Math.abs(st.tx - st.rx) + Math.abs(st.ty - st.ry) > .005) raf = requestAnimationFrame(frame);
+    else if (!st.on) { st.card.style.transform = ''; st = null; }
+  }
+  function kick() { if (!raf) raf = requestAnimationFrame(frame); }
+  function release() { if (st) { st.on = false; st.tx = st.ty = 0; kick(); } active = null; }
+  document.addEventListener('pointermove', function (e) {
+    if (e.pointerType !== 'mouse') return;
+    var card = e.target.closest ? e.target.closest(SEL) : null;
+    if (card !== active) {
+      release();
+      active = card;
+      if (card) st = { card: card, rx: 0, ry: 0, tx: 0, ty: 0, on: true };
+    }
+    if (!st || !active) return;
+    var r = active.getBoundingClientRect();
+    var m = Math.min(3, MAX * Math.max(1, 600 / r.width));   /* narrow cards lean further, so every card reads like a 1 degree event card */
+    st.tx = -((e.clientY - r.top) / r.height - .5) * m * 2;
+    st.ty = ((e.clientX - r.left) / r.width - .5) * m * 2;
+    kick();
+  }, { passive: true });
+  document.documentElement.addEventListener('pointerleave', release);
+})();
+</script>
+
+<script>/* rewrite_assets.py: reload when a newer copy of this page is out */(function(){var m=document.querySelector('meta[name="build"]');if(!m||!window.fetch)return;var mine=m.getAttribute('content'),busy=0,bar=null,seg=location.pathname.split('/')[1]||'',base=/^20\d\d-/.test(seg)?'/'+seg+'/':'/',key='';try{key=decodeURIComponent(location.pathname.slice(base.length))}catch(e){return}function live(j){var p=j&&j.pages;if(!p)return null;return p[key]||p[key+'index.html']||p[key+'.html']||p[key+'/index.html']||null}function engaged(){var a=document.activeElement;if(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))return true;var f=document.querySelectorAll('input,textarea');for(var i=0;i<f.length;i++){var e=f[i];if(/^(checkbox|radio)$/.test(e.type)?e.checked!==e.defaultChecked:(e.type!=='hidden'&&e.value!==e.defaultValue))return true}return !!document.querySelector('.modal.show')}function offer(){if(bar||!document.body)return;bar=document.createElement('div');bar.setAttribute('role','status');bar.style.cssText='position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:2000;display:flex;gap:12px;align-items:center;max-width:calc(100% - 32px);background:#111;color:#fff;padding:10px 12px 10px 18px;border-radius:999px;font:600 14px/1.3 Montserrat,sans-serif;box-shadow:0 4px 18px rgba(0,0,0,.3)';var t=document.createElement('span');t.textContent='This page was just updated (schedule, speakers or sponsors)';bar.appendChild(t);var b=document.createElement('button');b.type='button';b.textContent='Refresh';b.style.cssText='border:0;border-radius:999px;padding:6px 14px;font:inherit;cursor:pointer;background:#fff;color:#111';b.onclick=function(){location.reload()};bar.appendChild(b);document.body.appendChild(bar)}function check(auto){if(busy||document.visibilityState==='hidden')return;busy=1;fetch(base+'build.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(j){busy=0;var now=live(j);if(!now||now===mine)return;var again=false,k='fresh-reload:'+location.pathname;try{again=sessionStorage.getItem(k)===now;sessionStorage.setItem(k,now)}catch(e){}if(auto&&!again&&!engaged())location.reload();else offer()})['catch'](function(){busy=0})}check(true);document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')check(true)});addEventListener('pageshow',function(e){if(e.persisted)check(true)});setInterval(function(){check(false)},300000)})()</script>
+</body>
+</html>

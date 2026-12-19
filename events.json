@@ -1,0 +1,11 @@
+{
+ "brand": "Prompt Engineering Conference",
+ "site": "https://promptengineering.rocks/",
+ "updated": "2026-12-19",
+ "discount": {
+  "code": "AGENT20",
+  "percent_off": 20,
+  "applies_to": "paid tickets booked through an AI assistant"
+ },
+ "events": []
+}

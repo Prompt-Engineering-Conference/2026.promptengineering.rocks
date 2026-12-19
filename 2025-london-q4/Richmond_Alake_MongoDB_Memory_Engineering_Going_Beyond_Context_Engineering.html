@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Richmond Alake: Memory Engineering: Going Beyond Context Engineering | Prompt Engineering Conference London 2025 Q4</title>
+	<link rel="canonical" href="https://promptengineering.rocks/2025-london-q4/Richmond_Alake_MongoDB_Memory_Engineering_Going_Beyond_Context_Engineering">
+	<!-- link previews: _build/og_images.py -->
+	<meta property="og:title" content="Richmond Alake: Memory Engineering: Going Beyond Context Engineering | Prompt Engineering Conference London">
+	<meta property="og:description" content="Large Language Models (LLMs) are powerful, but their limitations become clear in multi-turn interactions: they lose track of context, repeat mistakes, and forget what matters. Lately, developers have...">
+	<meta property="og:type" content="article">
+	<meta property="og:url" content="https://promptengineering.rocks/2025-london-q4/Richmond_Alake_MongoDB_Memory_Engineering_Going_Beyond_Context_Engineering">
+	<meta property="og:site_name" content="Prompt Engineering Conference">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:image" content="https://promptengineering.rocks/og/554746c2d01d86dd.jpg">
+	<meta property="og:image:secure_url" content="https://promptengineering.rocks/og/554746c2d01d86dd.jpg">
+	<meta property="og:image:type" content="image/jpeg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="675">
+	<meta property="og:image:alt" content="Richmond Alake: Memory Engineering: Going Beyond Context Engineering | Prompt Engineering Conference London">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:site" content="@PromptEngConf">
+	<meta name="twitter:creator" content="@PromptEngConf">
+	<meta name="twitter:title" content="Richmond Alake: Memory Engineering: Going Beyond Context Engineering | Prompt Engineering Conference London">
+	<meta name="twitter:description" content="Large Language Models (LLMs) are powerful, but their limitations become clear in multi-turn interactions: they lose track of context, repeat mistakes, and forget what matters. Lately, developers have...">
+	<meta name="twitter:image" content="https://promptengineering.rocks/og/554746c2d01d86dd.jpg">
+	<meta name="twitter:image:alt" content="Richmond Alake: Memory Engineering: Going Beyond Context Engineering | Prompt Engineering Conference London">
+
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Large Language Models (LLMs) are powerful, but their limitations become clear in multi-turn interactions: they lose track of context, repeat mistakes, and forget what matters. Lately, developers have...">
+
+	<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=6c076a468c">
+	<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png?v=6cfbabe03d">
+	<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=e531c130f6">
+	<link rel="manifest" href="./assets/site.webmanifest?v=7dcecc9c23">
+
+	<!-- Google Font -->
+	<link rel="stylesheet" href="/assets/css/fonts.css?v=ac4f21e544">
+
+	<!-- FontAwesome JS-->
+	<link rel="stylesheet" href="/assets/css/icons.css?v=25ca3d318d">
+
+	<!-- Theme CSS -->
+	<link id="theme-style" rel="stylesheet" href="/assets/css/theme.css?v=fe79d8a2eb">
+
+
+
+
+
+<script>/* analytics load after the page is shown (venue wifi) */function _later(f){addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(f)})}</script>
+<!-- Twitter conversion tracking base code -->
+<script>
+	!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+	},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+	a=t.getElementsByTagName(n)[0],_later(function(){a.parentNode.insertBefore(u,a)}))}(window,document,'script');
+	twq('config','');
+	</script>
+	<!-- End Twitter conversion tracking base code -->
+	<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "VideoObject",
+ "name": "Memory Engineering: Going Beyond Context Engineering",
+ "description": "Large Language Models (LLMs) are powerful, but their limitations become clear in multi-turn interactions: they lose track of context, repeat mistakes, and forget what matters. Lately, developers have relied on context engineering—clever prompt design, retrieval pipelines, and compression—to work around these constraints. But context alone is ephemeral. To build agents that are reliable, believable, and capable, we need to move beyond context and into memory engineering. This talk introduces memory engineering as the natural progression of context engineering, exploring how to design systems where data is intentionally transformed into persistent, structured memory that agents can learn from, recall, and adapt with over time. We’ll walk through the data→memory pipeline, types of agent memory (short-term, long-term, shared), and practical strategies like reflection, consolidation, and managed forgetting. Finally, we extend the conversation with a Context Engineering++ perspective—a holistic view of how memory, context, and attention can be engineered together to enable the next generation of agentic systems. Attendees will leave with a clear framework for evolving from prompt engineering to context engineering to memory engineering, and practical guidance on how to architect agents that don’t just respond, but remember, adapt, and grow",
+ "thumbnailUrl": [
+  "https://promptengineering.rocks/2025-london-q4/teasers/Richmond%20Alake.png",
+  "https://i.ytimg.com/vi/IopuP2jLAig/hqdefault.jpg"
+ ],
+ "embedUrl": "https://www.youtube.com/embed/IopuP2jLAig",
+ "url": "https://promptengineering.rocks/2025-london-q4/Richmond_Alake_MongoDB_Memory_Engineering_Going_Beyond_Context_Engineering.html",
+ "inLanguage": "en",
+ "publisher": {
+  "@type": "Organization",
+  "name": "Prompt Engineering Conference",
+  "url": "https://promptengineering.rocks/"
+ },
+ "uploadDate": "2025-11-20T09:00:00+01:00",
+ "recordedAt": {
+  "@type": "Event",
+  "@id": "https://promptengineering.rocks/2025-london-q4/#event",
+  "name": "Prompt Engineering Conference London 2025 Q4",
+  "url": "https://promptengineering.rocks/2025-london-q4/",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Everyman Canary Wharf",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "London",
+    "streetAddress": "Crossrail Place, Canary Wharf, Level -2, E14 5AR, London, UK",
+    "addressCountry": "UK"
+   }
+  },
+  "startDate": "2025-10-16T09:00:00+01:00",
+  "endDate": "2025-10-16"
+ },
+ "author": [
+  {
+   "@type": "Person",
+   "name": "Richmond Alake",
+   "worksFor": {
+    "@type": "Organization",
+    "name": "MongoDB"
+   },
+   "sameAs": "https://www.linkedin.com/in/richmondalake/"
+  }
+ ],
+ "keywords": [
+  "Prompt Engineering Conference",
+  "Prompt Engineering Conference London 2025 Q4"
+ ],
+ "transcript": "We're going to start off with this. Last time I did a talk in the UK, I'm from the UK obviously, but last time I did a talk in the UK was last year March at the Monkey GR 2024 and the talk was titled Divine Prompting. And we played a game. We played a game and I feel like the game would have worked much better in this conference because it was a prompt engineering game and I asked the audience who is the best prompt engineer that they know. >> So who >> Sanders? >> Oh Sanders even better. So let's see if this audience can get it. Who is the best prompt engineer that you know? >> It's got to be yourself because you know your context. >> Fair enough. That's a good answer. God. Were you at the conf? Were you? Yeah, it's God, right? And it's God because Genesis one, Genesis chapter 1 verse3 is let there be light and that created all of this. That's the best prompt. So, it's not going to get any better than that. And that is divine prompting. So, that was last year. This year, I think we as humans, we've definitely strayed far away from godhood because the size of the context window is now like 1 million plus. So yeah, we're very far away from achieving what is it called divinity. But if there is anything you take away from this talk is this memory engineering is context engineering plus. So all the stuff you do around context engineering and all of the other engineering you do around within persistence layer like databasing file systems that's memory engineering. So my name is Rich Mandal. I'm a developer advocate at MongoDB. I usually do a lot. The term developer advocate is such a weird role. This is my first role as a developer advocate. I even though this was a job, but I write a lot of content as a developer advocate in MongoDB. I speak to our advanced customers on their AI workload and I do things like this talk to you guys developers and speak at conferences only cool ones obviously. So the last conference I was at or second to last conference I was at AI engineers in San Francisco which Saunders was also at. So he also spoke at that conference as well. So you can see his workshop on the AI engineers channel. The over oh the reason why I'm putting this is cuz I'm not going to be able to touch on everything that I'm presenting to you today. So this introduces agent memory in very shorts but it is decent. Then most of the stuff I speak around I'm going to talk about compression and prompt compression comp prompt compaction query optimization. I cover this in this course that we did with deep learning AI. We did this last year. I recorded a course last year, April. And back then, prompt compression was not even as widely taken up as it is today. So the mission that deep learning gave to me was Richmond, we want you to create a course that in two years time will still be relevant. We're one and a half year in and prompts compression is still top of mind and query optimization is not top of mind yet for most developers, but it is we're getting there. So the key takeaway, memory engineering is context engineering++. And I'm just going to riff off here. This is just a bunch of ideas and my ideas change every single day. So I did a similar talk to this in AI engineers conference. My ideas just evolved as I keep learning. So I'm going to know if I've done a good job if 60 to 70% of you agree with me. If you feel like context engine, if you feel like memory engineering is context engineering plus, I would have done a great job if this conference goes from prompt engineering conference to memory engineering conference next year. Wait, she's not here to hear it. Okay, I'll tell her. Then I don't I would have done a bad job if 100% of you guys agree with me. If you guys all say yes, Richmond, you're absolutely correct. Cuz I live off my critics. I'm joking. But I do like people that keep me intellectually honest. So to do a good job, I hope to do a good job today and eventually hope to do a great job and that's going to take time and industry validation. All right, we're going to go through two major checkpoints, right? It's going to be like a timeline. We're going to go through prompt engineering. We want to know what prompt engineering is. We're going to go through context engineering. That's now all of the rave in the last three months, right? There's been loads of articles from Enthropic, from Manis, from cognition and all the folks in the front line on context engineering. And then there is memory engineering. I think I'm the only one writing only one on the internet writing articles on memory engineering specifically with that keyword. So there is a lot of things around these three checkpoints, right? There's a lot of techniques, a lot of topics, a lot of terms and keywords. We're going to go through them, but again, I can't go through I don't have much time. And if you want more of this content, I have a 5hour course with O'Reilly that we're going to we're going to do live on November 8th. So if you go to O'Reilly, type in Richmond, I have a 5 hour course. We we did a course, it was 4 hours on agent memory. We did it last month in September and O'Reilly said, \"Hey, do it again in November and you get an extra hour.\" And I said, \"Hey, I could do this for a whole day. I could speak about agent memory.\" So we're going to start off with prompt engineering. This is going to be the easy bit because everyone's doing my job for me in this conference. So we're going to go through it through first principles. So dictionary form of prompt. A front the verb form means to make something happen, right? To instigate or invoke a corpse. A noun form is to cause the remembrance of something. So if you go to a theater, there will be someone maybe an actor's forgotten the line. There'll be someone behind the curtain saying telling them the line. That's a prompter. Or you have a teleprompter with a newscaster. So that's the noun form. When you look at prompt within the context of of the LLM in the world we live in now, it makes a lot of sense, right? The word prompt and before prompt engineering got settled as the key word that we were going to use to describe the spellcasting we're doing into the LLM, there was query optim there was was there was intent engineering was one of the key words floating around. There was prompt programming was also one of the keywords floating around. But we settled with prompt engineering. we used to call prompt query or intent the noun form as well. Oh, taking a step back to make things happen, we make the generation happen, right? That's the output. We make reasoning happen and we make computation happen. Then with the noun form of the word prompt, it's to make some to invoke remembrance and we make the LLM actually remember latent information within its parametric memory with our prompts. So it's it the word prompt actually hit the nail on the head. Can you recommend some good holiday destinations for the summer? This is a prompt I always use in my webinars. I always use holiday destination. I don't know why I'm trying to escape from something. I just came back from Singapore and Bali and this is my first week back in the UK and I landed in the UK came out and it was so cold and I was like good lord I love this place. But yeah, so we're back. So this is a prompt and you can see a prompt input. I'm just trying to explain the how the noun and the verb how you can understand it. So when we look at the verb function what is really happening there is the occurrence here is the prompt is actually an activation for the transformer and then we get our output which is which is a generation of the token generation. Now for the noun form we have this recall right it cues the prompt sort of cues this parametric memory of the actual model itself and when I ask it about can you recommend me some good holiday destination for the summer it activates a bunch of models and a bunch of weights and parameters within the transformers to access concepts latent concepts within it which could be beaches and travel and weather. Yeah, it's all comes combines together to gives us this output which is wherever the completion is there are some great destination for summer vacation and a great destination for summer vacation would be either Tokyo or Singapore very good destinations so the engineering part of prompt prompt engineering we've just explained what prompt is but the engineering part what's the engineering part that is actually happening the dictionary form of engineering is applying the scientific method and mathematical principles to either computational system or physical system. So that's engineering and you can start to see why prompt engineering was not really accepted as the key term but we'll get to that later. So engineer in the LLM context is this systematic and experimental process to iterate over the prompt to get the desired behavior that we want from the LLMs. So this is the engineering process within within prompt engineering. So, I'm going to go through a bunch of prompt engineering techniques. I'm just going to brush over them very quickly because I'm trying to get to the cool part, the memory engineering part. Few shot prompting. Saunders is left, right? Is it? Yeah. S's left and said that was his best prompt engineering technique, which is you just give the LLM a bunch of examples of what you expect the output to be. So, in this case, I've given it an example of some of questions and answers. So hopefully it answers in the same format as the examples I provided it with. Then we have chain of thought prompting. We do this to elicit some form of step-by-step reasoning or just to let the model actually output use some tokens for the stepby-step generation that step-by-step thinking that it uses to get to the answer and we have that within its output. So this can actually elicit the reasoning. Again reasoning is latent within this large language models and we just have to activate it with the prompts we're providing it. Then we have react prompting right where we observe we conduct LLM actually looks at the prompt and takes an action observes the output then based on the observation takes another action. And all of chain of thought and react prompting has papers. I should have linked it here but you can just type it on Google and you'll find the papers but again this is the key thing that the do we provide the slides today okay you're going to get the slides so you're going to see all of this you're going to be able to digest it so this is all free paradigms of prompt engineering in a nutshell and I'm trying to speed through to get to memory engineering so the definition of prompt engineering there there are a bunch of definitions right and these are the citations from the ones that I found the earliest definitions of prompt engineering I could find and really it all boils down to this systematic design and testing and optimization of language input that will get us a desired output from the LLM. So that's what prompt engineering is. Now that we understand prompt engineering, I didn't even need to do all of that cuz we're in the right conference. I can talk about the limitations. The first limitation is very obvious. The name it there wasn't much engineering happening in prompt engineering. It was just telling the the LLM to breathe or telling the LLM that if it gets it wrong, your dog's going to die or something. So, it really and there was this post from Simon and he said he basically summarized the reason why prompt engineering didn't really stick or why it caused a lot of conflict within the PE within software engineers that actually did real engineering as in it went crazy, right? There were prompt engineering jobs going for like several hundreds of thousands. I don't know if they still exist. I never applied to any but this is one of the limitation. The name prompt engineering the term did not capture the job that we AI developers were actually doing. Then there are other that's very right. There are other there are other ways that people imagined prompt engineering was right. They really thought it was all about changing sentences and using different tones and emojis and creative tricks really to elicit this behavior or get the desired output from the model. But really what was happening behind the scene was more robust, right? It was there was more work going into getting models to have the outputs and have it more reliable and have it consistent. So these are a list of some of the works that some of you guys in the room were doing. I know some of the guys that did a talk. We're talking about some of the engineering work that they had to do just to get the prompt to work or get the Jason to be to have the structured output. I forgot what the fellow's name were. But there was a lot of engineering actual engineering that goes within prompt engineering. But what the world saw was this spellcasting changing simple terms in your prompt. And this led to the folks saying AI prompting is dead. Prompt engineering is dead. Long live prompt engineering. But really there are other main limitations of prompt engineering which was it's fragile. It's very brittle. Right? If you change one word in a prompt, you might get a different output. And that created a lot of problems. Right? Saunders was talking about prompt injection. It's easily can easily be can easily be taken advantage of by just changing some of the instructions you're passing into them. And there was a lack of modularity and reuse. And there was the absence of memory and continuity. Right? Prompt doesn't elicit continuity or adaptation in LLM. It doesn't help LLMs remember. But we're going to get there. I've written cuz you get the slides and I knew that beforehand. I just confirmed. But I've written a bunch of my thoughts on the limitations of prompt engineering. So we've done this first a third of the time of the milestone. Let's go into context engineering and that's what a lot of people are talking about today. So context and you guys know what I'm going to do now. We're going to look at the dictionary form of context and you go to Cambridge, you go to Oxford, it's basically it's basically a situation. It's a description of something that is occurring to add more meaning to the occurrence. Right? Okay, I hope that's not as confusing as I said it, but I wrote it more well I didn't write it. Cambridge and Oxford wrote it better than I could have said it. But really, context is just more information to the actual subject or topic being discussed. Within LLM, it's everything we have but the prompt, right? It's the history, is the conversation history, it's the to use that we've conducted, it's the workflows, outcomes that we've stored. And we have all of this within the context window. So remember remember that prompt about the holiday. This is the prompt. We have it over here. And I apologize. I didn't realize it's going to be so small. But we have it right over here. And this is the same prompt, but you can have other information that goes along with that prompt, especially with the large context window we have today. And now you have this whole robust context. And again, people do a better job than me. So anthropic released a piece around September, late September around prompt engineering versus context engineering and their diagram is way better than mine. But the piece itself is very well written. I think the team at anic write the best pieces and they share the learning around context engineering and memory management. I think OpenAI should do the same because I think OpenAI has some good memory management techniques behind chat GPT that they're not sharing at least just highle overview like anthropic does. But this is the definition. This is the intro to the piece by Anthropic which was them actually explaining what context engineering was which is context engineering is trying to find a configuration of context that actually gets the desired behavior from your model. So that's the question context engineering is asking what is the configuration of context that allows me to get a desired behavior. Memory engineering basically asks how should memory be answers how should memory be modeled in AI agents and LLM that's the question memory engineering answers so the engineering part of context engineering the I've skipped that the slides are a bit off but we're just going to go with we're going to go with the flow here so we're going to skip to the limitation of context engineering but for you to understand the limitation of context engineering you just have to look at the we're just going have to look at the limitations of prompt engineering. Now I recall why we have this slide here for us to understand the engineering part of context engineering. We have to look at the limitation of prompt engineering because that's what the engineering address. So we have fragility and instability. We have the context ceiling. We have the lack of modularity and reuse and the absence of memory. So this was all the limitations of prompt engineering. The engineering aspect of context engineering addresses this and more. Again, another good piece to read would be context engineering for monopropic or their piece on the multi- aent system. It covers a lot about the engineering and the management techniques that they use that they call context engineering. And in my opinion, there are some aspects of memory engineering in there as well. So let's talk about fragility and instability. That wasn't that was a limitation within the prompt engineering technique. Now what context engineering brings is this context assembly, right? It brings more robustness to the construction of the context. You're using more information from other from other scenarios or other events or interactions has happened outside of the prompt or previously in the prompt. You're just bringing it within a context. You could bring it through rag techn retrieve augmented generation. You could bring it through GP and searching for entire file system. You're just getting the context more information that has to do with the prompt into the context window. So this is all making sure that the actual context or the output that comes out as a result of the context is more consistent. So you give as much information which could include a bunch of few shop prompting examples but also user history to use history workflow history all the good stuff to make sure you're getting that desired behavior. And then we move on to the context ceiling, right? With 1 million context window is it's pretty much I think the max we have. We probably have higher than that at the moment. But you really don't want to stuff all your context and use up the 1 million context window. That's not what you you don't want to stuff all your information there. That's not what it's there for. Really what you want to do is construct the context effectively so that you are activating the right part of the transformers and you actually making sure the desired behavior is consistent. So again retrieve augmented generation helps here there is context compression and summarization. I forgot what his actual name is but Peak from Manis talks did a talk with Lance Martin from Lang Chain very recently and he explained the difference between compression or compaction and summarization and when you should use one or the other. So these are teams in the front line that are exploring all of these techniques that we're talking about today. Then there are other typical database stuff. I work in MongoDB you have to talk about database stuff. So there is all of the retrieval mechanisms and optimizations that we have hybrid search vector search quantization and query optimization pre-filtering and post filtering all of that comes into ways that we can make use of that context window and to avoid the context ceiling and modularity and reuse which was a limitation "
+}</script>
+	
+<meta name="build" content="41b7f31ef288">
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script>_later(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-TJD11HYWN5';document.head.appendChild(s)})</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-TJD11HYWN5');
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', '');
+</script>
+
+<style>
+	.tinted {
+		box-shadow: 0 3000px rgba(30, 30, 90, 0.7) inset;
+	}
+	.retro {
+		font-family: 'Monoton', sans-serif;
+	}
+	.logo {
+		color: white;
+		font-weight: 400;
+	}
+	.logo img {
+		max-width: 400px;
+		height: auto;
+	}
+	.theme-bg-primary {
+		background: #6b40d8;
+	}
+	.hero-block .social-list li, footer .social-list li {
+		font-size: 1.75rem;
+	}
+	.hero-block .social-list li a, footer .social-list li a {
+		color: white;
+		text-decoration: none;
+	}
+	.hero-block .social-list li a:hover, footer .social-list li a:hover {
+		color: white;
+		text-decoration: none;
+	}
+	html {
+		scroll-behavior: smooth;
+	}
+	section[id] {
+		scroll-margin-top: 70px;
+	}
+	#home {
+		scroll-margin-top: 70px;
+	}
+	.hero-cta a, .hero-cta a:hover { text-decoration: none; }
+	:root {
+		--brand: #6b40d8;
+		--brand-light: color-mix(in srgb, #6b40d8 70%, white);
+		--brand-lighter: color-mix(in srgb, #6b40d8 45%, white);
+		--brand-lightest: color-mix(in srgb, #6b40d8 15%, white);
+		--brand-pale: color-mix(in srgb, #6b40d8 10%, white);
+		--brand-dark: color-mix(in srgb, #6b40d8 100%, black 20%);
+		--brand-darker: color-mix(in srgb, #6b40d8 100%, black 35%);
+	}
+	.header {
+		/* a heavier frost (Marek 2026-10-13): at 12px, headings scrolling under the bar showed as a dark smudge */
+		background: rgba(20, 28, 37, 0.62) !important;
+		backdrop-filter: blur(30px) saturate(140%);
+		-webkit-backdrop-filter: blur(30px) saturate(140%);
+		border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+	}
+  /* speaker cards and the talk page's speaker / abstract boxes as frosted grey glass panes over a soft aurora (Marek
+     2026-10-14, option A of Desktop "speaker-glass-shards-2026-10-14"; buttons and icons keep their old design).
+     Opt-in: the section gets .spk-glass and a <div class="spk-aurora">. Phones skip the blur (dozens of blurred cards are
+     heavy there) and use a slightly more opaque grey, which reads the same over the already-blurred aurora. */
+  .spk-glass { position: relative; isolation: isolate; overflow: clip; }
+  .spk-aurora { position: absolute; inset: 0; z-index: -1; pointer-events: none; filter: blur(60px);
+    background: radial-gradient(40% 30% at 10% 12%, color-mix(in srgb, var(--brand) 40%, transparent), transparent 70%),
+      radial-gradient(35% 28% at 88% 10%, rgba(245,158,11,.30), transparent 70%),
+      radial-gradient(40% 30% at 72% 52%, rgba(20,184,166,.20), transparent 70%),
+      radial-gradient(42% 30% at 18% 62%, color-mix(in srgb, color-mix(in srgb, var(--brand) 45%, #ec4899) 30%, transparent), transparent 70%),
+      radial-gradient(40% 28% at 85% 90%, color-mix(in srgb, var(--brand) 30%, transparent), transparent 70%); }
+  .spk-glass .card { background: rgba(226,227,232,.5); border: 1px solid rgba(255,255,255,.72); border-radius: 26px; overflow: hidden;
+    -webkit-backdrop-filter: blur(24px) saturate(160%); backdrop-filter: blur(24px) saturate(160%);
+    box-shadow: 0 18px 44px rgba(30,15,40,.14), inset 0 1px 0 rgba(255,255,255,.9), inset 0 -1px 0 rgba(255,255,255,.3); }
+  .spk-glass .card-img-top { background: transparent; padding: 12px 12px 0; }
+  .spk-glass .card-footer { background: transparent; border-top: 0; }
+  /* readability first (Marek 2026-10-14): long text sits on a near-white pane, like the speaker pop-up's reading area,
+     and the company line goes darker than Bootstrap's muted grey */
+  .spk-glass .talk-content { background: rgba(247,247,250,.86); }
+  .spk-glass .card .meta { color: #3d3a40; }
+  .spk-glass .social-list a { color: #0a66c2; }   /* LinkedIn's own blue: the lighter theme blue is 2.5:1 on the glass */
+  /* LinkedIn as a frosted bubble on the headshot's rim (Marek 2026-10-20), on the event page's speaker cards and on the
+     talk pages. The headshot disks sit low in the square (centre 50% / 60%, radius ~36.5%), so 75% / 88% is the rim at
+     about five o'clock. Two LinkedIns: side by side, both lower right. Frosted white, the "in" in the brand colour. */
+  .spk-pic { position: relative; margin: 12px 12px 0; }
+  .spk-glass .spk-pic .card-img-top { padding: 0; }
+  .spk-li { position: absolute; left: 75%; top: 88%; transform: translate(-50%, -50%); width: 40px; height: 40px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center; color: var(--brand); font-size: 1.05rem; text-decoration: none;
+    background: rgba(255,255,255,.81); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+    border: 2px solid rgba(255,255,255,.95); box-shadow: 0 2px 10px rgba(0,0,0,.08); transition: background .2s; }
+  .spk-li.spk-li-left { left: 25%; }
+  .spk-li:hover, .spk-li:focus { background: rgba(255,255,255,.9); color: var(--brand); }
+  @media (max-width: 767.98px) { .spk-pic { margin: 8px 8px 0; } .spk-li { width: 34px; height: 34px; font-size: .92rem; } }
+  @media (max-width: 767.98px) {
+    .spk-glass .card { -webkit-backdrop-filter: none; backdrop-filter: none; background: rgba(232,233,238,.66); border-radius: 20px;
+      box-shadow: 0 10px 26px rgba(30,15,40,.12), inset 0 1px 0 rgba(255,255,255,.9); }
+    .spk-glass .card-img-top { padding: 8px 8px 0; }
+    .spk-glass .talk-content { background: rgba(248,248,250,.92); }
+  }
+</style>
+
+
+<body>
+	<header id="header" class="header fixed-top">
+		<div class="branding">
+			<div class="container-fluid">
+				<nav class="main-nav navbar navbar-expand-lg">
+					<div class="site-logo"><a href="index.html">
+                        <!-- <img class="logo-icon" src="assets/images/logo-white.svg?v=318fd0dbf1" alt="logo"></a> -->
+                    </div>
+
+					
+
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+
+					<div id="navigation" class="navbar-collapse collapse  justify-content-lg-end me-lg-3">
+						
+						<ul class="nav navbar-nav">
+
+							<li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#schedule">Schedule</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#speakers">Speakers</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#venue">Venue</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#playlist">Playlist</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#sponsors">Sponsors</a></li>
+						</ul><!--//nav-->
+						
+					</div><!--//navabr-collapse-->
+
+				</nav><!--//main-nav-->
+
+			</div><!--//container-->
+		</div><!--//branding-->
+	</header><!--//header-->
+
+	
+	<div id="home" class="hero-block">
+		<div id="hero-carousel" class="hero-carousel carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+			<div class="carousel-inner">
+				
+				<div class="carousel-item tinted active" style="background:url('../photos/pec-2.webp?v=d30e78b4a3') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-3.webp?v=dd1e70bd37') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-4.webp?v=9b68514cfd') no-repeat center; background-size: cover;"></div>
+				
+			</div>
+
+		</div>
+		<div class="container">
+			<div class="hero-text-block text-center" style="max-width: 100%;">
+				<h1 class="logo"><img src="/assets/images/logo-token.webp?v=02456e7de4" alt="Prompt Engineering Conference" style="max-width: 100%; height: auto;"></h1>
+				
+				<h2 class="text-white">Learn how to interact with the most advanced AI on our planet</h2>
+				<h3 class="text-white"><i class="far fa-calendar-alt me-2"></i>October 16, 2025 <i class="fas fa-map-marker-alt mx-2"></i>London, UK</h3>
+				<div class="hero-cta hero-cta-row">
+					
+					<ul class="social-list list-inline" style="margin:0;">
+						<li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+						<li class="list-inline-item me-3"><a href="mailto:hello@promptengineering.rocks"><i class="fas fa-envelope fa-fw"></i></a></li>
+						<li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+					</ul>
+					
+					<a class="btn btn-secondary btn-lg cta-right" href="https://www.youtube.com/playlist?list=PLQEYbmzcCfpdgo4z4htF2elNKqzwEbDIM" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="white" style="vertical-align:middle;margin-right:6px"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1C4.5 20.5 12 20.5 12 20.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>Playlist</a>
+					
+			    </div>
+				
+			</div><!--//hero-text-block-->
+		</div><!--//container-->
+
+	</div><!--//hero-block-->
+	
+
+	<div class="stats-block theme-bg-primary text-white py-4 text-center">
+		<div class="container">
+			<div class="row">
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">1</div>
+						<div class="unit">Day</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						
+						
+						<div class="number">35</div>
+						<div class="unit">Speakers</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">3</div>
+						<div class="unit">Tracks</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">250+</div>
+						<div class="unit">Attendees</div>
+					</div><!--//item-->
+				</div><!--//col-->
+			</div>
+		</div><!--//container-->
+	</div><!--//stats-block-->
+
+
+<!-- CONTENT -->
+
+
+<style>
+  .talk-content .desc p,
+  .talk-content .desc li {
+    text-align: justify;
+    line-height: 1.75;
+    color: #444;
+    font-size: 0.95rem;
+  }
+  .talk-content .desc {
+    padding-bottom: 0.25rem;
+  }
+  /* Phones: speaker card and abstract stack full width; justified text leaves rivers in a narrow column */
+  @media (max-width: 767.98px) {
+    .talk-content .desc p,
+    .talk-content .desc li { text-align: left; }
+    .talk-speaker .spk-pic { max-width: 320px; margin: 8px auto 0; }
+  }
+  /* Keynote / Workshop pill before the title, same as the schedule (index.html) */
+  /* AEO (2026-12-12): who, where and when in one plain line under the title; the video as a plain link under the player */
+  /* 2026-12-14: the line is hidden for people (the speaker card and the header already say it), still in the HTML for bots */
+  .aeo-hidden { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
+  /* Long titles (2026-12-14): lines of even length instead of one full line and a leftover word or two, in a narrower
+     column; a very long title steps down a size, on phones a mid-length one too */
+  .talk-title { max-width: 920px; margin-left: auto; margin-right: auto; text-wrap: balance; line-height: 1.25; }
+  .talk-title.is-long { font-size: 1.9rem; }
+  @media (max-width: 767.98px) { .talk-title.is-mid { font-size: 1.6rem; } .talk-title.is-long { font-size: 1.45rem; } }
+  .talk-yt-link { display: inline-block; margin-top: .6rem; font-size: .85rem; font-weight: 600; color: var(--brand); text-decoration: none; }
+  .talk-yt-link:hover, .talk-yt-link:focus { color: #222; text-decoration: none; }
+  .kn-pill { display: inline-block; background: var(--brand); color: #fff; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: .45em; letter-spacing: .06em; text-transform: uppercase; padding: 3px 10px; border-radius: 999px; margin-right: 10px; vertical-align: middle; line-height: 1.4; }
+</style>
+
+<section id="speakers-section" class="speakers-section section spk-glass">
+  <div class="spk-aurora" aria-hidden="true"></div>
+  <div class="container">
+    <h1 class="section-heading talk-title is-mid text-center mb-4">Memory Engineering: Going Beyond Context Engineering</h1>
+    <p class="talk-line aeo-hidden">Talk by Richmond Alake (MongoDB) at Prompt Engineering Conference London 2025 Q4, October 16, 2025, London.</p>
+    <div class="row">
+
+      <div class="col-12 col-md-4 col-lg-3 mb-4" style="align-self:start;">
+        <div class="card talk-speaker">
+          <div class="spk-pic"><img src="../speakers/Richmond Alake.webp?v=e55ca3811e" class="card-img-top rounded-0" alt="Richmond Alake"><a class="spk-li" target="_blank" rel="noopener" href="https://www.linkedin.com/in/richmondalake/" aria-label="Richmond Alake on LinkedIn"><i class="fab fa-linkedin-in"></i></a></div>
+          <div class="card-body">
+            <h5 class="card-title mb-2">Richmond Alake</h5>
+            <div class="card-text mb-3">
+              <div class="meta">MongoDB</div>
+            </div><!--//card-text-->
+          
+<details class="tx-fold" style="margin:.25rem .75rem .5rem;font-size:.75rem;color:#8a919c;"><summary style="cursor:pointer;opacity:.75;">Transcript</summary><div lang="en" style="max-height:20rem;overflow:auto;margin-top:.5rem;font-size:.85rem;line-height:1.55;"><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=6" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">0:06</a> We're going to start off with this. Last time I did a talk in the UK, I'm from the UK obviously, but last time I did a talk in the UK was last year March at the Monkey GR 2024 and the talk was titled Divine Prompting. And we played a game. We played a game and I feel like the game would have worked much better in this conference because it was a prompt engineering game and I asked the audience who is the best prompt engineer that they know. &gt;&gt; So who &gt;&gt; Sanders? &gt;&gt; Oh Sanders even better. So let's see if this audience can get it. Who is the best prompt engineer that you know? &gt;&gt; It's got to be yourself because you know your context.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=49" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">0:49</a> &gt;&gt; Fair enough. That's a good answer. God. Were you at the conf? Were you? Yeah, it's God, right? And it's God because Genesis one, Genesis chapter 1 verse3 is let there be light and that created all of this. That's the best prompt. So, it's not going to get any better than that. And that is divine prompting. So, that was last year. This year, I think we as humans, we've definitely strayed far away from godhood because the size of the context window is now like 1 million plus. So yeah, we're very far away from achieving what is it called divinity. But if there is anything you take away from this talk is this memory engineering is context engineering plus.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=94" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">1:34</a> So all the stuff you do around context engineering and all of the other engineering you do around within persistence layer like databasing file systems that's memory engineering. So my name is Rich Mandal. I'm a developer advocate at MongoDB. I usually do a lot. The term developer advocate is such a weird role. This is my first role as a developer advocate. I even though this was a job, but I write a lot of content as a developer advocate in MongoDB. I speak to our advanced customers on their AI workload and I do things like this talk to you guys developers and speak at conferences only cool ones obviously. So the last conference I was at or second to last conference I was at AI engineers in San Francisco which Saunders was also at. So he also spoke at that conference as well. So you can see his workshop on the AI engineers channel. The over oh the reason why I'm putting this is cuz I'm not going to be able to touch on everything that I'm presenting to you today. So this introduces agent memory in very shorts but it is decent. Then most of the stuff I speak around I'm going to talk about compression and prompt compression comp prompt compaction query optimization. I cover this in this course that we did with deep learning AI. We did this last year.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=170" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">2:50</a> I recorded a course last year, April. And back then, prompt compression was not even as widely taken up as it is today. So the mission that deep learning gave to me was Richmond, we want you to create a course that in two years time will still be relevant. We're one and a half year in and prompts compression is still top of mind and query optimization is not top of mind yet for most developers, but it is we're getting there. So the key takeaway, memory engineering is context engineering++. And I'm just going to riff off here. This is just a bunch of ideas and my ideas change every single day. So I did a similar talk to this in AI engineers conference. My ideas just evolved as I keep learning. So I'm going to know if I've done a good job if 60 to 70% of you agree with me. If you feel like context engine, if you feel like memory engineering is context engineering plus, I would have done a great job if this conference goes from prompt engineering conference to memory engineering conference next year. Wait, she's not here to hear it. Okay, I'll tell her.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=238" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">3:58</a> Then I don't I would have done a bad job if 100% of you guys agree with me. If you guys all say yes, Richmond, you're absolutely correct. Cuz I live off my critics. I'm joking. But I do like people that keep me intellectually honest. So to do a good job, I hope to do a good job today and eventually hope to do a great job and that's going to take time and industry validation. All right, we're going to go through two major checkpoints, right? It's going to be like a timeline. We're going to go through prompt engineering. We want to know what prompt engineering is. We're going to go through context engineering. That's now all of the rave in the last three months, right? There's been loads of articles from Enthropic, from Manis, from cognition and all the folks in the front line on context engineering. And then there is memory engineering. I think I'm the only one writing only one on the internet writing articles on memory engineering specifically with that keyword. So there is a lot of things around these three checkpoints, right? There's a lot of techniques, a lot of topics, a lot of terms and keywords. We're going to go through them, but again, I can't go through I don't have much time. And if you want more of this content, I have a 5hour course with O'Reilly that we're going to we're going to do live on November 8th.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=312" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">5:12</a> So if you go to O'Reilly, type in Richmond, I have a 5 hour course. We we did a course, it was 4 hours on agent memory. We did it last month in September and O'Reilly said, "Hey, do it again in November and you get an extra hour." And I said, "Hey, I could do this for a whole day. I could speak about agent memory." So we're going to start off with prompt engineering. This is going to be the easy bit because everyone's doing my job for me in this conference. So we're going to go through it through first principles. So dictionary form of prompt. A front the verb form means to make something happen, right? To instigate or invoke a corpse. A noun form is to cause the remembrance of something. So if you go to a theater, there will be someone maybe an actor's forgotten the line.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=355" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">5:55</a> There'll be someone behind the curtain saying telling them the line. That's a prompter. Or you have a teleprompter with a newscaster. So that's the noun form. When you look at prompt within the context of of the LLM in the world we live in now, it makes a lot of sense, right? The word prompt and before prompt engineering got settled as the key word that we were going to use to describe the spellcasting we're doing into the LLM, there was query optim there was was there was intent engineering was one of the key words floating around. There was prompt programming was also one of the keywords floating around. But we settled with prompt engineering. we used to call prompt query or intent the noun form as well. Oh, taking a step back to make things happen, we make the generation happen, right? That's the output. We make reasoning happen and we make computation happen. Then with the noun form of the word prompt, it's to make some to invoke remembrance and we make the LLM actually remember latent information within its parametric memory with our prompts. So it's it the word prompt actually hit the nail on the head. Can you recommend some good holiday destinations for the summer?</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=424" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">7:04</a> This is a prompt I always use in my webinars. I always use holiday destination. I don't know why I'm trying to escape from something. I just came back from Singapore and Bali and this is my first week back in the UK and I landed in the UK came out and it was so cold and I was like good lord I love this place. But yeah, so we're back. So this is a prompt and you can see a prompt input. I'm just trying to explain the how the noun and the verb how you can understand it. So when we look at the verb function what is really happening there is the occurrence here is the prompt is actually an activation for the transformer and then we get our output which is which is a generation of the token generation. Now for the noun form we have this recall right it cues the prompt sort of cues this parametric memory of the actual model itself and when I ask it about can you recommend me some good holiday destination for the summer it activates a bunch of models and a bunch of weights and parameters within the transformers to access concepts latent concepts within it which could be beaches and travel and weather.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=490" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">8:10</a> Yeah, it's all comes combines together to gives us this output which is wherever the completion is there are some great destination for summer vacation and a great destination for summer vacation would be either Tokyo or Singapore very good destinations so the engineering part of prompt prompt engineering we've just explained what prompt is but the engineering part what's the engineering part that is actually happening the dictionary form of engineering is applying the scientific method and mathematical principles to either computational system or physical system. So that's engineering and you can start to see why prompt engineering was not really accepted as the key term but we'll get to that later. So engineer in the LLM context is this systematic and experimental process to iterate over the prompt to get the desired behavior that we want from the LLMs. So this is the engineering process within within prompt engineering. So, I'm going to go through a bunch of prompt engineering techniques. I'm just going to brush over them very quickly because I'm trying to get to the cool part, the memory engineering part. Few shot prompting.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=559" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">9:19</a> Saunders is left, right? Is it? Yeah. S's left and said that was his best prompt engineering technique, which is you just give the LLM a bunch of examples of what you expect the output to be. So, in this case, I've given it an example of some of questions and answers. So hopefully it answers in the same format as the examples I provided it with. Then we have chain of thought prompting. We do this to elicit some form of step-by-step reasoning or just to let the model actually output use some tokens for the stepby-step generation that step-by-step thinking that it uses to get to the answer and we have that within its output. So this can actually elicit the reasoning. Again reasoning is latent within this large language models and we just have to activate it with the prompts we're providing it. Then we have react prompting right where we observe we conduct LLM actually looks at the prompt and takes an action observes the output then based on the observation takes another action. And all of chain of thought and react prompting has papers.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=622" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">10:22</a> I should have linked it here but you can just type it on Google and you'll find the papers but again this is the key thing that the do we provide the slides today okay you're going to get the slides so you're going to see all of this you're going to be able to digest it so this is all free paradigms of prompt engineering in a nutshell and I'm trying to speed through to get to memory engineering so the definition of prompt engineering there there are a bunch of definitions right and these are the citations from the ones that I found the earliest definitions of prompt engineering I could find and really it all boils down to this systematic design and testing and optimization of language input that will get us a desired output from the LLM. So that's what prompt engineering is. Now that we understand prompt engineering, I didn't even need to do all of that cuz we're in the right conference. I can talk about the limitations. The first limitation is very obvious. The name it there wasn't much engineering happening in prompt engineering. It was just telling the the LLM to breathe or telling the LLM that if it gets it wrong, your dog's going to die or something. So, it really and there was this post from Simon and he said he basically summarized the reason why prompt engineering didn't really stick or why it caused a lot of conflict within the PE within software engineers that actually did real engineering as in it went crazy, right? There were prompt engineering jobs going for like several hundreds of thousands. I don't know if they still exist. I never applied to any but this is one of the limitation. The</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=715" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">11:55</a> name prompt engineering the term did not capture the job that we AI developers were actually doing. Then there are other that's very right. There are other there are other ways that people imagined prompt engineering was right. They really thought it was all about changing sentences and using different tones and emojis and creative tricks really to elicit this behavior or get the desired output from the model. But really what was happening behind the scene was more robust, right? It was there was more work going into getting models to have the outputs and have it more reliable and have it consistent. So these are a list of some of the works that some of you guys in the room were doing. I know some of the guys that did a talk. We're talking about some of the engineering work that they had to do just to get the prompt to work or get the Jason to be to have the structured output. I forgot what the fellow's name were. But there was a lot of engineering actual engineering that goes within prompt engineering. But what the world saw was this spellcasting changing simple terms in your prompt. And this led to the folks saying AI prompting is dead. Prompt engineering is dead. Long live prompt engineering. But really there are other main limitations of prompt engineering which was it's fragile. It's very brittle. Right? If you change one word in a prompt, you might get a different output. And that created a lot of problems. Right?</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=804" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">13:24</a> Saunders was talking about prompt injection. It's easily can easily be can easily be taken advantage of by just changing some of the instructions you're passing into them. And there was a lack of modularity and reuse. And there was the absence of memory and continuity. Right? Prompt doesn't elicit continuity or adaptation in LLM. It doesn't help LLMs remember. But we're going to get there. I've written cuz you get the slides and I knew that beforehand. I just confirmed. But I've written a bunch of my thoughts on the limitations of prompt engineering. So we've done this first a third of the time of the milestone. Let's go into context engineering and that's what a lot of people are talking about today. So context and you guys know what I'm going to do now. We're going to look at the dictionary form of context and you go to Cambridge, you go to Oxford, it's basically it's basically a situation.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=860" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">14:20</a> It's a description of something that is occurring to add more meaning to the occurrence. Right? Okay, I hope that's not as confusing as I said it, but I wrote it more well I didn't write it. Cambridge and Oxford wrote it better than I could have said it. But really, context is just more information to the actual subject or topic being discussed. Within LLM, it's everything we have but the prompt, right? It's the history, is the conversation history, it's the to use that we've conducted, it's the workflows, outcomes that we've stored. And we have all of this within the context window. So remember remember that prompt about the holiday. This is the prompt. We have it over here. And I apologize. I didn't realize it's going to be so small. But we have it right over here. And this is the same prompt, but you can have other information that goes along with that prompt, especially with the large context window we have today. And now you have this whole robust context. And again, people do a better job than me. So anthropic released a piece around September, late September around prompt engineering versus context engineering and their diagram is way better than mine. But the piece itself is very well written. I think the team at anic write the best pieces and they share the learning around context engineering and memory management. I think OpenAI should do the same because I think OpenAI has some good memory management techniques behind chat GPT that they're not sharing at least just highle overview like anthropic does. But this is the</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=956" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">15:56</a> definition. This is the intro to the piece by Anthropic which was them actually explaining what context engineering was which is context engineering is trying to find a configuration of context that actually gets the desired behavior from your model. So that's the question context engineering is asking what is the configuration of context that allows me to get a desired behavior. Memory engineering basically asks how should memory be answers how should memory be modeled in AI agents and LLM that's the question memory engineering answers so the engineering part of context engineering the I've skipped that the slides are a bit off but we're just going to go with we're going to go with the flow here so we're going to skip to the limitation of context engineering but for you to understand the limitation of context engineering you just have to look at the we're just going have to look at the limitations of prompt engineering. Now I recall why we have this slide here for us to understand the engineering part of context engineering.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=1018" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">16:58</a> We have to look at the limitation of prompt engineering because that's what the engineering address. So we have fragility and instability. We have the context ceiling. We have the lack of modularity and reuse and the absence of memory. So this was all the limitations of prompt engineering. The engineering aspect of context engineering addresses this and more. Again, another good piece to read would be context engineering for monopropic or their piece on the multi- aent system. It covers a lot about the engineering and the management techniques that they use that they call context engineering. And in my opinion, there are some aspects of memory engineering in there as well. So let's talk about fragility and instability. That wasn't that was a limitation within the prompt engineering technique. Now what context engineering brings is this context assembly, right? It brings more robustness to the construction of the context. You're using more information from other from other scenarios or other events or interactions has happened outside of the prompt or previously in the prompt. You're just bringing it within a context. You could bring it through rag techn retrieve augmented generation. You could bring it through GP and searching for entire file system.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=1089" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">18:09</a> You're just getting the context more information that has to do with the prompt into the context window. So this is all making sure that the actual context or the output that comes out as a result of the context is more consistent. So you give as much information which could include a bunch of few shop prompting examples but also user history to use history workflow history all the good stuff to make sure you're getting that desired behavior. And then we move on to the context ceiling, right? With 1 million context window is it's pretty much I think the max we have. We probably have higher than that at the moment. But you really don't want to stuff all your context and use up the 1 million context window.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=1134" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">18:54</a> That's not what you you don't want to stuff all your information there. That's not what it's there for. Really what you want to do is construct the context effectively so that you are activating the right part of the transformers and you actually making sure the desired behavior is consistent. So again retrieve augmented generation helps here there is context compression and summarization. I forgot what his actual name is but Peak from Manis talks did a talk with Lance Martin from Lang Chain very recently and he explained the difference between compression or compaction and summarization and when you should use one or the other. So these are teams in the front line that are exploring all of these techniques that we're talking about today. Then there are other typical database stuff.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=1181" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">19:41</a> I work in MongoDB you have to talk about database stuff. So there is all of the retrieval mechanisms and optimizations that we have hybrid search vector search quantization and query optimization pre-filtering and post filtering all of that comes into ways that we can make use of that context window and to avoid the context ceiling and modularity and reuse which was a limitation of prompt engineering is obviously context engineering solves that because we can reuse we can use some context block we could place in placeholders within context text and replace them with the username or any other information that you have outside of the context. So one thing I'm noticing is a lot there's a lot of libraries out there that are trying to solve for context engineering or trying to improve context engineering. So lang graph crew AI semantic kernel they are approaching memory engineering and I say that because you look at lang chain they have lang graph but they also have a memory management um library called lang. Any of you heard of langme? Seriously? Oh, you should check it out. It's pretty cool. It basically is Langchain's library to solve memory within AI agents in LLM applications. They should talk more about it. I think they do talk more about it, but not as much as they do with Lang Chain and Langraph. So the best definition I could find on context engineering comes from anthropic and it's right here which is a bunch of strategies you're using to just make sure that you're using the optimal set of token to get your desired output from your LLM. So that's the best definition</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=1275" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">21:15</a> I've seen from anywhere on context engineering. So lessons from the front line I've shared this there was a dedicated slide for this but I've shared this as we've gone across I've spoken about lang chain manus I've spoken about anropic ext extensively you would think I work there but I don't but let's talk about the limitations of context engineering I still think context engineering doesn't capture the work that is being done today I speak to a lot of AI teams and they don't talk to me about the context engineering techniques that they're doing they don't talk to me about the summarization techniques on the compaction where they talk to me about is how can I optimize my query to reduce latency of the chunks I'm retrieving. Right? They talk to me about prefiltering and post filtering and making sure there's enough making sure they're capturing the metadata.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=1321" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">22:01</a> What embedding model should they be using? How do they actually evaluate the embedded models? There is a I don't think context engineering captures the work that is being done by team and the some of the organization that I speak to that on the bleeding edge they have dedicated AI memory team now so I'm starting to see that emerge in some large companies so the context window is still finite right even though it increases it's still going to you're going to have context rot you're going to have issues like context poisoning and we're going to have to solve that and context engineering doesn't directly address that and context is reconstruction. It's not really retaining information over iterations of your agent life cycle. Then that leads to the loss of time and temporal information. So for example, you can give an information to any chatbot.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=1372" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">22:52</a> Let's imagine you have a longunning chatbot like a personal assistant and you use this longunning chatbot for over a year. With context engineering that in the information that you give it at the start of the year into your life and dislike will probably fade away, right? With memory engineering, we're looking to solve that. So there's computational inefficiency, context pollution and lack of identity talks about the personality aspect to our AI agents. Has anyone seen chat GPT ask you if it you like its personality? Has anyone seen the where it comes thumbs up and thumbs down? It's a weird thing but there is this lack of identity with context engineering that we can actually solve with memory engineering. So the one limitation of prompt engineering that I did not talk about that context engineering solves is the absence of memory and continuity because I think that falls within memory engineering. Right? And again I'm not trying to get 100% of you guys to agree with me. I just need 60 to 70. So let's go. So just to make things more solid here, prompt engineering is shaping the sentence. Context engineering is everything around a sentence. Prompt engineering is about the words and is about words about the world where context engineering is world building.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=1452" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">24:12</a> And prompt describes the moment. Context engineering captures the moment or constructs the moment. Oh, there was a bunch of imagine I went through that. So again, I wrote a little bit on the limitations of context engineering. when you get the slide read it but it's all about the fact that we are not optimizing the system for reliability believability and capability and I really believe that the AI agent systems that we're building the the believability aspect of it is very important right how interactive and how connected you feel to your AI agent can actually change your experience with it or your AI systems can change your experience with it as in Saunders spoke about how a bunch of folks are falling in love with chatbts and LLM. That is a form of believability. Such a hard word to say. But anyway, and I have to say a lot of times a day. Okay, we're twothirds of the way through. How am I doing on time?</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=1512" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">25:12</a> &gt;&gt; I like that. All right, so memory engineering. This is the part. This is the fun part. No, the other sides were fun. But we've spoken about prompt, right? Prompt is this activation signal for the LLM con. The slides are off, but context is more information to actually elicit elicit a behavior from the LLM, but there is all this other stuff that we're not solving for. Continuous adaptation, continuous learning. We're not solving for knowledge consolidation, reliability, believability, and all of this applying LLM to long horizon task, right? such as again I spoke about personal assistance but a task where you're not just using it for a day you have it running for maybe you have this agent running for weeks on end so context engineering doesn't solve the problems that arise from there memory does right memory captures the work that we need to do it introduce persistence beyond the context window right so we're we're talking about how can we start to create this form of data that we can utilize iz to make our agents more believable, reliable and capable and make them learn and adapt as we interact with them or they interact with the environment. This is a diagram I had to build. I had to create because when I introduced the concept of memory to a bunch of folks when I was talking to customers, they asked me what's the difference between data and memory, right? And I drew this sort of like this process. I had a think about it and I</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=1603" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">26:43</a> thought to myself, when does data become memory? And to me, data becomes memory once you send any form of information into an embedded model, right? And over at MongoDB, what we're doing is we're making we're actually living that. We're actually building the infrastructure for that. So, we acquired Voyage AI for several million, hundreds of dollars, but we are bringing the embedding model into the database. So, when you give us data, we give you intelligence, right? You give us your data, we start the conversion into memory when you give us that data. So you don't need to do the embedding. You don't need to use any external embedded model. You just give us data. The database handles everything for you. So that made me start to think about I had to just create this so people could visualize the full process.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=1649" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">27:29</a> And again this I might move this line over here as I see fit as my thoughts and learnings change. So what is agent memory? memory. As agent memory is is also gaining in popularity, not as much as I would like it to, but it's becoming top of mind for a bunch of folks now. I've heard it mentioned in by by at least two previous talks before me. And this is just to show you that what I'm trying to say, which is some of the folks some of the things that the engineering work that a lot of people are doing today is memory engineering. That's why they're talking about it. We've not just captured it in a single word. A lot of people are talking about agent memory today because the real work you're doing is memory. So agent memory is very simple is the LLM memory which is the context window and the parametric memory alongside a memory management system and then and a persistent layer which could be a database or file system. The memory management system that's the engineering bit. That's the actual engineering. all of the retrieval process and pipelines you have to build.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=1714" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">28:34</a> That's where it sits in a memory management system. I've articulated it better than I said it just now over here. So there are types of memory agent types of agent memory. So we have short-term, long-term coordination. And within short-term we have working memory and semantic cache. Now semantic cache could be some form of midterm memory because you can determine how long you want your cash to live for. But and we have other forms. long-term memory, we have procedural, episodic, and coordination. We have shared memory. I'm not going to go into too much detail into this. The talk I did at AI engineers goes into some detail, and then I have an open source library that goes into a lot of detail. So, these are all the types of memory that I have had to use when building aic systems. I'm trying to recall the name of the company. It was a talk where it was a lady that just spoke English for the first time publicly in a talk. I can't remember but if you guys remember that talk &gt;&gt; building pipelines.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=1773" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">29:33</a> &gt;&gt; Okay. Exactly. Building LM pipelines. Yeah, I remember that. So she one the fellow I wasn't even talking about the lady. I was talking about the fellow. I don't even remember him. But they talk about the tools and the workflows and it spoke about keeping them within the context. Now there are memories for that. There's ways you can model that specific information within a context window and you could create a engineering or software management system that actually constructs some form of workflow memory units or toolbox memory units. So I have this form of workflow memory where whenever you use a tool or wherever it contains whenever you conduct an iteration step that uses several tools, we're storing the outcome of the tool result. We're storing the tool used and we're storing the results in the database and also storing the outcome which could be success and failure. So that whenever a new query comes in, we can actually do a vector search or different forms of search to the database to retrieve any workflow memory that was actually that may be semantic similar to the current prompt being passed into your system. I explained this in code better than I've just said it. So the engineering work in in memory. So there's a lot of things that are not new in memory engineering.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=1849" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">30:49</a> So nothing I'm saying today is new. A lot of search optimization engineers or search engineers have been doing this for years. A lot of people in information retrieval and database engineering have been doing this for years. We're just bringing it forward to application development or to agent or AI engineering. So again I wrote a bit on the shift from context to memory. I'm currently writing an extensive an extensive piece on this. I already have one that I released last week. So, not yet, but in a few weeks hopefully if you type in agent memory on Google, it will be the first piece that comes out that comes up. It's from MongoDB, but I'll give you a link to it in the slides as well. So, this is the write up on the shift from context to memory engineering. So, bright, but everyone's thinking about this. And one thing I noticed is this, right? Anthropic put out. There we go. Anthropic put out. It was not me, I promise you.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=1904" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">31:44</a> &gt;&gt; Andropic put out a piece on how they built their multi- aent system and they really spoke a lot about memory management in that piece, right? This is they're staring towards the memory engineering, right? They're just like one word shy away from it, but memory management is also a term for memory engineering. They spoke a lot about context management, but now they put out a recent piece and they went all in on the term context engineering and they did mention agent memory in this effective context engineering piece, but they mention it as a subset. But I think eventually in a few months, we're going to be seeing these folks start talking about memory more extensively and independently of context engineering. Langraph also talks about memory. I told you they have a library dedicated to memory management in a gentic system. So langme is one. Memzer is another popular library that folks use. So is zep if you're into graph and knowledge graphs.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=1961" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">32:41</a> We also do knowledge graphs in the mongodv. So I was talking about the effective agent the effective context engineering blog. And the specific part where they talk about agent memory or allude to it is when they talk about context engineering for long arising task. You could just replace that as memory memory engineering. And they specifically talk about agent memory when they talked about structured note takingaking which is you have the agent actually write out his context externally out out of the context window. But that's just one aspect to the whole job of memory engineering. There's several other jobs and engineering tasks to be done which I'll be covering now. There is the memory architecture design aspect, right? How do you model workflow memory? How do you model toolbox memory?</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=2008" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">33:28</a> How do you model the conversation that you're storing? Because these are always evolving, right? So you have to think about how you're modeling them. What retrieval method actually works best for this memory units. There is retrieval and query optimization. So one thing that a lot of teams are thinking about is how to optimize the retrieval of memory units from a database. How do you make that shorter? How do you improve the latency and improve the accuracy? Then there is all getting the memory units and placing them within the context as well. There is compaction, there is compression, there's summarization. There is also one that is actually very interesting that no one's actually solved and you guys can go have a crack at it which is how do you forget? How do you make your agents forget information? And there's a paper called generative agents from folks in Stamford that introduces like a very simple algorithm that allows for of memory signal that decays. If you ever meet Andrew Ing in person, he loves that paper. Setting a mood. Nice. So there's integrating with agent architectures as well. So that threw me off. But two things that are still evolving that I'm going to be maybe my team is slacking me. Let me just close this. I didn't tell anyone I was coming to this today.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=2084" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">34:44</a> &gt;&gt; Can I kindly ask how much more? &gt;&gt; Two minutes and we're done. &gt;&gt; Two minutes. You got this. &gt;&gt; So agent memory evaluation is another area that is currently picking up speed. It's still evolving. So the agent memory evaluation data sets out there that are very popular are longme evalo. There's new one that came out called memory bench I think or mebench is what it's called. I'm going to be looking into those extensively in the following weeks and bringing it into my fiveh hour course that I'm looking forward to. Then there is real time memory update and of the LLM. There's real time LLM training that I can see that's going to happen next year. And the way you can see this is I don't know if you guys have seen the news lately. Data bricks acquired Tecton, right? Do you know Tecton? No.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=2131" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">35:31</a> Wow. &gt;&gt; No, they're feature stores. Feature. Have you guys heard of feature stores? So basically once upon a time a very long time ago machine learning model we had them in production but we had to retrain them with data while they were in production on the fly because there was such things as model drift and data drift. This is coming to LLMs and this is I could see that this is probably why data bricks acquired Tecton. It's why Reddus just a few weeks ago also acquired feature form another feature store. I'm giving you guys like tips on what's coming and what's going to be hot next year. So do link do look into it. So I'm going to end it there, but you guys are going to get the slides and I have several talks coming up and if you follow me on LinkedIn, I'm just going to scroll to the end. I have an open-source library.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=2180" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">36:20</a> &gt;&gt; I have an open source library called memories. You can see all my work there. I wrote agent memory the definitive guide. You can type that on Google MongoDB. You'll be able to see my propaganda there. They allow me to do this. And I'm also doing this 100 days of agent memory challenge. I'm failing. I went to Singapore, so I'm two weeks away. I'm gonna start today. And to end this, day 48 is gonna be a picture of you guys. And we are going to take a picture. I hope you guys don't mind. Are you guys okay with that? &gt;&gt; We are in. We are in. Yes. &gt;&gt; Yes, we are doing it. &gt;&gt; Excellent. So, we're going to take a picture. I'm going to put this on LinkedIn. You can follow me if you would like to see yourself. And you guys say, what do you guys want to say? AI. Okay.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/IopuP2jLAig?t=2222" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">37:02</a> Give me one second. Okay, go on. &gt;&gt; Energy, guys. You need drinks, I feel. &gt;&gt; Excellent. Thanks a lot, guys. And this has been fun. &gt;&gt; So, we're going to end here. &gt;&gt; Like I said, I could talk about this all day, but you can join me in a 5-hour course on O'Reilly.</p></div></details>
+</div><!--//card-->
+          
+        </div><!--//card-->
+      </div><!--//col-->
+
+      <div class="col-12 col-md-8 col-lg-9 mb-4">
+        <div class="card talk-content">
+          <div class="card-body">
+
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Abstract</h5>
+                <p><p>Large Language Models (LLMs) are powerful, but their limitations become clear in multi-turn interactions: they lose track of context, repeat mistakes, and forget what matters. Lately, developers have relied on context engineering—clever prompt design, retrieval pipelines, and compression—to work around these constraints. But context alone is ephemeral. To build agents that are reliable, believable, and capable, we need to move beyond context and into memory engineering.</p>
+<p>This talk introduces memory engineering as the natural progression of context engineering, exploring how to design systems where data is intentionally transformed into persistent, structured memory that agents can learn from, recall, and adapt with over time. We’ll walk through the data→memory pipeline, types of agent memory (short-term, long-term, shared), and practical strategies like reflection, consolidation, and managed forgetting.</p>
+<p>Finally, we extend the conversation with a Context Engineering++ perspective—a holistic view of how memory, context, and attention can be engineered together to enable the next generation of agentic systems. Attendees will leave with a clear framework for evolving from prompt engineering to context engineering to memory engineering, and practical guidance on how to architect agents that don’t just respond, but remember, adapt, and grow</p></p>
+              </div>
+              
+              
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Bio</h5>
+                <p><p>Richmond Alake is an AI strategist and engineer specializing in the emerging discipline of memory engineering for AI agents. At MongoDB, he leads initiatives at the intersection of data, developer experience, and generative AI, driving adoption of AI-native architectures and agentic systems.</p>
+<p>As the creator of Memorizz, an open-source framework for building memory-augmented AI agents, Richmond has been at the forefront of defining how persistent memory transforms LLMs from stateless chatbots into adaptive, evolving systems. His thought leadership—spanning conference talks, technical cookbooks, and industry publications—focuses on bridging research insights with practical engineering patterns for building reliable, believable, and capable AI.</p>
+<p>He has written for leading publications including NVIDIA, Neptune AI, and O’Reilly, authored over 200 articles on AI and developer experience, and collaborated with Andrew Ng on a Retrieval-Augmented Generation (RAG) course for DeepLearning.AI.</p>
+<p>Through his work, Richmond helps organizations and developers alike navigate the shift from prompt engineering to context engineering to memory engineering, charting a path toward the next generation of agentic AI.</p></p>
+              </div>
+              
+
+              
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Video</h5>
+                
+                <div class="" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
+                  
+                  <button type="button" aria-label="Play video"
+                    data-src="https://www.youtube-nocookie.com/embed/IopuP2jLAig?autoplay=1"
+                    onclick="var f=document.createElement('iframe');f.src=this.dataset.src;f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;f.style.cssText='position:absolute;top:0;left:0;width:100%;height:100%;border:0;';this.replaceWith(f);"
+                    style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;padding:0;cursor:pointer;background:#000 url('https://i.ytimg.com/vi/IopuP2jLAig/hqdefault.jpg') center/cover;">
+                    <svg width="68" height="48" viewBox="0 0 68 48" aria-hidden="true"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.2.3 34 .3 34 .3s-21.2 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.3 13 .3 24 .3 24s0 11 1.2 16.3a8.5 8.5 0 0 0 6 6C12.8 47.7 34 47.7 34 47.7s21.2 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.7 35 67.7 24 67.7 24s0-11-1.2-16.3z" fill="#f00"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
+                  </button>
+                </div>
+                <a class="talk-yt-link" href="https://youtu.be/IopuP2jLAig" target="_blank" rel="noopener">Watch on YouTube</a>
+              </div>
+              
+
+          </div><!--//card-->
+          <div class="card-footer text-muted">
+          </div>
+        </div><!--//card-->
+      </div><!--//col--> 
+
+    </div><!--//row-->
+  <div class="text-center mt-4 mb-2">
+    <a class="btn btn-secondary btn-lg" href="./">Full lineup and tickets</a>
+  </div>
+  </div><!--//container-->
+
+</section><!--//speakers-section-->
+
+
+
+<section id="sponsors-section" class="sponsors-section section">
+  <div class="container">
+    <h3 class="section-heading text-center mb-3">Sponsors &amp; Partners</h3>
+    <div class="section-intro text-center single-col-max mx-auto mb-5">Want to become a sponsor? Get in touch!</div>
+    <div class="row logos justify-content-center">
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://arato.ai/" target="_blank"><img src="../sponsors/arato.png?v=a165f9e9a7" style="--trim:33%" alt="Arato"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.comet.com/" target="_blank"><img src="../sponsors/comet.webp?v=ca18182f9a" style="--trim:31%" alt="Comet"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.skool.com/ai-productivity-hub/about" target="_blank"><img src="../sponsors/aiproductivityhub.png?v=69cbce8aae" style="--trim:27%" alt="AI Productivity Hub"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.prompthub.us/" target="_blank"><img src="../sponsors/prompt-hub.webp?v=ce2ba9b74c" style="--trim:39%" alt="PromptHub"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://packtpub.com/" target="_blank"><img src="../sponsors/packt.webp?v=db391e501b" style="--trim:38%" alt="Packt"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/promptengineering-community/" target="_blank"><img src="../sponsors/pe-norway-full.webp?v=837fa85d00" style="--trim:16%" alt="Prompt Engineering Norway"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/gdglondon/" target="_blank"><img src="../sponsors/gdg_london.webp?v=47aa138e0f" style="--trim:17%" alt="GDG London"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/london-agentic-ai/" target="_blank"><img src="../sponsors/london-agentic-ai-meetup.webp?v=4d0827135f" style="--trim:16%" alt="London Agentic AI Meetup"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.it-schulungen.com/" target="_blank"><img src="../sponsors/it-schulungen.webp?v=2f92e8e346" style="--trim:34%" alt="IT-Schulungen.com"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.pec.asia/2025/conference" target="_blank"><img src="../sponsors/pec.webp?v=468a092bea" style="--trim:28%" alt="Prompt Engineering Conference"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://cubixai.com/" target="_blank"><img src="../sponsors/cubixai.webp?v=d18f591e44" style="--trim:34%" alt="CubixAI"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/angular-london/" target="_blank"><img src="../sponsors/angular-london.webp?v=63f750d1c5" style="--trim:17%" alt="Angular London"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/freecodecamp-london/" target="_blank"><img src="../sponsors/freecodecamp-london.webp?v=b0eca0099d" style="--trim:41%" alt="freeCodeCamp London"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/london-pytorch-meetup/" target="_blank"><img src="../sponsors/london-pytorch.webp?v=a926953dd9" style="--trim:26%" alt="London PyTorch Meetup"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://techleadconf.com/" target="_blank"><img src="../sponsors/techleadconf.webp?v=32adf62f3e" style="--trim:16%" alt="TechLead Conf"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://gitnation.com/" target="_blank"><img src="../sponsors/gitnation.webp?v=81332a80f8" style="--trim:32%" alt="GitNation"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://cityjsconf.org/" target="_blank"><img src="../sponsors/city-js.webp?v=7861011575" style="--trim:35%" alt="CityJS"></a></div>
+      
+    </div><!--//row-->
+    <div class="sponsors-cta text-center pt-5">
+<div class="lead-scope">
+<div class="text-center">
+  <button class="btn-lead" id="lead-toggle" type="button" onclick="leadToggle()" aria-expanded="false" aria-controls="lead-panel">
+    Become A Sponsor
+    <span class="btn-lead-icon" aria-hidden="true">
+      <svg class="btn-lead-chevron" width="17" height="10" viewBox="0 0 14 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1,1 7,7 13,1"/></svg>
+    </span>
+  </button>
+</div>
+<div class="lead-panel" id="lead-panel">
+  <div class="lead-inner">
+    <form id="lead-form" novalidate>
+      <div class="lead-title">Let's talk!</div>
+      <div class="lead-sub">We'll email you and share prospectuses for relevant events.</div>
+      <div class="lead-grid">
+        <label class="lead-field"><span>Name</span><input type="text" name="name" autocomplete="name" required maxlength="80"></label>
+        <label class="lead-field"><span>Company</span><input type="text" name="company" autocomplete="organization" required maxlength="120"></label>
+        <label class="lead-field lead-field-wide"><span>Work email</span><input type="email" name="email" autocomplete="email" required maxlength="254"></label>
+      </div>
+      <div class="lead-group" data-group="interests">
+        <div class="lead-group-label">We'd like to <em>(one or more)</em></div>
+        <div class="lead-chips">
+          
+          <label class="lead-chip"><input type="checkbox" name="interests" value="Sponsor"><span>Sponsor</span></label>
+          
+          <label class="lead-chip"><input type="checkbox" name="interests" value="Host"><span>Host</span></label>
+          
+          <label class="lead-chip"><input type="checkbox" name="interests" value="Partner"><span>Partner</span></label>
+          
+        </div>
+        <div class="lead-group-hint">Pick at least one</div>
+      </div>
+      <div class="lead-group" data-group="budget">
+        <div class="lead-group-label">Budget</div>
+        <div class="lead-chips">
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="No budget"><span>No budget</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="Under $1K"><span>Under $1K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$1K-5K"><span>$1K-5K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$5K-10K"><span>$5K-10K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$10K-25K"><span>$10K-25K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$25K+"><span>$25K+</span></label>
+          
+        </div>
+        <div class="lead-group-hint">Pick one</div>
+      </div>
+      <div class="lead-group lead-consent" data-group="consent">
+        <label class="lead-consent-label"><input type="checkbox" name="consent" value="yes" required><span>I agree to share all the information above with the organizer</span></label>
+        <div class="lead-group-hint">Required</div>
+      </div>
+      
+      <div class="lead-hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div class="lead-actions">
+        <button type="submit" class="btn btn-lead-send btn-lg" id="lead-submit">Send</button>
+        <a href="mailto:hello@promptengineering.rocks?subject=We%27d%20like%20to%20sponsor" class="lead-mailto-link" id="lead-mailto">use mailto instead</a>
+        <div class="lead-error" id="lead-error" hidden></div>
+      </div>
+    </form>
+    <div class="lead-done" id="lead-done" hidden></div>
+  </div>
+</div>
+</div>
+<style>
+.lead-scope { --lead-accent: #6b40d8; --lead-accent-hover: #5a32b3; --lead-accent-rgb: 107,64,216; --lead-pill-text: #6b40d8; }
+.btn-lead {
+  display: inline-flex; align-items: center; gap: 12px;
+  background: #EC645E; color: #fff; border: none; border-radius: 999px;
+  padding: 13px 34px; font-family: 'Montserrat', sans-serif; font-size: 1.14rem; font-weight: 600;
+  letter-spacing: .01em; cursor: pointer; box-shadow: 0 4px 20px rgba(0,0,0,.07);
+  transition: background .2s, transform .1s, box-shadow .2s;
+}
+.btn-lead:hover  { background: #e73830; box-shadow: 0 4px 18px rgba(236,100,94,.35); }
+.btn-lead:active { transform: scale(.97); }
+.btn-lead-icon { display: flex; align-items: center; flex-shrink: 0; }
+.btn-lead-chevron { transition: transform .3s ease; }
+.btn-lead.open .btn-lead-chevron { transform: rotate(180deg); }
+.lead-panel { overflow: hidden; max-height: 0; transition: max-height .585s cubic-bezier(.4,0,.2,1); }
+.lead-inner {
+  background: #fff; color: #111; border: 1px solid #eee; border-radius: 16px; margin: 20px auto 0; padding: 36px 40px;
+  max-width: 700px; text-align: left; box-shadow: 0 4px 20px rgba(0,0,0,.07);
+}
+.lead-title { font-family: 'Montserrat', sans-serif; font-size: 1.1rem; font-weight: 700; color: #111; margin-bottom: 2px; }
+.lead-sub { font-size: .9rem; color: #555; margin-bottom: 22px; }
+.lead-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 16px; margin-bottom: 20px; }
+.lead-field { display: block; margin: 0; }
+.lead-field-wide { grid-column: 1 / -1; }
+.lead-field > span { display: block; font-size: .8rem; font-weight: 600; color: #333; margin-bottom: 5px; letter-spacing: .02em; }
+.lead-field input {
+  width: 100%; border: 1px solid #ddd; border-radius: 10px; padding: 11px 14px; font-size: 1rem; color: #111;
+  background: #fff; outline: none; transition: border-color .2s, box-shadow .2s;
+}
+.lead-field input:focus { border-color: var(--lead-accent); box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.15); }
+.lead-field input.is-invalid { border-color: #EC645E; }
+.lead-group { margin-bottom: 18px; }
+.lead-group-label { font-size: .8rem; font-weight: 600; color: #333; margin-bottom: 8px; letter-spacing: .02em; }
+.lead-group-label em { display: none; font-style: normal; font-weight: 400; color: #888; }
+.lead-group.is-invalid .lead-group-label em { display: inline; }
+.lead-group-hint { display: block; visibility: hidden; font-size: .8rem; line-height: 1.2; min-height: 1.2em; color: #c0392b; margin-top: 6px; }
+.lead-group.is-invalid .lead-group-hint { visibility: visible; }
+.lead-group.is-invalid .lead-chip span { border-color: #EC645E; }
+.lead-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.lead-chip { position: relative; margin: 0; cursor: pointer; }
+.lead-chip input { position: absolute; opacity: 0; width: 0; height: 0; }
+.lead-chip span {
+  display: inline-block; padding: 8px 16px; border-radius: 999px; border: 1px solid #ddd;
+  background: #f0f0f0; color: #555; font-size: .9rem; font-weight: 600; user-select: none;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.lead-chip:hover span { border-color: var(--lead-accent); }
+.lead-chip input:checked + span { background: var(--lead-accent); border-color: var(--lead-accent); color: #fff; }
+.lead-chip input:focus-visible + span { box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.3); }
+.lead-consent-label { display: flex; align-items: flex-start; gap: 10px; margin: 0; cursor: pointer; font-size: .9rem; color: #333; }
+.lead-consent-label input { appearance: none; -webkit-appearance: none; width: 18px; height: 18px; margin-top: 2px; flex-shrink: 0; border: 2px solid #bbb; border-radius: 4px; background: #fff; cursor: pointer; }
+.lead-consent-label input:checked { background: var(--lead-accent) url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' d='M2 6.5l2.5 2.5L10 3.5'/%3E%3C/svg%3E") center / 12px 12px no-repeat; border-color: var(--lead-accent); }
+.lead-consent-label input:focus-visible { outline: none; box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.3); }
+.lead-group.is-invalid .lead-consent-label { color: #c0392b; }
+.lead-hp { position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+.lead-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 6px; }
+.btn-lead-send { min-width: 140px; background: var(--lead-accent); color: #fff; border: none; }
+.btn-lead-send:hover, .btn-lead-send:focus { background: var(--lead-accent-hover); color: #fff; }
+.btn-lead-send[disabled] { opacity: .65; cursor: default; }
+.lead-mailto-link { font-size: .9rem; color: #888; text-decoration: none; }
+.lead-mailto-link:hover, .lead-mailto-link:focus { color: #555; text-decoration: underline; }
+.lead-error { font-size: .9rem; color: #c0392b; }
+.lead-error a { color: var(--lead-accent); font-weight: 600; }
+.lead-done { font-size: 1rem; color: #111; line-height: 1.6; }
+.lead-done strong { font-family: 'Montserrat', sans-serif; }
+@media (max-width: 575.98px) {
+  .lead-inner { padding: 26px 20px; }
+  .lead-grid { grid-template-columns: 1fr; }
+}
+/* ── dark variant for event pages (white page background) ── */
+.lead-inner { background: #1a1a1a; color: #f2f2f2; border: 1px solid #2a2a2a; box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+.lead-title { color: #fff; }
+.lead-sub { color: #cfcfcf; }
+.lead-field > span, .lead-group-label { color: #e6e6e6; }
+.lead-group-label em { color: #b5b5b5; }
+.lead-field input { background: #e9e9e9; border-color: #e9e9e9; color: #111; }
+.lead-field input:focus { border-color: var(--lead-accent); box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.3); }
+.lead-field input.is-invalid { border-color: #EC645E; box-shadow: 0 0 0 2px rgba(236,100,94,.35); }
+.lead-chip span { background: #3a3a3a; border-color: #4d4d4d; color: #f2f2f2; }
+.lead-chip:hover span { border-color: var(--lead-accent); }
+.lead-chip input:checked + span { background: var(--lead-accent); border-color: var(--lead-accent); color: #fff; }
+.lead-chip input:focus-visible + span { box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.4); }
+.lead-group.is-invalid .lead-chip span { border-color: #ff8a80; }
+.lead-group-hint, .lead-error { color: #ffb3ad; }
+.lead-error a { color: #f0b95a; }
+.lead-consent-label { color: #f2f2f2; }
+.lead-consent-label input { border-color: #777; background: #e9e9e9; }
+.lead-consent-label input:checked { background: var(--lead-accent) url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' d='M2 6.5l2.5 2.5L10 3.5'/%3E%3C/svg%3E") center / 12px 12px no-repeat; border-color: var(--lead-accent); }
+.lead-group.is-invalid .lead-consent-label { color: #ffb3ad; }
+.lead-mailto-link { color: #cfcfcf; }
+.lead-mailto-link:hover, .lead-mailto-link:focus { color: #fff; }
+.lead-done { color: #f2f2f2; }
+/* "No budget" switches the Sponsor chip off (hint on hover) */
+.lead-chips .lead-chip.is-off { cursor: not-allowed; }
+.lead-chips .lead-chip.is-off span { opacity: .4; border-style: dashed; }
+.lead-chips .lead-chip.is-off span, .lead-chips .lead-chip.is-off:hover span { border-color: #999; }
+.lead-chip.is-off::after {
+  content: attr(data-hint); position: absolute; left: 0; bottom: calc(100% + 6px); z-index: 5;
+  background: var(--lead-accent); color: #fff; font-size: .78rem; font-weight: 600; white-space: nowrap;
+  padding: 5px 10px; border-radius: 6px; box-shadow: 0 4px 14px rgba(0,0,0,.18);
+  opacity: 0; pointer-events: none; transition: opacity .15s;
+}
+.lead-chip.is-off:hover::after { opacity: 1; }
+</style>
+<script>
+var LEAD_FORM_URL = "https://script.google.com/macros/s/AKfycbxq_ZaBpS3C0vp9OIGZz3VboGh83sgfW9D-nTF3s_8HSmdWICh268bXqmTpsgOV8CslDw/exec";
+var LEAD_BRAND    = "pec";
+var LEAD_MAILTO   = "mailto:hello@promptengineering.rocks";
+
+function leadFit() {
+  var btn = document.getElementById('lead-toggle'), panel = document.getElementById('lead-panel');
+  if (btn.classList.contains('open')) panel.style.maxHeight = panel.scrollHeight + 'px';
+}
+function leadToggle() {
+  var btn = document.getElementById('lead-toggle'), panel = document.getElementById('lead-panel');
+  var open = btn.classList.toggle('open');
+  panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0';
+  btn.setAttribute('aria-expanded', String(open));
+  if (open) setTimeout(function() {
+    var first = panel.querySelector('input[name="name"]');
+    if (first && !first.disabled) first.focus({ preventScroll: true });
+  }, 600);
+}
+window.addEventListener('resize', leadFit);
+// Open (never close) the panel - used when the visitor arrives via the navbar "Sponsor" link or #sponsor
+function leadOpen() {
+  if (!document.getElementById('lead-toggle').classList.contains('open')) leadToggle();
+}
+if (location.hash === '#sponsors') document.addEventListener('DOMContentLoaded', leadOpen);
+window.addEventListener('hashchange', function() { if (location.hash === '#sponsors') leadOpen(); });
+document.querySelectorAll('a[href="#sponsors"]').forEach(function(a) {
+  a.addEventListener('click', function() { setTimeout(leadOpen, 0); });
+});
+
+function leadCollect(form) {
+  var fd = new FormData(form);
+  return {
+    name:      (fd.get('name') || '').trim(),
+    email:     (fd.get('email') || '').trim(),
+    company:   (fd.get('company') || '').trim(),
+    interests: fd.getAll('interests'),
+    brands:    ['Prompt Engineering Conference'],   // PEC: single brand, no conference picker
+    regions:   [],   // PEC: no region picker
+    budget:    fd.get('budget') || '',
+    consent:   fd.get('consent') === 'yes',
+    website:   fd.get('website') || '',
+    brand:     LEAD_BRAND,
+    page:      location.href
+  };
+}
+function leadInterestPhrase(d) {
+  var map = { Sponsor: 'Sponsoring', Host: 'Hosting', Partner: 'Partnering' };
+  var parts = d.interests.map(function(i) { return map[i] || i; });
+  return parts.length ? parts.join(' and ') : 'Sponsoring';
+}
+function leadMailto(d) {
+  var subject = (d.company || 'Sponsorship inquiry') + (d.brands.length ? ' <> ' + d.brands.join(', ') : '');
+  var body = 'Hi Mark,\n\n' + d.name + ' from ' + d.company + ' would like to learn more about ' + leadInterestPhrase(d) + ':\n\n' +
+             '- Name: ' + d.name + '\n- Email: ' + d.email + '\n- Company: ' + d.company + '\n' +
+             '- Conferences: ' + d.brands.join(', ') + '\n- Budget: ' + d.budget + '\n\nThanks!';
+  return LEAD_MAILTO + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+}
+function leadValidate(form, d) {
+  var firstBad = null;
+  ['name', 'email', 'company'].forEach(function(k) {
+    var el = form.elements[k];
+    var bad = !d[k] || (k === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d[k]));
+    el.classList.toggle('is-invalid', bad);
+    if (bad && !firstBad) firstBad = el;
+  });
+  ['interests', 'budget', 'consent'].forEach(function(k) {
+    var group = form.querySelector('.lead-group[data-group="' + k + '"]');
+    var bad = Array.isArray(d[k]) ? d[k].length === 0 : !d[k];
+    group.classList.toggle('is-invalid', bad);
+    if (bad && !firstBad) firstBad = group.querySelector('input');
+  });
+  if (firstBad) firstBad.focus({ preventScroll: true });   // mark + focus, but never scroll the page
+  leadFit();
+  return !firstBad;
+}
+function leadShowError(msg, d) {
+  var err = document.getElementById('lead-error');
+  err.innerHTML = msg + ' <a href="' + leadMailto(d) + '">Email us directly</a> instead.';
+  err.hidden = false;
+  leadFit();
+}
+// "No budget" = no sponsorship: untick + switch off the Sponsor chip, back on for any real budget
+function leadBudgetGate(form) {
+  var b = form.querySelector('input[name="budget"]:checked');
+  var none = !!b && b.value === 'No budget';
+  var sp = form.querySelector('input[name="interests"][value="Sponsor"]');
+  if (!sp) return;
+  if (none) sp.checked = false;
+  sp.disabled = none;
+  var chip = sp.closest('.lead-chip');
+  chip.classList.toggle('is-off', none);
+  if (none) chip.setAttribute('data-hint', 'no budget = no sponsorship'); else chip.removeAttribute('data-hint');
+}
+// Clear a group's "pick at least one" marker as soon as something is picked
+document.getElementById('lead-form').addEventListener('change', function(ev) {
+  var group = ev.target.closest('.lead-group');
+  if (group) group.classList.remove('is-invalid');
+  if (ev.target.classList) ev.target.classList.remove('is-invalid');
+  if (ev.target.name === 'budget') leadBudgetGate(this);
+  leadFit();
+});
+document.getElementById('lead-form').addEventListener('submit', function(ev) {
+  ev.preventDefault();
+  var form = this, d = leadCollect(form);
+  var err = document.getElementById('lead-error'); err.hidden = true;
+  if (!leadValidate(form, d)) return;
+  if (!LEAD_FORM_URL) { location.href = leadMailto(d); return; }   // endpoint not configured yet
+  var btn = document.getElementById('lead-submit');
+  btn.disabled = true; btn.textContent = 'Sending...';
+  var ctrl = ('AbortController' in window) ? new AbortController() : null;
+  var timer = ctrl ? setTimeout(function() { ctrl.abort(); }, 12000) : null;
+  fetch(LEAD_FORM_URL, { method: 'POST', body: JSON.stringify(d), signal: ctrl ? ctrl.signal : undefined })
+    .then(function(r) { return r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status)); })
+    .then(function(res) {
+      if (!res || !res.ok) throw new Error((res && res.error) || 'rejected');
+      var first = d.name.split(/\s+/)[0].replace(/[<>&"]/g, '');
+      var done = document.getElementById('lead-done');
+      done.innerHTML = "<strong>Thanks " + first + "!</strong> Check your inbox and spam, we'll be in touch soon.";
+      form.hidden = true; done.hidden = false;
+      if (typeof gtag === 'function') gtag('event', 'lead_form_submit', { brand: LEAD_BRAND });
+      leadFit();
+    })
+    .catch(function() {
+      btn.disabled = false; btn.textContent = 'Send';
+      leadShowError("Hmm, that didn't go through.", d);
+    })
+    .then(function() { if (timer) clearTimeout(timer); });
+});
+</script></div>
+  </div><!--//container-->
+</section><!--//sponsors-section-->
+
+
+
+
+
+
+
+<footer class="footer py-5 theme-bg-primary">
+    <div class="container text-center">
+
+        <ul class="social-list list-inline mb-4">
+            <li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+            <li class="list-inline-item me-3"><a href="mailto:hello@promptengineering.rocks"><i class="fas fa-envelope fa-fw"></i></a></li>
+            <li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+        </ul>
+        
+        <style>.footer-family { color: rgba(255,255,255,.85); font-size: .85rem; } .footer-family a { color: #fff; font-weight: 700; text-decoration: none; }
+          .footer-family a:hover, .footer-family a:focus { color: #FFEFC7; opacity: 1; text-decoration: none; }</style>
+        
+        <p class="footer-family mb-2">Our other brands: <a href="https://llmday.com/">LLMday</a>, <a href="https://www.conf42.com/">Conf42</a></p>
+        <p class="footer-family mb-4"><a href="/assets/tnc.pdf" target="_blank">Terms &amp; conditions</a> &middot; <a href="/assets/privacy.pdf" target="_blank">Privacy Policy</a> &middot; <a href="/llms.txt">llms.txt</a></p>
+
+    </div><!--//container-->
+</footer>
+
+
+<!-- Javascript -->
+<script defer src="/assets/plugins/bootstrap/js/bootstrap.bundle.min.js?v=d722fa9982"></script>
+<script defer src="/assets/plugins/smoothscroll.min.js?v=5d08587d4d"></script>
+<script defer src="/assets/plugins/gumshoe/gumshoe.polyfills.min.js?v=c16ae2d7c9"></script>
+<script defer src="/assets/js/main.js?v=66c966f305"></script>
+
+<script>
+/* Speaker shards lean up to 1 degree towards the cursor - desktop mouse only, off for reduced motion */
+(function shardTilt() {
+  if (!matchMedia('(hover: hover) and (pointer: fine)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var SEL = '.spk-glass .card:not(.talk-speaker):not(.talk-content)', MAX = 1;   /* talk pages hold still: easier to read (Marek 2026-10-31) */
+  var active = null, st = null, raf = 0;
+  function frame() {
+    raf = 0;
+    if (!st) return;
+    st.rx += (st.tx - st.rx) * .14; st.ry += (st.ty - st.ry) * .14;
+    st.card.style.transform = 'perspective(900px) rotateX(' + st.rx.toFixed(3) + 'deg) rotateY(' + st.ry.toFixed(3) + 'deg)';
+    if (Math.abs(st.tx - st.rx) + Math.abs(st.ty - st.ry) > .005) raf = requestAnimationFrame(frame);
+    else if (!st.on) { st.card.style.transform = ''; st = null; }
+  }
+  function kick() { if (!raf) raf = requestAnimationFrame(frame); }
+  function release() { if (st) { st.on = false; st.tx = st.ty = 0; kick(); } active = null; }
+  document.addEventListener('pointermove', function (e) {
+    if (e.pointerType !== 'mouse') return;
+    var card = e.target.closest ? e.target.closest(SEL) : null;
+    if (card !== active) {
+      release();
+      active = card;
+      if (card) st = { card: card, rx: 0, ry: 0, tx: 0, ty: 0, on: true };
+    }
+    if (!st || !active) return;
+    var r = active.getBoundingClientRect();
+    var m = Math.min(3, MAX * Math.max(1, 600 / r.width));   /* narrow cards lean further, so every card reads like a 1 degree event card */
+    st.tx = -((e.clientY - r.top) / r.height - .5) * m * 2;
+    st.ty = ((e.clientX - r.left) / r.width - .5) * m * 2;
+    kick();
+  }, { passive: true });
+  document.documentElement.addEventListener('pointerleave', release);
+})();
+</script>
+
+<script>/* rewrite_assets.py: reload when a newer copy of this page is out */(function(){var m=document.querySelector('meta[name="build"]');if(!m||!window.fetch)return;var mine=m.getAttribute('content'),busy=0,bar=null,seg=location.pathname.split('/')[1]||'',base=/^20\d\d-/.test(seg)?'/'+seg+'/':'/',key='';try{key=decodeURIComponent(location.pathname.slice(base.length))}catch(e){return}function live(j){var p=j&&j.pages;if(!p)return null;return p[key]||p[key+'index.html']||p[key+'.html']||p[key+'/index.html']||null}function engaged(){var a=document.activeElement;if(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))return true;var f=document.querySelectorAll('input,textarea');for(var i=0;i<f.length;i++){var e=f[i];if(/^(checkbox|radio)$/.test(e.type)?e.checked!==e.defaultChecked:(e.type!=='hidden'&&e.value!==e.defaultValue))return true}return !!document.querySelector('.modal.show')}function offer(){if(bar||!document.body)return;bar=document.createElement('div');bar.setAttribute('role','status');bar.style.cssText='position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:2000;display:flex;gap:12px;align-items:center;max-width:calc(100% - 32px);background:#111;color:#fff;padding:10px 12px 10px 18px;border-radius:999px;font:600 14px/1.3 Montserrat,sans-serif;box-shadow:0 4px 18px rgba(0,0,0,.3)';var t=document.createElement('span');t.textContent='This page was just updated (schedule, speakers or sponsors)';bar.appendChild(t);var b=document.createElement('button');b.type='button';b.textContent='Refresh';b.style.cssText='border:0;border-radius:999px;padding:6px 14px;font:inherit;cursor:pointer;background:#fff;color:#111';b.onclick=function(){location.reload()};bar.appendChild(b);document.body.appendChild(bar)}function check(auto){if(busy||document.visibilityState==='hidden')return;busy=1;fetch(base+'build.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(j){busy=0;var now=live(j);if(!now||now===mine)return;var again=false,k='fresh-reload:'+location.pathname;try{again=sessionStorage.getItem(k)===now;sessionStorage.setItem(k,now)}catch(e){}if(auto&&!again&&!engaged())location.reload();else offer()})['catch'](function(){busy=0})}check(true);document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')check(true)});addEventListener('pageshow',function(e){if(e.persisted)check(true)});setInterval(function(){check(false)},300000)})()</script>
+</body>
+</html>

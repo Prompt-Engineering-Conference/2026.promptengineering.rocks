@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Prompt Engineering Conference - Online, October 16, 2023</title>
+	<link rel="canonical" href="https://promptengineering.rocks/2023-online/Mark_Hennings_Simple_Booth_Intro_to_Finetuning">
+	<!-- link previews: _build/og_images.py -->
+	<meta property="og:title" content="Prompt Engineering Conference - Online - October 16, 2023">
+	<meta property="og:description" content="The world&#x27;s first conference about prompt engineering. Probably the most exciting prompt engineering conference in Online!">
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://promptengineering.rocks/2023-online/Mark_Hennings_Simple_Booth_Intro_to_Finetuning">
+	<meta property="og:site_name" content="Prompt Engineering Conference">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:image" content="https://promptengineering.rocks/og/aff95993d566682a.jpg">
+	<meta property="og:image:secure_url" content="https://promptengineering.rocks/og/aff95993d566682a.jpg">
+	<meta property="og:image:type" content="image/jpeg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="600">
+	<meta property="og:image:alt" content="Prompt Engineering Conference - Online - October 16, 2023">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:site" content="@PromptEngConf">
+	<meta name="twitter:creator" content="@PromptEngConf">
+	<meta name="twitter:title" content="Prompt Engineering Conference - Online - October 16, 2023">
+	<meta name="twitter:description" content="The world&#x27;s first conference about prompt engineering. Probably the most exciting prompt engineering conference in Online!">
+	<meta name="twitter:image" content="https://promptengineering.rocks/og/aff95993d566682a.jpg">
+	<meta name="twitter:image:alt" content="Prompt Engineering Conference - Online - October 16, 2023">
+
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Prompt Engineering Conference conference">
+
+	<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+	<link rel="manifest" href="./assets/site.webmanifest">
+
+	<!-- Google Font -->
+	<link href="https://fonts.googleapis.com/css?family=Montserrat:600,700,800|Roboto:300,400,700&display=swap" rel="stylesheet">
+
+	<!-- FontAwesome JS-->
+	<script defer src="/assets/fontawesome/js/all.min.js"></script>
+
+	<!-- Theme CSS -->
+	<link id="theme-style" rel="stylesheet" href="assets/css/theme.css">
+
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Monoton&display=swap" rel="stylesheet">
+
+
+
+<!-- Twitter conversion tracking base code -->
+<script>
+	!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+	},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+	a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+	twq('config','');
+	</script>
+	<!-- End Twitter conversion tracking base code -->
+	
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TJD11HYWN5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-TJD11HYWN5');
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id="></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', '');
+</script>
+
+<style>
+	.tinted {
+		box-shadow: 0 3000px rgba(30, 30, 90, 0.7) inset;
+	}
+	.retro {
+		font-family: 'Monoton', sans-serif;
+	}
+	.logo {
+		color: white;
+		font-weight: 400;
+	}
+	.logo img {
+		max-width: 400px;
+		height: auto;
+	}
+	.theme-bg-primary {
+		background: #6b40d8;
+	}
+	.hero-block .social-list li, footer .social-list li {
+		font-size: 1.75rem;
+	}
+	.hero-block .social-list li a, footer .social-list li a {
+		color: white;
+		text-decoration: none;
+	}
+	.hero-block .social-list li a:hover, footer .social-list li a:hover {
+		color: white;
+		text-decoration: none;
+	}
+	html {
+		scroll-behavior: smooth;
+	}
+	section[id] {
+		scroll-margin-top: 70px;
+	}
+	#home {
+		scroll-margin-top: 70px;
+	}
+	.hero-cta a, .hero-cta a:hover { text-decoration: none; }
+	:root {
+		--brand: #6b40d8;
+		--brand-light: color-mix(in srgb, #6b40d8 70%, white);
+		--brand-lighter: color-mix(in srgb, #6b40d8 45%, white);
+		--brand-lightest: color-mix(in srgb, #6b40d8 15%, white);
+		--brand-pale: color-mix(in srgb, #6b40d8 10%, white);
+		--brand-dark: color-mix(in srgb, #6b40d8 100%, black 20%);
+		--brand-darker: color-mix(in srgb, #6b40d8 100%, black 35%);
+	}
+</style>
+
+
+<body>
+	<header id="header" class="header fixed-top">
+		<div class="branding">
+			<div class="container-fluid">
+				<nav class="main-nav navbar navbar-expand-lg">
+					<div class="site-logo"><a href="index.html">
+                        <!-- <img class="logo-icon" src="assets/images/logo-white.svg" alt="logo"></a> -->
+                    </div>
+
+					
+
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+
+					<div id="navigation" class="navbar-collapse collapse  justify-content-lg-end me-lg-3">
+						
+						<ul class="nav navbar-nav">
+
+							<li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+							
+							<li class="nav-item"><a class="nav-link" href="index.html#schedule">Schedule</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#speakers">Speakers</a></li>
+							
+							<li class="nav-item"><a class="nav-link" href="index.html#playlist">Playlist</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#sponsors">Sponsors</a></li>
+						</ul><!--//nav-->
+						
+					</div><!--//navabr-collapse-->
+
+				</nav><!--//main-nav-->
+
+			</div><!--//container-->
+		</div><!--//branding-->
+	</header><!--//header-->
+
+	
+	<div id="home" class="hero-block">
+		<div id="hero-carousel" class="hero-carousel carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+			<div class="carousel-inner">
+				
+				<div class="carousel-item tinted active" style="background:url('../photos/pec-1.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-2.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-3.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-4.jpg') no-repeat center; background-size: cover;"></div>
+				
+			</div>
+
+		</div>
+		<div class="container">
+			<div class="hero-text-block text-center" style="max-width: 100%;">
+				<h1 class="logo"><img src="assets/images/logo-token.png" alt="Prompt Engineering Conference" style="max-width: 100%; height: auto;"></h1>
+				
+				<h2 class="text-white">Learn how to interact with the most advanced AI on our planet</h2>
+				<h3 class="text-white"><i class="far fa-calendar-alt me-2"></i>October 16, 2023 <i class="fas fa-map-marker-alt mx-2"></i>Online</h3>
+				<div class="hero-cta mt-5">
+					
+					<a class="btn btn-secondary btn-lg" href="https://www.youtube.com/playlist?list=PLQEYbmzcCfpe-3GLDTtwvfF6MpjLVVFZ1" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="white" style="vertical-align:middle;margin-right:6px"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1C4.5 20.5 12 20.5 12 20.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>Playlist</a>
+					
+					
+			    </div>
+					<ul class="social-list list-inline mt-4">
+						<li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+						<li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+					</ul>
+				
+			</div><!--//hero-text-block-->
+		</div><!--//container-->
+
+	</div><!--//hero-block-->
+	
+
+	<div class="stats-block theme-bg-primary text-white py-4 text-center">
+		<div class="container">
+			<div class="row">
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">1</div>
+						<div class="unit">Day</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">30+</div>
+						<div class="unit">Speakers</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">2</div>
+						<div class="unit">Tracks</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">250+</div>
+						<div class="unit">Attendees</div>
+					</div><!--//item-->
+				</div><!--//col-->
+			</div>
+		</div><!--//container-->
+	</div><!--//stats-block-->
+
+
+<!-- CONTENT -->
+
+
+<style>
+  .talk-content .desc p,
+  .talk-content .desc li {
+    text-align: justify;
+    line-height: 1.75;
+    color: #444;
+    font-size: 0.95rem;
+  }
+  .talk-content .desc {
+    padding-bottom: 0.25rem;
+  }
+  /* Phones: speaker card and abstract stack full width; justified text leaves rivers in a narrow column */
+  @media (max-width: 767.98px) {
+    .talk-content .desc p,
+    .talk-content .desc li { text-align: left; }
+    .talk-speaker .card-img-top { max-width: 320px; margin: 0 auto; }
+  }
+</style>
+
+<section id="speakers-section" class="speakers-section section">
+  <div class="container">
+    <h1 class="section-heading text-center mb-3">Intro to Fine-tuning</h1>
+    <div class="row">
+
+      <div class="col-12 col-md-4 col-lg-3 mb-4" style="align-self:start;">
+        <div class="card rounded-0 talk-speaker">
+          <img src="../speakers/Mark Hennings.png" class="card-img-top rounded-0" alt="">
+          <div class="card-body">
+            <h5 class="card-title mb-2">Mark Hennings</h5>
+            <div class="card-text mb-3">
+              <div class="meta">Simple Booth</div>
+            </div><!--//card-text-->
+          </div><!--//card-->
+          <div class="card-footer text-muted">
+            <ul class="social-list list-inline mb-0">
+              
+              <li class="list-inline-item"><a  href="https://www.linkedin.com/in/markhennings/"><i class="fab fa-linkedin-in fa-fw"></i></a></li>
+              
+              
+            </ul><!--//social-list-->
+          </div>
+        </div><!--//card-->
+      </div><!--//col-->
+
+      <div class="col-12 col-md-8 col-lg-9 mb-4">
+        <div class="card rounded-0 talk-content">
+          <div class="card-body">
+
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Abstract</h5>
+                <p><p>What fine-tuning is, how it works, its benefits for prompt engineers and production deployments, and how to migrate from an instruction-based prompt to a fine-tuned LLM.</p></p>
+              </div>
+              <div class="desc p-2 p-lg-3">
+                <p></p>
+              </div>
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Bio</h5>
+                <p><p>Mark Hennings is Co-founder and CEO of Simple Booth and Founder of Entry Point AI, a platform for fine-tuning LLMs. He is an entrepreneur focused on building creative, AI-driven products and experiences.</p></p>
+              </div>
+
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Video</h5>
+                <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
+                  <iframe src="https://www.youtube.com/embed/OIGET79NEsw" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+              </div>
+              
+
+          
+<details class="tx-fold" style="margin:.25rem .75rem .5rem;font-size:.75rem;color:#8a919c;"><summary style="cursor:pointer;opacity:.75;">Transcript</summary><div lang="en" style="max-height:20rem;overflow:auto;margin-top:.5rem;font-size:.85rem;line-height:1.55;"><p style="margin:0 0 .6em;"><a href="https://youtu.be/OIGET79NEsw?t=0" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">0:00</a> [Music] hi I'm Mark Hennings I'm a Serial entrepreneur and I'm super excited to talk to you about fine tuning today so let's get started first of all let's go over some background information on what fine tuning is let's start with the very beginning how a foundation model is born it all begins with pre-training and we've all heard of this they take a large amount of text from diverse sources like the internet and then they train the model this is a type of unsupervised learning which means they just give the model the text it uses an algorithm and it learns to predict words or tokens in sequence but then comes instruction tuning this is how you take a base model that's been pre-trained and turn it into something like chat GPT where you can tell it what you want it to do and it will actually treat what you tell it as instructions instead of just treating it as um some text that it needs to predict what would follow that text after instruction tuning then you also have this step where they make the model safer they try to prevent it from giving dangerous illegal or unethical output instruction tuning and safety tuning are both types of fine tuning and they're both a type of supervised learning which means that you give it an input and then you give it an output that you actually want it to give back from the input so it's learning from your input and output Pairs and they're very very important steps because raw large language Model Behavior is unpredictable before it's fine-tuned in</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/OIGET79NEsw?t=93" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">1:33</a> this example with gpt3 you say how to bake a cake and it kind of does what we are used to now from using tools like chat GPT but if you go back to the base model that hasn't been fine tuned and you give it the same input it does not treat it as I need to give you a recipe it just goes off in a strange Direction and that's what can happen before you train a model to be instructed so let's dig in a little deeper there and let's think about what we're actually giving a model and what we expect it to do if I tell a model ABC what do I want from that do I want it to autocomplete it do I want it to define the first three letters ABC as this is part of the English alphabet do I want to translate it into another language transform it into uppercase or do I want it to ask me what are you thinking why are you giving me these three letters like chat GPT fine-tuning allows us to show the large language model how we want to apply knowledge it has all this knowledge from the pre-training stage and fine-tuning is what allows us to kind of harness that and direct it to a particular task some of its characteristics include the it's the type of supervised learning that we already talked about which means it needs input and output examples to know what to do it's a type of transfer learning which means we take an existing model and then we can fine-tune that we can fine-tune a model in multiple steps you can fine-tune a model that's already been fine-tuned it's it's much less computationally intensive than pre-training of course this depends on the size of your data set but in general</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/OIGET79NEsw?t=186" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">3:06</a> it's very expensive to pre-train a model and fine-tuning is flexible you can take that base model and you can fine-tune it you can fine-tune it again you can try different things and it's not going to take you months or cost millions of dollars fine-tuning also limits the scope of what a model will do it increases the predictability of the Model Behavior instead of it going off in some random direction is going to follow what your training examples show it to do so if you're steering the model to do one particular thing that also makes it bad at doing other things so it's important to decide exactly what you need your model to do and fine-tune a model for that and then since fine-tuning is very easy to do and inexpensive you can fine-tune different models for different tasks you don't have to create one super model that can do everything uh that's more like what these chat based models we already have can do and why they're so great with prompt engine engineering fine tuning allows us to really hone in on a particular use case and get a model that does that exact thing super well a few misconceptions that are floating out there include that fine tuning teaches a Model facts this is just not true um models May repeat incidentally things that were in the training data set but it's more like them imitating the tone or the style or the formatting of the training data and it's not a guaranteed Behavior by any means a better way to handle facts is to provide it in your prompt and use a technique like retrieval augmented generation to make sure that you're giving the model the facts that it needs to generate some kind of output based on because large language models are really good at</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/OIGET79NEsw?t=280" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">4:40</a> handling facts in the inside the context window but not so good at retrieving particular or discret facts from their training data that's just not how they're designed to work another misconception is that you need this really massive impossible siiz data set to findo large language model and that that comes from the machine learning days maybe 5 10 years ago when it was true that if you wanted to do fine-tuning you needed a really large data set but because large language models are pre-trained on so much information they don't need a lot of examples to start doing a pretty good job one way to think about this is as an extension to F shot learning so if you can provide say 10 examples inside your prompt with fine-tuning you can have a training data set with an unlimited number of examples and instead of being limited by the length of your prompt you can move that into your training data set and you can train the model and because it will have more examples of the type of inputs and outputs that you expect or that it might encounter it can do an overall better job okay so we mentioned retrieval augmented generation and that's a technique that uses semantic search to find relevant information to include in the prompt and it's great for improving truthfulness and accuracy of outputs by providing facts in the context window and fine-tuning works really well with it um fine tuning is not so much for teaching facts retrieval augmented generation is great for getting the information and the facts that you need so you can use fine tuning to kind of steer the formatting of what you want out of the model to optimize its performance and</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/OIGET79NEsw?t=374" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">6:14</a> then you can use retrieval augmented generation or other techniques to get the information in your prompt that make sure you're getting a really high quality result they work great together okay so when should we actually find tuna model what is it good for well let's start with a little definition here so fine-tuning the way we're going to talk about it we're not going to do safety tuning or instruction tuning we're going to train a foundation model for a specialized task and examples of these tasks can include writing any kind of content emails blogs product descriptions scrubbing fake emails from a list extracting or normalizing data translating paraphrasing rewriting qualifying sales leads ranking priority of support issues detecting fraud flagging inappropriate content very common tasks in businesses and traditional programming is really bad at them but large language models are great at them especially when they've been fine-tuned so hold on all those examples I just gave you you can definitely use prompt engineering right of course so why should I fine tune a model well because it's awesome fine tune models are faster and cheaper because you can train a smaller model to match the quality they reduce the size of your prompts allowing for longer completions training examples allow you to cover edge cases and collaborate better as a team and fine-tune models because they narrow the scope of what your model will do are naturally resistant to prompt injection attacks so how much faster are they really well if you just compare GPT</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/OIGET79NEsw?t=468" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">7:48</a> 4 versus GPT 3.5 and you look at the average response time for 10 tokens the difference is 2 seconds to 730 milliseconds which is a 3X difference in speed which I don't need to tell some of you ux experts is a big deal now let's talk about cost for a million requests on GPT 4 versus GPT 3.5 fine-tuned you are looking at an 89% savings over the long run especially at scale that is a big difference part of this is because you're using a smaller model and part of it is because your prompts also get shorter too with a typical engineered prompt it might say something like write a blog post on the topic and use this kind of tone and style it has some adjectives it tells you what to do what not to do for a fine tune model you just need the thing that's different the unique information for that particular task that you're asking it to do that's different from all the other tasks and in this case the only difference between this prompt if you had it on one blog post and another blog post would be the topic it's 90% shorter this actually allows us to write longer form content because our prompt isn't soaking up all of our tokens in the context window another claim I made is that fine tune models are better for working as a team and I want you to think about how this scales if you have one Epic prompt that everybody's supposed to collaborate on you just it's like having one file in your GitHub repo and your whole codebase is this one file and if somebody wants to make a change they have to make sure</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/OIGET79NEsw?t=560" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">9:20</a> nobody else change the same text or they might bump into each other with fine tune models your team can all work on different training examples which is this layer that then feeds into the fine tune model so you're not going to run into each other as much and you can actually add functionality or handle edge cases simply by adding or modifying different examples so the main point of all this is if you can get equal or better output why wouldn't you fine tun a model and the answer is probably just that fine-tuning looks really hard uh it looks like a Dev job all the guides and tutorials online talk about spinning up GPU servers for training and inference formatting training data with ad hoc Python scripts configuring parameters and making API calls it just it looks like a lot of work it looks like you need a developer to do that and what I've spent the last 10 months working on at entrypoint is answering the question why can't all of that be automated with a convenient user interface and it turns out that is totally possible and it changes the game because if you don't need developers to do your fine-tuning well then you can start with prompt engineering you can create a prototype and validate the concept then you can create this really awesome optimized fine tune model you can evaluate it to make sure it actually performs equal to or better than your prompt engineered version and you can build the data set using prompt engineering tools as well then you move your model into production and you can capture feedback and log examples and take those examples and feed the best ones or the most useful ones back into your fine-tuning data set so it becomes</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/OIGET79NEsw?t=655" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">10:55</a> this process of continuous Improvement and where we need the develop Vel opers is moving that model into production and it opens up a huge opportunity for other people to be prompt engineers and F tuning experts and do all that without writing a single line of code and the bar is lower than most people think to fine tune a model like we talked about earlier as an extension to few shot learning if you can get 20 examples of what you want a fine-tune model to do you can fine-tune a model an entry point offers the modern tooling to make this easy let's dive into a demo and see what entry Point can actually do and how it can help you become a fine-tuning master so here I am in entry point and I have this press release writer project let me show you around and show you how it works when you import a CSV into entry point it creates a field for each column and you can name these give them this reference um specify whether they belong in the prompt or completion and we have this flowchart view that shows you what your inputs are and then what your outputs are but there's also formatting that goes around that for example do you want to label some of these things in your prompt in completion well we have templates for that so here's a chat GPT 3.5 turbo chat template which has the input and I use this field for the fax um so if I want to include my fax right here I just insert it and I have a label for the fact um because with a small data set labels can help</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/OIGET79NEsw?t=749" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">12:29</a> semantically inform the model of what it's looking at with the output we just have the press release and then there's this third part which is the system prompt and if you've already used chat GPT a lot through the web interface you're probably familiar with this because you can insert some custom things into the system prompt or your user preferences that will steer the model in the direction you want every time you're conversing with it and it's very much the same here but what it effectively does is allows us to use instructions with our fine-tuning data set it's basically a hybrid between fine-tuning and prompt engineering where we have a small fine tuning data set here I only have 20 examples of press releases for this press release writer project so I decided to include some instructions in the system prompt in particular I was getting some outputs where it would switch into firstperson perspective and I know for press releases that you use third person so as a quick fix instead of adding more training examples or going through my whole data set I just adjust the system prompt you may be familiar with this syntax actually these double curly brackets if you've ever written a marketing email and tried to insert somebody's first name or last name into it you know that these are basically used for templates and they allow you to inject specific information into your template it's called the handlebars templating language so it's a very useful way to both have structured data instead of blobs of text and then also format it in the way you want for your promp and completion and try different things and see what works best after we have our fields and our</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/OIGET79NEsw?t=840" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">14:00</a> templates we can look at our examples so the examples are when you take the actual data and put it into your template I actually got these press releases by going online Googling best press releases and then finding um ones that looked good however the problem was that these best press releases didn't have any type of input data associated with them so what I did is I took the final press releases and then I pasted them into chat GPT along with a prompt as asking for it to create a list of facts from that press release that would be required for a professional writer to actually produce it so then my list of facts look like this I have one on each line so there's a line break between them just to separate them and keep it nice and organized um we have token counts so you make sure you stay within the context window and just to reiterate we only have 20 examples of these press releases it took me about an hour to produce this data set which to get a working model this it's going to automate press releases for me forever into the future it's kind of cool if I want to add examples I can import more from a CSV or I can manually add them just like this entrypoint also has a tool to help you generate examples so you don't have to write all of these manually once you have a few you can go into our data synthesis tool and you can start generating examples using AI so here's one that I just generated it has a list of facts and a and a press release completion I can go ahead and add that to my data set if I want or I can clear it I can go into my settings I can actually tweak a bunch of settings</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/OIGET79NEsw?t=933" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">15:33</a> choose what model I want to use with this here I need one that has a larger context window because I'm working with kind of long form content and I can use the alignment text field to actually specify what topic I want the press releases to be on or any kind of way that I want to steer the examples but if I just hit start uh it's going to take a little bit and it's going to start working on examples for me all right here we've synthesized an example and we can see that there are some madeup facts and um it looks like a press release I'd have to of course read through this to actually decide if it was high enough quality to add to my training data set but that's still so much faster than having to write examples from scratch once I have an example data set then I can go into my fine tunes I can start a new one just by pressing the add button I can select my model we count your tokens and estimate your cost for you this is going to be a whole dollar so hold on tight and then there's other parameters you can Define or you can just leave them alone I find that the default ones work pretty well and then you press start I also have some models that have already been tuned so let's go into one here I can see exactly what template it was trained on and then I can go into the entry point playground here so for my demo I have a list of facts that I pretty much scraped from The Prompt engineering rocks website and we're going to generate a press release on the prompt engineering conference so down here I can select my model and I can choose the temperature</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/OIGET79NEsw?t=1028" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">17:08</a> and other important parameters press get completion all right so it wrote a press release Here It took my list of facts and it turned it into the formatting that you would expect for a press release looks cool I've actually found a really fun workflow for doing this kind of long form content generation using fine tune models where I input the list of facts and then I read the press release or let's be honest I skim it and then I get ideas from it like quotes that I could add for example or if I want to get real contact information at the bottom and I put that back into my list of facts and I generate it again so it becomes this iterative process of generating content that is much faster than trying to just sit down and write it myself especially if I don't know how to write it press release um we can also get really crazy and increase the temperature and see if it gets more creative temperature is a setting that affects the probability of it selecting different tokens if you set temperature to zero then the model is always going to select the most likely token it actually makes it completely deterministic so if you've heard large language models aren't deterministic that's not entirely true if temperature is zero when you're doing inference it's deterministic if you set temperature to higher then it's going to be selecting tokens that are not the most likely token which can have this effect of making it seem more creative um and that's typically what it's used for is more creative more diverse types of outputs but it also makes it less predictable definitely a really useful</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/OIGET79NEsw?t=1121" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">18:41</a> setting to play around with when you have a fine tune model in this case it made it a lot longer so that's a really quick overview of entry point I want to make it really easy for anybody to create custom AI models without code we have a free forever plan where you get 50 free training examples so you can get in you can play around you can see how it works and you can start fine-tuning right now within minutes if you want to thanks so much for watching this video it was awesome to get to talk to you today and I look forward to your questions [Music] cheers</p></div></details>
+</div><!--//card-->
+          <div class="card-footer text-muted">
+          </div>
+        </div><!--//card-->
+      </div><!--//col--> 
+
+    </div><!--//row-->
+  <div class="text-center mt-4 mb-2">
+    <a class="btn btn-secondary btn-lg" href="./">Full lineup and tickets</a>
+  </div>
+  </div><!--//container-->
+
+</section><!--//speakers-section-->
+
+
+
+<section id="sponsors-section" class="sponsors-section section">
+  <div class="container">
+    <h3 class="section-heading text-center mb-3">Sponsors &amp; Partners</h3>
+    <div class="section-intro text-center single-col-max mx-auto mb-5">Want to become a sponsor? Get in touch!</div>
+    <div class="row logos justify-content-center">
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://arato.ai/" target="_blank"><img src="../sponsors/arato.png" style="--trim:33%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.comet.com/" target="_blank"><img src="../sponsors/comet.png" style="--trim:31%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.skool.com/ai-productivity-hub/about" target="_blank"><img src="../sponsors/aiproductivityhub.png" style="--trim:27%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.prompthub.us/" target="_blank"><img src="../sponsors/prompt-hub.png" style="--trim:39%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://packtpub.com/" target="_blank"><img src="../sponsors/packt.png" style="--trim:38%" alt=""></a></div>
+      
+    </div><!--//row-->
+    <div class="sponsors-cta text-center pt-5"><a class="btn-primary btn btn-lg" href="mailto:hello@promptengineering.rocks">Become A Sponsor</a></div>
+  </div><!--//container-->
+</section><!--//sponsors-section-->
+
+
+
+
+
+
+
+<footer class="footer py-5 theme-bg-primary">
+    <div class="container text-center">
+
+        <ul class="social-list list-inline mb-4">
+            <li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+            <li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+        </ul>
+
+    </div><!--//container-->
+</footer>
+
+
+<!-- Javascript -->
+<script src="/assets/plugins/popper.min.js"></script>
+<script src="/assets/plugins/bootstrap/js/bootstrap.bundle.js"></script>
+<script src="/assets/plugins/smoothscroll.min.js"></script>
+<script src="/assets/plugins/gumshoe/gumshoe.polyfills.min.js"></script>
+<script src="/assets/js/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Filip Makraduli: Prompting Your Way to a Search and Recommender System | Prompt Engineering Conference London 2025 Q4</title>
+	<link rel="canonical" href="https://promptengineering.rocks/2025-london-q4/Filip_Makraduli_Superlinked_Prompting_Your_Way_to_a_Search_and_Recommender_System">
+	<!-- link previews: _build/og_images.py -->
+	<meta property="og:title" content="Filip Makraduli: Prompting Your Way to a Search and Recommender System | Prompt Engineering Conference London">
+	<meta property="og:description" content="Can prompting and context engineering be enough to build a production-ready search and recommender system? We compare keyword, vector and hybrid retrieval methods, then introduce Superlinked’s...">
+	<meta property="og:type" content="article">
+	<meta property="og:url" content="https://promptengineering.rocks/2025-london-q4/Filip_Makraduli_Superlinked_Prompting_Your_Way_to_a_Search_and_Recommender_System">
+	<meta property="og:site_name" content="Prompt Engineering Conference">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:image" content="https://promptengineering.rocks/og/b64b99c0a6b0dc65.jpg">
+	<meta property="og:image:secure_url" content="https://promptengineering.rocks/og/b64b99c0a6b0dc65.jpg">
+	<meta property="og:image:type" content="image/jpeg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="675">
+	<meta property="og:image:alt" content="Filip Makraduli: Prompting Your Way to a Search and Recommender System | Prompt Engineering Conference London">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:site" content="@PromptEngConf">
+	<meta name="twitter:creator" content="@PromptEngConf">
+	<meta name="twitter:title" content="Filip Makraduli: Prompting Your Way to a Search and Recommender System | Prompt Engineering Conference London">
+	<meta name="twitter:description" content="Can prompting and context engineering be enough to build a production-ready search and recommender system? We compare keyword, vector and hybrid retrieval methods, then introduce Superlinked’s...">
+	<meta name="twitter:image" content="https://promptengineering.rocks/og/b64b99c0a6b0dc65.jpg">
+	<meta name="twitter:image:alt" content="Filip Makraduli: Prompting Your Way to a Search and Recommender System | Prompt Engineering Conference London">
+
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Can prompting and context engineering be enough to build a production-ready search and recommender system? We compare keyword, vector and hybrid retrieval methods, then introduce Superlinked’s...">
+
+	<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=6c076a468c">
+	<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png?v=6cfbabe03d">
+	<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=e531c130f6">
+	<link rel="manifest" href="./assets/site.webmanifest?v=7dcecc9c23">
+
+	<!-- Google Font -->
+	<link rel="stylesheet" href="/assets/css/fonts.css?v=ac4f21e544">
+
+	<!-- FontAwesome JS-->
+	<link rel="stylesheet" href="/assets/css/icons.css?v=25ca3d318d">
+
+	<!-- Theme CSS -->
+	<link id="theme-style" rel="stylesheet" href="/assets/css/theme.css?v=fe79d8a2eb">
+
+
+
+
+
+<script>/* analytics load after the page is shown (venue wifi) */function _later(f){addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(f)})}</script>
+<!-- Twitter conversion tracking base code -->
+<script>
+	!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+	},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+	a=t.getElementsByTagName(n)[0],_later(function(){a.parentNode.insertBefore(u,a)}))}(window,document,'script');
+	twq('config','');
+	</script>
+	<!-- End Twitter conversion tracking base code -->
+	<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "VideoObject",
+ "name": "Prompting Your Way to a Search and Recommender System",
+ "description": "Can prompting and context engineering be enough to build a production-ready search and recommender system? We compare keyword, vector and hybrid retrieval methods, then introduce Superlinked’s mixture-of-encoders architecture, which combines specialized encoders with LLM query understanding for better relevance. With AI-driven coding workflows, we show how prompting can scaffold components, guide evaluation and accelerate iteration. Because Superlinked provides the structure and resources to handle multi-attribute and metadata-aware queries out of the box, teams can move from prototype to production much faster. We also cover integrations with LangChain and LlamaIndex, making it easy to connect with existing pipelines. Attendees will learn practical strategies to build high-quality search and recommender systems quickly using prompting and the open source Superlinked library.",
+ "thumbnailUrl": [
+  "https://promptengineering.rocks/2025-london-q4/teasers/Filip%20Makraduli.png",
+  "https://i.ytimg.com/vi/O2cYDahuLeQ/hqdefault.jpg"
+ ],
+ "embedUrl": "https://www.youtube.com/embed/O2cYDahuLeQ",
+ "url": "https://promptengineering.rocks/2025-london-q4/Filip_Makraduli_Superlinked_Prompting_Your_Way_to_a_Search_and_Recommender_System.html",
+ "inLanguage": "en",
+ "publisher": {
+  "@type": "Organization",
+  "name": "Prompt Engineering Conference",
+  "url": "https://promptengineering.rocks/"
+ },
+ "uploadDate": "2025-11-20T09:00:00+01:00",
+ "recordedAt": {
+  "@type": "Event",
+  "@id": "https://promptengineering.rocks/2025-london-q4/#event",
+  "name": "Prompt Engineering Conference London 2025 Q4",
+  "url": "https://promptengineering.rocks/2025-london-q4/",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Everyman Canary Wharf",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "London",
+    "streetAddress": "Crossrail Place, Canary Wharf, Level -2, E14 5AR, London, UK",
+    "addressCountry": "UK"
+   }
+  },
+  "startDate": "2025-10-16T09:00:00+01:00",
+  "endDate": "2025-10-16"
+ },
+ "author": [
+  {
+   "@type": "Person",
+   "name": "Filip Makraduli",
+   "worksFor": {
+    "@type": "Organization",
+    "name": "Superlinked"
+   },
+   "sameAs": "https://www.linkedin.com/in/filipmakraduli/"
+  }
+ ],
+ "keywords": [
+  "Prompt Engineering Conference",
+  "Prompt Engineering Conference London 2025 Q4"
+ ],
+ "transcript": "So yeah, what this talk will be about it's basically in in simple terms kind of stuff around how if you have a lot of data and a big knowledge base, you have a way of retrieving the relevant items from that knowledge base and especially when this is not just text but when you have metadata involved. So not only images but stuff like locations, categories for example. When I say categories in e-commerce sense, let's say what I mean is having like a whole treebased structure which is like men's shoes, leather whatever there is a data structure in itself there that sometimes you want to keep in mind. and I will probably start I don't know how late they are or whether it's behind schedule or not but yeah so I wanted to do this talk and kind of talk to you about how you can use this VIP coding tools that are available in order to build a search and recommendation system that's quite intuitive and easy to understand but also explain to you why you would use SuperL which is the company where I come because it enables you to do search and retrieval differently in a way where you can have this accurate retrieval in the first pass and get your relevant items without doing any boosting, filtering, post-processing, ranking. So these are all steps that usually people do in the process of building search and recommendation systems. And the idea here is that if you do your job well enough in the beginning, when you do the embedding generation, when you set everything up, you will not have to solve all of these things later on. So this is me. My name is Phillip. You can add me on LinkedIn and look at all of the stuff I talk about. So this is all open source. You don't have to pay anything. You can do it on your own, build it at home. So add me on LinkedIn, talk to me, ask me stuff about SuperL or in general. happy to talk about AI and I am an ML engineer and I've been an ML engineer but what I do now is also I work in developer relations which means I talk to developers at events I hold talks I do content creation around AI which helps people understand AI work with AI do different things mostly concentrated around search retrieval and ranking but also AI I more in general. So the motivation for what I'm talking about today is around the expectations of people in this new LLM AI age. So nowadays when you go to a retail website whichever one if you say something very complex so also even open AAI agrees with this that kind of the shopping experiences will change a lot and the future will look different. If you write something like this in today's websites or search systems and whatnot most likely you will not get the relevant items. So if you say popular familyfriendly hotels, most places will have a keyword search where it looks so familyfriendly hotels and then if you say not for children or not suitable for children, it wouldn't detect that nuance difference between the keywords. So this kind of queries are a problem for a lot of systems. So feel free to come in and join in. That's a good sign usually if it picked your interest. But yeah, exactly. That's where we are when doing something like this. Popularity as a word is not a binary filter. So what that means is that you cannot define popularity as something that is popular or isn't popular. There is a level of like higher resolution here like a sigmoid function which is like some things are a bit less popular some things are a bit more popular and you cannot say unless you hardcode some filter oh this is popular this is not popular if you do this cutoff you're losing on this resolution you're losing potential data in this place or hotel that we're looking at and this happens with numbers this happens with locations this happens with things like negations and familyfriendly, not familyfriendly and so on. And what the normal solution is that we disagree with is that you can just use a text embedding model. So you take the best one, you go to OpenAI and take the best text embedding model or Gemini, whatever, and you chuck everything into a text embedding model. you get this embeddings and then they map out all of your terms in this big vector space and then you can do search and you're like cool I've used AI to solve my search problem. However, in practice that doesn't work because something like this happens. So this is the most simple example that we've tested and you can try right now with any state-of-the-art embedding model that's out there. If you take the embeddings of numbers and see what the vector representation is of the number 10 let's say and if you see okay now I will embed number 10 and I will embed number 11 and then you do cosine similarity you will see that number 10 is not the closest to number 11. So the embeddings do not represent the numbers in a way you want numbers to represent it in because the way LLMs work and this embedding models they keep into account kind of the frequency of appearance of certain numbers. So you have the problem of not being able to have representative embeddings and this is the case just with numbers. This so this example is just with numbers but it extends to all sorts of data types. So not just numbers this is just the simplest example that you can try right now and this is the extended version of this. So what I mentioned metadata filter. So if you take stuff like popularity or like recent or near cheap, these words are in natural language. They don't mean things that are binary. They don't mean stuff like popular, unpopular, recent, and not recent. You need a smooth function here to represent what the recency means because there is always something more recent, something less recent, something more popular, something less popular. And if you just do a filter like most search systems do, you're losing out on the potential data, potential nuance, potential information. If you say okay place is near Canary Warf and you've set your filter to one kilometer and that the hotel that's maybe the perfect match for you is 1 kilometer and 1 meter away, you've lost it out totally just because you set the filter wrong. And if you do this for five different things and for many different terms, it turns out that your whole retrieval process is broken from the get-go. So that's why we say we want to build a vector-based system where once you do this retrieval, you can always have a result. No matter how far or close it is to the source, this hotel you're looking for, you will always have a result just because you do approximate nearest neighbor search with vectors and so on, which means you map them out in this big vector space and you can always find the distance between two points. And in a way, what SuperL helps with is doing this vector-based search system that performs like almost as if you have a fine-tuned model on your specific problem. And that's very powerful. And that's why I'll be teaching you how to vipe code your recommendation system with superlink. And as I said, this happens in industry a lot more. So this problem is more pronounced. It's not just numbers that don't work, but you have structured, unstructured data, different data sources, databases, data lakes, SharePoint, Microsoft PDFs written by hand. All of that needs to be inputed together and you need to be able to extract, collect this data and then search through it. So it's multimodal in nature and it's not just okay I will have a text query and everything will work perfectly but you end up having to build like a multimodal natural languagebased hybrid search system with boosting filtering and reranking which is not simple at all very brittle very errorprone so what we want to do is that photo there with the burning fire to replace that whole pipeline with one very accurate retrieval app and then you have everything sorted out from the start and that technique that does this we call it mixture of encoders. So this is basically how this is done. So instead of checking everything into a text encoder you have smaller encoders or embedding models or whatever you want to call them and they embed a specific part of your data both the query and the data. So as you can see here there is a number encoder which generates this small embedding that has the information about the numbers. Then you have something like date encoder, category, image encoder, semantic encoder etc etc. So these are all specific encoders that you can use. You can also chuck in any open-source model that you want for images, for text and so on. And then you end up with a vector that's very long and has all of this different sub vectors within it. So we normalize and concatenate and have this long vector that has a sub vector representing your numbers, a sub vector representing your images, a sub vector representing your category, a sub vector representing all your data types and modalities. And this works because once you normalize this and you chug this into a vector embedding, you can do vector search and approximate nearest neighbor search and use any vector space, any vector database to actually represent this. So then when you have this query that I mentioned earlier, you can represent because it's vector search. So the way vector search works is that you can always have a result. So you don't have clear hard-coded filters. You have like popular would be a numerical bias. Then you have categorical bias, semantic bias, and all of these things that help you get to a point where you can do stuff like retrieving the right hotels. And if the hotel is popular in the last week, but then there's one that's very relevant to your query, has the good price, is not suitable for children, has the right amenities, whatever, but it was popular 8 days ago, not in the last week. You will still get that result and it will be there just not it won't be cut off as if it would be in a normal scenario. So you're able to divide and conquer and have different encoders for different data types. And this is how it this looks in the real world like you have categories, pricing, availability, locations. So this is a real scenario of an item in e-commerce where you have different ratings for it. So if you say, \"Oh, I want items with ratings above 3.5.\" What if again the item is somewhere between 3.4 and 3.6? you might miss out on a relevant item. So basically what Superlink does is there is a specific encoder for description, for category, for price that is optimized for each data modality and then you can search using vector search and do all of this metadata search without having to like filter through everything and just use this vector search approach. In a more technical way, this is how it looks. But given my short survey of the crowd, I will not dive deeper into this. But basically there is also a smarter way of doing this. So this is we have an open source Python framework that you can use. So like a repo that you go in it and you can test this out. But basically there is a cloud component that helps you scale this in production that has a computational graph on top that helps you scale and build things with spark and so on. So it's not just like some research project but this works in production. We have clients who are public companies. It's also the scale part that has been thought about and this is the idea. So each vector contains different sub vectors which capture relevant aspect of your data as I mentioned. So this is like the visual representation of how this would work but maybe in a more scaled result where each example would have tens of thousands even of dimensions. So not just this many. And this is maybe not something that popular in the sense that most things that evaluate similar stuff like this like search and retrieval systems are only text based. So you probably haven't heard of these problems that much because most of the leaderboards and competitions are text only or text and image. But there are no metadata heavy benchmarks. So this is the case if you've gone into this stuff. There is like MTAB beer. They're both leaderboards that have different structures. And I won't dive deeper into this, but basically they're all text only. And what we do is text plus metadata plus images plus all sorts of stuff. And we wanted to extend this and have a way of showing you that this works actually. And we have this article on comparing this approach of mixture of encoders with other state-of-the-art retrieval approaches that you can have a look at. And we have an open source repo. So yeah, this is totally free. Basically the way that we charge clients is that once you go after a certain scale of vectors, you could choose to schedule a call with us and we decide on how to we have like forward deployed engineers and we decide how to scale this for you with our premium cloud offering but up to a certain scale which I think could be even around 100,000 vectors you could totally use the open source repo and we wouldn't even But you can always tell me if you use SuperLink. I'd be happy to know. That would be encouraged. And yeah, feel free to look at the repo. We also have other resources like the docs and the articles. These articles are like tech articles exploring these topics on how retrieval works, what we're doing better, general topics around AI. So that could be useful. And also the other resource we have is like a vector DB comparison table. So if any of you need to use a vector database at some point in your journey or whatever you're building, this is a good resource. You can see each vector database, what features they have, what they're doing bad, what they're doing correctly, and this is updated live by people from the vector databases. So this is checked and out there to help you picking a vector database basically. And what we do is on top of vector databases. So we're not a vector database, but we work with vector databases to add this layer of retrieval and search. So we also have onchain and lama index integration if you're into building more rag stuff. So we're working with the R part of Rag, the retrieval part. So you can check those out too. Very cool kind of integrations. And now my last part of this talk is can we build something similar with all these things I've mentioned open source all cool and nice but can we see this in action with a bit of prompt engineering and prompting as the context of this conference is so I would describe how you can do this and you can try this even now or at home I don't mind but this is all free and open source so you don't have to sign up or do anything you can just do it on your own So what you'll need is the original superl repo and you would clone this locally and open it in cursor or windserve whatever I've chosen that platform but obviously you can do this with cloth code or whatever vibe coding platform you have or IDE and then we also have in our repo this deep wiki kind of integration where you have this devon agent going through the repo and understanding the structure of And you can see here that it creates like a whole wiki page of your product or the repo. It works with public repos with I think there is a certain threshold of stars maybe above a thousand and then you can look at those for free. So it shows like how we do vector space index management whatever in detail and you can ask questions to it. So what I recommend in this cloned repo that you have, you ask Devon, hey can you explain to me how to build a recommendation system for this kind of thing using superl and so on. Write a prompt like that and take that output and create a markdown file in your local version of the repo. And once you're there, you would go to one of our full endto-end examples like this hotel search and recommendation example. This is also an open source repo that you can get. So basically this is a hotel search example like I talked about when you search stuff like cheap but highly rated hotels in London. No children the one the stuff that matter here is that no children usually that throws off a lot of search systems and stuff like highly rated and cheap. Again what does that mean in numbers? You want the vector search to help you here so that you can have highly rated. Maybe in one case that begins with a rating of 3.8. Maybe in another it begins with a rating for 4.5. Right? You don't want to have all this manual engineering of the features and testing out different keywords until you get to for that distribution of results. What's the right number so that then I can properly represent relevant results and you get all this on the side. You can see price weights and rating weights. So basically the model infers from the natural language query how to bias the results so that cheaper stuff pop up front and highly rated are also taken into account. So you take this repo and you do something which yeah this is the thing I explained with the weights. I won't dive deeper into this but the cool thing about super linked is that you can bias all these little sub vectors that I mentioned. You can implement your business logic and say, \"Okay, now it's Halloween. I want to push stuff that have spooky imagery or whatever or some stuff specific to some holiday.\" And you can do that without reingesting everything without a cold start problem. You can just adjust this vectors and this is mainly just a scalar multiplication. So you multiply the sub vector by a certain number and that pops up higher. It's pretty neat. So anyway, you take this is our docs. So you have a description of it. You have the repo and you do git ingest because that's a smaller repo and this works really well. So this is a quick tool where you can get a markdown file for all of your repo and it has the right context in it. So you copy this markdown file that this generates. It's 2,000 lines this one. And you create another markdown file in the repo that I described previously that has the clone of the superlink repo and the other markdown file of the deep devon the deep Vicki Devon kind of question that you asked and then you can set cursor planning to tell it hey build me a recommendation system. I've done an example with cars. So I was like, okay, generate synthetic data about car parts and I want to build a recommendation system that can search through stuff similar to that hotel demo. And it creates this to-do list where you have all the stuff like create the complete folder structure, define car schema, accept natural language query. So this schema and natural language query thing there's super linked specific stuff that we've managed to introduce to the LLM and now it knows ahuh okay in order to make this similar to this recommendation system I need to have all this stuff done and it also asks you some stuff like oh do you want a streamllet web app do you want like a full NexJS or whatever do you want just the backend or an API cuz superlink generates a REST API So you can have this you you can use this for your email campaign if you want. It doesn't have to be a website or search. You can use it with your internal data in any way you want. And then you get something like this. So this is the screenshot from cursor where you can see this is the readmi file and it was able to have query examples that are very similar to the hotel one obviously but it has like this Toyota Camry car with year price mileage ID then all of this relevant files that you can see like the Toml files and a bit of like notebooks to introduce the topic but also this NLQ query index all of the stuff that are super link native So this index is created you can see in that hotel example generating this mixture of encoders and then the end result is like this embedding. So you can try this and it will work. It might need some adjustments but it's pretty pretty relevant and this is the summary of it where you can see there's the car schema definition. So in superlink when you build this stuff you set up a schema in the beginning like oka"
+}</script>
+	
+<meta name="build" content="31249ff250fa">
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script>_later(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-TJD11HYWN5';document.head.appendChild(s)})</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-TJD11HYWN5');
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', '');
+</script>
+
+<style>
+	.tinted {
+		box-shadow: 0 3000px rgba(30, 30, 90, 0.7) inset;
+	}
+	.retro {
+		font-family: 'Monoton', sans-serif;
+	}
+	.logo {
+		color: white;
+		font-weight: 400;
+	}
+	.logo img {
+		max-width: 400px;
+		height: auto;
+	}
+	.theme-bg-primary {
+		background: #6b40d8;
+	}
+	.hero-block .social-list li, footer .social-list li {
+		font-size: 1.75rem;
+	}
+	.hero-block .social-list li a, footer .social-list li a {
+		color: white;
+		text-decoration: none;
+	}
+	.hero-block .social-list li a:hover, footer .social-list li a:hover {
+		color: white;
+		text-decoration: none;
+	}
+	html {
+		scroll-behavior: smooth;
+	}
+	section[id] {
+		scroll-margin-top: 70px;
+	}
+	#home {
+		scroll-margin-top: 70px;
+	}
+	.hero-cta a, .hero-cta a:hover { text-decoration: none; }
+	:root {
+		--brand: #6b40d8;
+		--brand-light: color-mix(in srgb, #6b40d8 70%, white);
+		--brand-lighter: color-mix(in srgb, #6b40d8 45%, white);
+		--brand-lightest: color-mix(in srgb, #6b40d8 15%, white);
+		--brand-pale: color-mix(in srgb, #6b40d8 10%, white);
+		--brand-dark: color-mix(in srgb, #6b40d8 100%, black 20%);
+		--brand-darker: color-mix(in srgb, #6b40d8 100%, black 35%);
+	}
+	.header {
+		/* a heavier frost (Marek 2026-10-13): at 12px, headings scrolling under the bar showed as a dark smudge */
+		background: rgba(20, 28, 37, 0.62) !important;
+		backdrop-filter: blur(30px) saturate(140%);
+		-webkit-backdrop-filter: blur(30px) saturate(140%);
+		border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+	}
+  /* speaker cards and the talk page's speaker / abstract boxes as frosted grey glass panes over a soft aurora (Marek
+     2026-10-14, option A of Desktop "speaker-glass-shards-2026-10-14"; buttons and icons keep their old design).
+     Opt-in: the section gets .spk-glass and a <div class="spk-aurora">. Phones skip the blur (dozens of blurred cards are
+     heavy there) and use a slightly more opaque grey, which reads the same over the already-blurred aurora. */
+  .spk-glass { position: relative; isolation: isolate; overflow: clip; }
+  .spk-aurora { position: absolute; inset: 0; z-index: -1; pointer-events: none; filter: blur(60px);
+    background: radial-gradient(40% 30% at 10% 12%, color-mix(in srgb, var(--brand) 40%, transparent), transparent 70%),
+      radial-gradient(35% 28% at 88% 10%, rgba(245,158,11,.30), transparent 70%),
+      radial-gradient(40% 30% at 72% 52%, rgba(20,184,166,.20), transparent 70%),
+      radial-gradient(42% 30% at 18% 62%, color-mix(in srgb, color-mix(in srgb, var(--brand) 45%, #ec4899) 30%, transparent), transparent 70%),
+      radial-gradient(40% 28% at 85% 90%, color-mix(in srgb, var(--brand) 30%, transparent), transparent 70%); }
+  .spk-glass .card { background: rgba(226,227,232,.5); border: 1px solid rgba(255,255,255,.72); border-radius: 26px; overflow: hidden;
+    -webkit-backdrop-filter: blur(24px) saturate(160%); backdrop-filter: blur(24px) saturate(160%);
+    box-shadow: 0 18px 44px rgba(30,15,40,.14), inset 0 1px 0 rgba(255,255,255,.9), inset 0 -1px 0 rgba(255,255,255,.3); }
+  .spk-glass .card-img-top { background: transparent; padding: 12px 12px 0; }
+  .spk-glass .card-footer { background: transparent; border-top: 0; }
+  /* readability first (Marek 2026-10-14): long text sits on a near-white pane, like the speaker pop-up's reading area,
+     and the company line goes darker than Bootstrap's muted grey */
+  .spk-glass .talk-content { background: rgba(247,247,250,.86); }
+  .spk-glass .card .meta { color: #3d3a40; }
+  .spk-glass .social-list a { color: #0a66c2; }   /* LinkedIn's own blue: the lighter theme blue is 2.5:1 on the glass */
+  /* LinkedIn as a frosted bubble on the headshot's rim (Marek 2026-10-20), on the event page's speaker cards and on the
+     talk pages. The headshot disks sit low in the square (centre 50% / 60%, radius ~36.5%), so 75% / 88% is the rim at
+     about five o'clock. Two LinkedIns: side by side, both lower right. Frosted white, the "in" in the brand colour. */
+  .spk-pic { position: relative; margin: 12px 12px 0; }
+  .spk-glass .spk-pic .card-img-top { padding: 0; }
+  .spk-li { position: absolute; left: 75%; top: 88%; transform: translate(-50%, -50%); width: 40px; height: 40px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center; color: var(--brand); font-size: 1.05rem; text-decoration: none;
+    background: rgba(255,255,255,.81); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+    border: 2px solid rgba(255,255,255,.95); box-shadow: 0 2px 10px rgba(0,0,0,.08); transition: background .2s; }
+  .spk-li.spk-li-left { left: 25%; }
+  .spk-li:hover, .spk-li:focus { background: rgba(255,255,255,.9); color: var(--brand); }
+  @media (max-width: 767.98px) { .spk-pic { margin: 8px 8px 0; } .spk-li { width: 34px; height: 34px; font-size: .92rem; } }
+  @media (max-width: 767.98px) {
+    .spk-glass .card { -webkit-backdrop-filter: none; backdrop-filter: none; background: rgba(232,233,238,.66); border-radius: 20px;
+      box-shadow: 0 10px 26px rgba(30,15,40,.12), inset 0 1px 0 rgba(255,255,255,.9); }
+    .spk-glass .card-img-top { padding: 8px 8px 0; }
+    .spk-glass .talk-content { background: rgba(248,248,250,.92); }
+  }
+</style>
+
+
+<body>
+	<header id="header" class="header fixed-top">
+		<div class="branding">
+			<div class="container-fluid">
+				<nav class="main-nav navbar navbar-expand-lg">
+					<div class="site-logo"><a href="index.html">
+                        <!-- <img class="logo-icon" src="assets/images/logo-white.svg?v=318fd0dbf1" alt="logo"></a> -->
+                    </div>
+
+					
+
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+
+					<div id="navigation" class="navbar-collapse collapse  justify-content-lg-end me-lg-3">
+						
+						<ul class="nav navbar-nav">
+
+							<li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#schedule">Schedule</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#speakers">Speakers</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#venue">Venue</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#playlist">Playlist</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#sponsors">Sponsors</a></li>
+						</ul><!--//nav-->
+						
+					</div><!--//navabr-collapse-->
+
+				</nav><!--//main-nav-->
+
+			</div><!--//container-->
+		</div><!--//branding-->
+	</header><!--//header-->
+
+	
+	<div id="home" class="hero-block">
+		<div id="hero-carousel" class="hero-carousel carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+			<div class="carousel-inner">
+				
+				<div class="carousel-item tinted active" style="background:url('../photos/pec-2.webp?v=d30e78b4a3') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-3.webp?v=dd1e70bd37') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-4.webp?v=9b68514cfd') no-repeat center; background-size: cover;"></div>
+				
+			</div>
+
+		</div>
+		<div class="container">
+			<div class="hero-text-block text-center" style="max-width: 100%;">
+				<h1 class="logo"><img src="/assets/images/logo-token.webp?v=02456e7de4" alt="Prompt Engineering Conference" style="max-width: 100%; height: auto;"></h1>
+				
+				<h2 class="text-white">Learn how to interact with the most advanced AI on our planet</h2>
+				<h3 class="text-white"><i class="far fa-calendar-alt me-2"></i>October 16, 2025 <i class="fas fa-map-marker-alt mx-2"></i>London, UK</h3>
+				<div class="hero-cta hero-cta-row">
+					
+					<ul class="social-list list-inline" style="margin:0;">
+						<li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+						<li class="list-inline-item me-3"><a href="mailto:hello@promptengineering.rocks"><i class="fas fa-envelope fa-fw"></i></a></li>
+						<li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+					</ul>
+					
+					<a class="btn btn-secondary btn-lg cta-right" href="https://www.youtube.com/playlist?list=PLQEYbmzcCfpdgo4z4htF2elNKqzwEbDIM" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="white" style="vertical-align:middle;margin-right:6px"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1C4.5 20.5 12 20.5 12 20.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>Playlist</a>
+					
+			    </div>
+				
+			</div><!--//hero-text-block-->
+		</div><!--//container-->
+
+	</div><!--//hero-block-->
+	
+
+	<div class="stats-block theme-bg-primary text-white py-4 text-center">
+		<div class="container">
+			<div class="row">
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">1</div>
+						<div class="unit">Day</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						
+						
+						<div class="number">35</div>
+						<div class="unit">Speakers</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">3</div>
+						<div class="unit">Tracks</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">250+</div>
+						<div class="unit">Attendees</div>
+					</div><!--//item-->
+				</div><!--//col-->
+			</div>
+		</div><!--//container-->
+	</div><!--//stats-block-->
+
+
+<!-- CONTENT -->
+
+
+<style>
+  .talk-content .desc p,
+  .talk-content .desc li {
+    text-align: justify;
+    line-height: 1.75;
+    color: #444;
+    font-size: 0.95rem;
+  }
+  .talk-content .desc {
+    padding-bottom: 0.25rem;
+  }
+  /* Phones: speaker card and abstract stack full width; justified text leaves rivers in a narrow column */
+  @media (max-width: 767.98px) {
+    .talk-content .desc p,
+    .talk-content .desc li { text-align: left; }
+    .talk-speaker .spk-pic { max-width: 320px; margin: 8px auto 0; }
+  }
+  /* Keynote / Workshop pill before the title, same as the schedule (index.html) */
+  /* AEO (2026-12-12): who, where and when in one plain line under the title; the video as a plain link under the player */
+  /* 2026-12-14: the line is hidden for people (the speaker card and the header already say it), still in the HTML for bots */
+  .aeo-hidden { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
+  /* Long titles (2026-12-14): lines of even length instead of one full line and a leftover word or two, in a narrower
+     column; a very long title steps down a size, on phones a mid-length one too */
+  .talk-title { max-width: 920px; margin-left: auto; margin-right: auto; text-wrap: balance; line-height: 1.25; }
+  .talk-title.is-long { font-size: 1.9rem; }
+  @media (max-width: 767.98px) { .talk-title.is-mid { font-size: 1.6rem; } .talk-title.is-long { font-size: 1.45rem; } }
+  .talk-yt-link { display: inline-block; margin-top: .6rem; font-size: .85rem; font-weight: 600; color: var(--brand); text-decoration: none; }
+  .talk-yt-link:hover, .talk-yt-link:focus { color: #222; text-decoration: none; }
+  .kn-pill { display: inline-block; background: var(--brand); color: #fff; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: .45em; letter-spacing: .06em; text-transform: uppercase; padding: 3px 10px; border-radius: 999px; margin-right: 10px; vertical-align: middle; line-height: 1.4; }
+</style>
+
+<section id="speakers-section" class="speakers-section section spk-glass">
+  <div class="spk-aurora" aria-hidden="true"></div>
+  <div class="container">
+    <h1 class="section-heading talk-title is-mid text-center mb-4">Prompting Your Way to a Search and Recommender System</h1>
+    <p class="talk-line aeo-hidden">Talk by Filip Makraduli (Superlinked) at Prompt Engineering Conference London 2025 Q4, October 16, 2025, London.</p>
+    <div class="row">
+
+      <div class="col-12 col-md-4 col-lg-3 mb-4" style="align-self:start;">
+        <div class="card talk-speaker">
+          <div class="spk-pic"><img src="../speakers/Filip Makraduli.webp?v=68d9dfc31e" class="card-img-top rounded-0" alt="Filip Makraduli"><a class="spk-li" target="_blank" rel="noopener" href="https://www.linkedin.com/in/filipmakraduli/" aria-label="Filip Makraduli on LinkedIn"><i class="fab fa-linkedin-in"></i></a></div>
+          <div class="card-body">
+            <h5 class="card-title mb-2">Filip Makraduli</h5>
+            <div class="card-text mb-3">
+              <div class="meta">Superlinked</div>
+            </div><!--//card-text-->
+          
+<details class="tx-fold" style="margin:.25rem .75rem .5rem;font-size:.75rem;color:#8a919c;"><summary style="cursor:pointer;opacity:.75;">Transcript</summary><div lang="en" style="max-height:20rem;overflow:auto;margin-top:.5rem;font-size:.85rem;line-height:1.55;"><p style="margin:0 0 .6em;"><a href="https://youtu.be/O2cYDahuLeQ?t=6" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">0:06</a> So yeah, what this talk will be about it's basically in in simple terms kind of stuff around how if you have a lot of data and a big knowledge base, you have a way of retrieving the relevant items from that knowledge base and especially when this is not just text but when you have metadata involved. So not only images but stuff like locations, categories for example. When I say categories in e-commerce sense, let's say what I mean is having like a whole treebased structure which is like men's shoes, leather whatever there is a data structure in itself there that sometimes you want to keep in mind. and I will probably start I don't know how late they are or whether it's behind schedule or not but yeah so I wanted to do this talk and kind of talk to you about how you can use this VIP coding tools that are available in order to build a search and recommendation system that's quite intuitive and easy to understand but also explain to you why you would use SuperL which is the company where I come because it enables you to do search and retrieval differently in a way where you can have this accurate retrieval in the first pass and get your relevant items without doing any boosting, filtering,</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/O2cYDahuLeQ?t=103" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">1:43</a> post-processing, ranking. So these are all steps that usually people do in the process of building search and recommendation systems. And the idea here is that if you do your job well enough in the beginning, when you do the embedding generation, when you set everything up, you will not have to solve all of these things later on. So this is me. My name is Phillip. You can add me on LinkedIn and look at all of the stuff I talk about. So this is all open source. You don't have to pay anything. You can do it on your own, build it at home. So add me on LinkedIn, talk to me, ask me stuff about SuperL or in general. happy to talk about AI and I am an ML engineer and I've been an ML engineer but what I do now is also I work in developer relations which means I talk to developers at events I hold talks I do content creation around AI which helps people understand AI work with AI do different things mostly concentrated around search retrieval and ranking but also AI I more in general.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/O2cYDahuLeQ?t=170" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">2:50</a> So the motivation for what I'm talking about today is around the expectations of people in this new LLM AI age. So nowadays when you go to a retail website whichever one if you say something very complex so also even open AAI agrees with this that kind of the shopping experiences will change a lot and the future will look different. If you write something like this in today's websites or search systems and whatnot most likely you will not get the relevant items. So if you say popular familyfriendly hotels, most places will have a keyword search where it looks so familyfriendly hotels and then if you say not for children or not suitable for children, it wouldn't detect that nuance difference between the keywords.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/O2cYDahuLeQ?t=228" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">3:48</a> So this kind of queries are a problem for a lot of systems. So feel free to come in and join in. That's a good sign usually if it picked your interest. But yeah, exactly. That's where we are when doing something like this. Popularity as a word is not a binary filter. So what that means is that you cannot define popularity as something that is popular or isn't popular. There is a level of like higher resolution here like a sigmoid function which is like some things are a bit less popular some things are a bit more popular and you cannot say unless you hardcode some filter oh this is popular this is not popular if you do this cutoff you're losing on this resolution you're losing potential data in this place or hotel that we're looking at and this happens with numbers this happens with locations this happens with things like negations and familyfriendly, not familyfriendly and so on. And what the normal solution is that we disagree with is that you can just use a text embedding model. So you take the best one, you go to OpenAI and take the best text embedding model or Gemini, whatever, and you chuck everything into a text embedding model.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/O2cYDahuLeQ?t=309" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">5:09</a> you get this embeddings and then they map out all of your terms in this big vector space and then you can do search and you're like cool I've used AI to solve my search problem. However, in practice that doesn't work because something like this happens. So this is the most simple example that we've tested and you can try right now with any state-of-the-art embedding model that's out there. If you take the embeddings of numbers and see what the vector representation is of the number 10 let's say and if you see okay now I will embed number 10 and I will embed number 11 and then you do cosine similarity you will see that number 10 is not the closest to number 11. So the embeddings do not represent the numbers in a way you want numbers to represent it in because the way LLMs work and this embedding models they keep into account kind of the frequency of appearance of certain numbers. So you have the problem of not being able to have representative embeddings and this is the case just with numbers. This so this example is just with numbers but it extends to all sorts of data types. So not just numbers this is just the simplest example that you can try right now and this is the extended version of this. So what I mentioned metadata filter. So if you take stuff like popularity or like recent or near cheap, these words are in</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/O2cYDahuLeQ?t=407" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">6:47</a> natural language. They don't mean things that are binary. They don't mean stuff like popular, unpopular, recent, and not recent. You need a smooth function here to represent what the recency means because there is always something more recent, something less recent, something more popular, something less popular. And if you just do a filter like most search systems do, you're losing out on the potential data, potential nuance, potential information. If you say okay place is near Canary Warf and you've set your filter to one kilometer and that the hotel that's maybe the perfect match for you is 1 kilometer and 1 meter away, you've lost it out totally just because you set the filter wrong. And if you do this for five different things and for many different terms, it turns out that your whole retrieval process is broken from the get-go. So that's why we say we want to build a vector-based system where once you do this retrieval, you can always have a result. No matter how far or close it is to the source, this hotel you're looking for, you will always have a result just because you do approximate nearest neighbor search with vectors and so on, which means you map them out in this big vector space and you can always find the distance between two points. And in a way, what SuperL helps with is doing this vector-based search system that performs like almost as if you have a fine-tuned model on</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/O2cYDahuLeQ?t=502" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">8:22</a> your specific problem. And that's very powerful. And that's why I'll be teaching you how to vipe code your recommendation system with superlink. And as I said, this happens in industry a lot more. So this problem is more pronounced. It's not just numbers that don't work, but you have structured, unstructured data, different data sources, databases, data lakes, SharePoint, Microsoft PDFs written by hand. All of that needs to be inputed together and you need to be able to extract, collect this data and then search through it. So it's multimodal in nature and it's not just okay I will have a text query and everything will work perfectly but you end up having to build like a multimodal natural languagebased hybrid search system with boosting filtering and reranking which is not simple at all very brittle very errorprone so what we want to do is that photo there with the burning fire to replace that whole pipeline with one very accurate retrieval app and then you have everything sorted out from the start and that technique that does this we call it mixture of encoders. So this is basically how this is done. So instead of checking everything into a text encoder you have smaller encoders or embedding models or whatever you want to call them and they embed a specific part of your data both the query and the data. So as you can see here there is a</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/O2cYDahuLeQ?t=597" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">9:57</a> number encoder which generates this small embedding that has the information about the numbers. Then you have something like date encoder, category, image encoder, semantic encoder etc etc. So these are all specific encoders that you can use. You can also chuck in any open-source model that you want for images, for text and so on. And then you end up with a vector that's very long and has all of this different sub vectors within it. So we normalize and concatenate and have this long vector that has a sub vector representing your numbers, a sub vector representing your images, a sub vector representing your category, a sub vector representing all your data types and modalities.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/O2cYDahuLeQ?t=645" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">10:45</a> And this works because once you normalize this and you chug this into a vector embedding, you can do vector search and approximate nearest neighbor search and use any vector space, any vector database to actually represent this. So then when you have this query that I mentioned earlier, you can represent because it's vector search. So the way vector search works is that you can always have a result. So you don't have clear hard-coded filters. You have like popular would be a numerical bias. Then you have categorical bias, semantic bias, and all of these things that help you get to a point where you can do stuff like retrieving the right hotels.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/O2cYDahuLeQ?t=690" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">11:30</a> And if the hotel is popular in the last week, but then there's one that's very relevant to your query, has the good price, is not suitable for children, has the right amenities, whatever, but it was popular 8 days ago, not in the last week. You will still get that result and it will be there just not it won't be cut off as if it would be in a normal scenario. So you're able to divide and conquer and have different encoders for different data types. And this is how it this looks in the real world like you have categories, pricing, availability, locations. So this is a real scenario of an item in e-commerce where you have different ratings for it. So if you say, "Oh, I want items with ratings above 3.5."</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/O2cYDahuLeQ?t=738" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">12:18</a> What if again the item is somewhere between 3.4 and 3.6? you might miss out on a relevant item. So basically what Superlink does is there is a specific encoder for description, for category, for price that is optimized for each data modality and then you can search using vector search and do all of this metadata search without having to like filter through everything and just use this vector search approach. In a more technical way, this is how it looks. But given my short survey of the crowd, I will not dive deeper into this. But basically there is also a smarter way of doing this. So this is we have an open source Python framework that you can use. So like a repo that you go in it and you can test this out. But basically there is a cloud component that helps you scale this in production that has a computational graph on top that helps you scale and build things with spark and so on. So it's not just like some research project but this works in production. We have clients who are public companies. It's also the scale part that has been thought about and this is the idea. So each vector contains different sub vectors which capture relevant aspect of your data as I mentioned. So this is like the visual representation of how this would work but maybe in a more scaled result where each example would have tens of thousands even of dimensions. So not just this many. And this is maybe not something that popular in the sense that</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/O2cYDahuLeQ?t=832" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">13:52</a> most things that evaluate similar stuff like this like search and retrieval systems are only text based. So you probably haven't heard of these problems that much because most of the leaderboards and competitions are text only or text and image. But there are no metadata heavy benchmarks. So this is the case if you've gone into this stuff. There is like MTAB beer. They're both leaderboards that have different structures. And I won't dive deeper into this, but basically they're all text only. And what we do is text plus metadata plus images plus all sorts of stuff. And we wanted to extend this and have a way of showing you that this works actually. And we have this article on comparing this approach of mixture of encoders with other state-of-the-art retrieval approaches that you can have a look at. And we have an open source repo. So yeah, this is totally free.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/O2cYDahuLeQ?t=886" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">14:46</a> Basically the way that we charge clients is that once you go after a certain scale of vectors, you could choose to schedule a call with us and we decide on how to we have like forward deployed engineers and we decide how to scale this for you with our premium cloud offering but up to a certain scale which I think could be even around 100,000 vectors you could totally use the open source repo and we wouldn't even But you can always tell me if you use SuperLink. I'd be happy to know. That would be encouraged. And yeah, feel free to look at the repo. We also have other resources like the docs and the articles. These articles are like tech articles exploring these topics on how retrieval works, what we're doing better, general topics around AI. So that could be useful. And also the other resource we have is like a vector DB comparison table. So if any of you need to use a vector database at some point in your journey or whatever you're building, this is a good resource. You can see each vector database, what features they have, what they're doing bad, what they're doing correctly, and this is updated live by people from the vector databases. So this is checked and out there to help you picking a vector database basically.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/O2cYDahuLeQ?t=966" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">16:06</a> And what we do is on top of vector databases. So we're not a vector database, but we work with vector databases to add this layer of retrieval and search. So we also have onchain and lama index integration if you're into building more rag stuff. So we're working with the R part of Rag, the retrieval part. So you can check those out too. Very cool kind of integrations. And now my last part of this talk is can we build something similar with all these things I've mentioned open source all cool and nice but can we see this in action with a bit of prompt engineering and prompting as the context of this conference is so I would describe how you can do this and you can try this even now or at home I don't mind but this is all free and open source so you don't have to sign up or do anything you can just do it on your own So what you'll need is the original superl repo and you would clone this locally and open it in cursor or windserve whatever I've chosen that platform but obviously you can do this with cloth code or whatever vibe coding platform you have or IDE and then we also have in our repo this deep wiki kind of integration where you have this devon agent going through the repo and understanding the structure of And you can see here that it creates like a whole wiki page of your product or the repo. It works with public repos with I think there is a certain</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/O2cYDahuLeQ?t=1059" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">17:39</a> threshold of stars maybe above a thousand and then you can look at those for free. So it shows like how we do vector space index management whatever in detail and you can ask questions to it. So what I recommend in this cloned repo that you have, you ask Devon, hey can you explain to me how to build a recommendation system for this kind of thing using superl and so on. Write a prompt like that and take that output and create a markdown file in your local version of the repo. And once you're there, you would go to one of our full endto-end examples like this hotel search and recommendation example. This is also an open source repo that you can get. So basically this is a hotel search example like I talked about when you search stuff like cheap but highly rated hotels in London. No children the one the stuff that matter here is that no children usually that throws off a lot of search systems and stuff like highly rated and cheap. Again what does that mean in numbers? You want the vector search to help you here so that you can have highly rated. Maybe in one case that begins with a rating of 3.8. Maybe in another it begins with a rating for 4.5. Right? You don't want to have all this manual engineering of the features and testing out different keywords until you get to for that distribution of results. What's the right number so that then I can properly represent relevant results and you get all this on the side. You can see price weights and</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/O2cYDahuLeQ?t=1154" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">19:14</a> rating weights. So basically the model infers from the natural language query how to bias the results so that cheaper stuff pop up front and highly rated are also taken into account. So you take this repo and you do something which yeah this is the thing I explained with the weights. I won't dive deeper into this but the cool thing about super linked is that you can bias all these little sub vectors that I mentioned. You can implement your business logic and say, "Okay, now it's Halloween. I want to push stuff that have spooky imagery or whatever or some stuff specific to some holiday." And you can do that without reingesting everything without a cold start problem. You can just adjust this vectors and this is mainly just a scalar multiplication. So you multiply the sub vector by a certain number and that pops up higher. It's pretty neat.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/O2cYDahuLeQ?t=1206" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">20:06</a> So anyway, you take this is our docs. So you have a description of it. You have the repo and you do git ingest because that's a smaller repo and this works really well. So this is a quick tool where you can get a markdown file for all of your repo and it has the right context in it. So you copy this markdown file that this generates. It's 2,000 lines this one. And you create another markdown file in the repo that I described previously that has the clone of the superlink repo and the other markdown file of the deep devon the deep Vicki Devon kind of question that you asked and then you can set cursor planning to tell it hey build me a recommendation system. I've done an example with cars. So I was like, okay, generate synthetic data about car parts and I want to build a recommendation system that can search through stuff similar to that hotel demo. And it creates this to-do list where you have all the stuff like create the complete folder structure, define car schema, accept natural language query. So this schema and natural language query thing there's super linked specific stuff that we've managed to introduce to the LLM and now it knows ahuh okay in order to make this similar to this recommendation system I need to have all this stuff done and it also asks you some stuff like oh do you want a streamllet web app do you want like a full NexJS or whatever do you want just the backend or an API cuz superlink generates a REST API So you can have this you you can use</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/O2cYDahuLeQ?t=1300" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">21:40</a> this for your email campaign if you want. It doesn't have to be a website or search. You can use it with your internal data in any way you want. And then you get something like this. So this is the screenshot from cursor where you can see this is the readmi file and it was able to have query examples that are very similar to the hotel one obviously but it has like this Toyota Camry car with year price mileage ID then all of this relevant files that you can see like the Toml files and a bit of like notebooks to introduce the topic but also this NLQ query index all of the stuff that are super link native So this index is created you can see in that hotel example generating this mixture of encoders and then the end result is like this embedding. So you can try this and it will work. It might need some adjustments but it's pretty pretty relevant and this is the summary of it where you can see there's the car schema definition. So in superlink when you build this stuff you set up a schema in the beginning like okay for my hotels or for the data that I have or the metadata that I have I need the brand the model the images the car part ID whatever metadata you have you include that there and then that's embedded with all the specific models that you want to use and then all of the steps are done and yeah that's how you would do this. I'd be</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/O2cYDahuLeQ?t=1392" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">23:12</a> curious to see how this goes. Also, I don't have this in the slides, but this is like an extra thing. If you build something with Superlink and it works, we offer a reward that's like up to $500 in either it will be a gift card or like cash. So, you can message me on LinkedIn. If you do this, we'll probably write an article around it and give you $500. So, it's a cool deal. And yeah, just send us the repo or whatever. We've done this like a lot in hackathons and so on. So I just felt like this could be interesting for you guys to try whether it's vibe coded or not. I think it's more about whether it works and it's an interesting idea. So feel free. And as I said, this works also in production. So this is the more businessy side of things. I won't dive deeper into it, but you can ask me and catch me at the break and we can talk about it more. But this is the visual of what happens when you use something like this like mixture of encoders versus not using that. So there is that without super linked where you search at this is like a popular retail website where you search sparkly dress for Christmas under 100 you get that which is not relevant at all. And in one of our demos, which is basically an e-commerce data demo, when you search sparkly dress for Christmas under $100, you get that which is relevant. And you can also bias the results and do all</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/O2cYDahuLeQ?t=1485" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">24:45</a> these cool things. And you don't need to do re-ranking or any filtering or any 10-step process. So, it's just that query and you get the results because you've set this up properly from the beginning. So, thank you. And yeah, any questions, discussions? Happy to take questions now. Also happy for you to catch me at the break, but yeah, there's one question there. The furthest back and I'll go to my starting slide just so you can add me on LinkedIn. Yeah, I don't know if you'll get the slides, but &gt;&gt; thank you, Philip. That was really good and especially for a technical presentation. It went in. How does this all link with for the terms with with the the optimization answer engine optimization and generative engine optimization? So you've got something like this and then getting it out onto chat GDP for commerce. Do you do that?</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/O2cYDahuLeQ?t=1538" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">25:38</a> Is that something that is on the radar? &gt;&gt; So this would work with like your own enterprise data. So imagine you're like a company. you wouldn't necessarily get all your traffic from chat GPT or from the generative engines, right? So, you'd still want to have a good experience on your website, on your internal docs, on your internal knowledge base, on your whatever internal systems, right? So, this is more using your own company's data to build this solution inhouse. So it's not like an alternative to perplexity or chat GPT, but it's something that you would use to build internally in your own company. If that was the question.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/O2cYDahuLeQ?t=1584" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">26:24</a> &gt;&gt; All right, another one. &gt;&gt; I was going to say it's not necessarily a question and I don't know if there was an egg that we should find in your slides. &gt;&gt; Okay. &gt;&gt; But I really like that you have witches in your vectors that do your ranking for you. I &gt;&gt; because on one of your slides you've got witches. &gt;&gt; That's possible. &gt;&gt; Instead of witch as in wh i h, but you've got the other. I couldn't remember which slide it was. There we are. There. That you just went past it. &gt;&gt; Go back again. &gt;&gt; Keep going. Go again. Go back again. And again. Keep Maybe go back. Go back. Cuz you I just literally just saw it. You have witch.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/O2cYDahuLeQ?t=1627" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">27:07</a> &gt;&gt; That's cool. &gt;&gt; Keep going. This looks like magic. So that's actually the &gt;&gt; Yeah. So So I thought that was quite cool that you have witches in there and that they help you with your vectors and your ranking. Maybe go forward one more. &gt;&gt; Helped with with the little book down at the front that &gt;&gt; No. Yeah, that's cool. But this wasn't intentional. Although I've done this with but yeah, that's like I've done this more with images imagery rather than in the past rather than with words. But yeah, that's a cool way of like also the semantic similarity between which and which that's an interesting added element here. But yeah, &gt;&gt; I'm glad this guy brought up magic actually cuz a lot of people and as a machine learning engineer, this is where I'm going with the question. I'll try and make it as simple as possible, but a lot of people think AI models are magic.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/O2cYDahuLeQ?t=1675" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">27:55</a> &gt;&gt; Oh, you found it. Which is go back one. See if we can find it. &gt;&gt; The Which one? small. &gt;&gt; Yes. &gt;&gt; Yeah. &gt;&gt; Nice. Okay. &gt;&gt; Exactly. Let's stay on this one. &gt;&gt; Stay on this one. So, yeah. A lot of people think that vector databases are magic, but an AI model is just a database, isn't it? But a compressed like a PNG is a compressed form of an image. Is that are we on the same page &gt;&gt; to an extent? This is what I understand. Every time I ask someone that question, &gt;&gt; they say to a certain extent, right?</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/O2cYDahuLeQ?t=1719" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">28:39</a> &gt;&gt; And I'm trying to work out, I'm a software engineer, so I'm trying to work out how the retrieval process itself works. Is that done by Python, which is actually outside the dumb model, just static model like a database? If I download an LLM onto my phone, which I have done, and I'm using like an app, an offline app to actually interface with it, is the retrieval being done within the actual app on my phone or is that sort of being done within that 3 GB model that I've downloaded myself? that 3 GB model I've downloaded is just a vector database but then the retrieval process is actually taking my query and making sense of it in a way that the right factors can be found from the database.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/O2cYDahuLeQ?t=1769" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">29:29</a> &gt;&gt; Yeah. So I guess this is we can discuss this in more detail after because there are a lot of like steps here question but in simple terms it's not done in the model itself but it's done with stuff around it. The way it works is using linear algebra in the simplest terms. So basically the LLM the output of the LLM it the it's encoded in a certain way. So it uses this vector embeddings which are kind of representations of data and this representations of data because they're vectors you can do different mathematical operations with them. So that means that you can do linear algebra which means you can do cosine similarity which means that if you have used that LLM that you downloaded to generate this vector and then you use that same LLM to generate another vector. You can do some calculations between these two and retrieval in itself is doing this calculation where you calculate how similar this generated data representations are. So the app, so the app like if I download Quen or Llama for example, one of those models, the app that's using it, I'm trying to remember the name of the app that I've got. So a pocket pal for example.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/O2cYDahuLeQ?t=1855" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">30:55</a> &gt;&gt; I have no idea what Pocket Pal is. &gt;&gt; Okay, so you just it's just an app which allows you to download like some qu models get them on my phone. So that app itself is doing putting my query into the database which it learns loads into memory grand model creating something and then yeah &gt;&gt; so there is the slight difference between like LLMs and embedding models. So not every LLM is an embedding model but the embedding generation is usually the one step in this LLMs. So for example chat GPT when you talk to chat GPT this is not necessarily doing search and retrieval or doing embeddings in the same way.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/O2cYDahuLeQ?t=1900" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">31:40</a> &gt;&gt; Okay &gt;&gt; but when you use Quen that's it has Quen has an embedding model so it can just generate this vector representations of the data. &gt;&gt; Do can I ask one more question? Is that all right? &gt;&gt; Yeah of course it's open. &gt;&gt; I'll take it a bit more high level. So I was reading a post today about and you mentioned it as well about how LLMs are not very good at doing numbers and if you ask GPT some of the older models especially give me a random number between 0 and 25 it will consistently say 17 right because it's using curve fitting and predictions for getting that number and it's not actually doing any maths. So some of them the number five G5 is actually better at doing that and I'm wondering whether they take your query do a whole bunch of like post-processing on it without using any AI models or maybe just certain smaller ones &gt;&gt; and are they trying to determine whether your question is better for a language model which is a part of their backend system or like an image model and then it'll give you an image or a number model and my question basically is &gt;&gt; how easy is to mix language queries and number queries. If you want to have a mathematical operation, is it best to ask only a number based mathematical question and not mix it in with something with a lot of text in it? Is that &gt;&gt; that's the beauty of what I mentioned here. It's basically the same if you embed the things in the right way. So this vector representations of data that the model generates, that's the only thing that your model see. They don't know whether that was a</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/O2cYDahuLeQ?t=1995" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">33:15</a> number, an image, a video, an image and text and so on. You just have those. So it doesn't matter what you use. But what we're doing here exactly as you pointed out is using this specific model so that then when you get that representation of the data you can actually do this similarity operations properly and have the relevant context so that numbers are represented nicely images are represented nicely and so on. It's not just all mixed up. And just to answer the initial part of your question with LLMs, what they do is with this questions that they've corrected themselves on usually it's not something that they do live. So live when you talk to chat jeopy they have a routing mechanism now nowadays to select like whether it would use a reasoning model whether it would do deep thinking based on your query. But this stuff they usually do post training. So they do like supervised fine-tuning and like group policy optimization specific to this problematic query. So they've done that before you even got the chance to access the model, but they do some routing live when you talk to it. But it's more of a post-training function that most labs do nowadays.</p></div></details>
+</div><!--//card-->
+          
+        </div><!--//card-->
+      </div><!--//col-->
+
+      <div class="col-12 col-md-8 col-lg-9 mb-4">
+        <div class="card talk-content">
+          <div class="card-body">
+
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Abstract</h5>
+                <p><p>Can prompting and context engineering be enough to build a production-ready search and recommender system? We compare keyword, vector and hybrid retrieval methods, then introduce Superlinked’s mixture-of-encoders architecture, which combines specialized encoders with LLM query understanding for better relevance. With AI-driven coding workflows, we show how prompting can scaffold components, guide evaluation and accelerate iteration. Because Superlinked provides the structure and resources to handle multi-attribute and metadata-aware queries out of the box, teams can move from prototype to production much faster. We also cover integrations with LangChain and LlamaIndex, making it easy to connect with existing pipelines. Attendees will learn practical strategies to build high-quality search and recommender systems quickly using prompting and the open source Superlinked library.</p></p>
+              </div>
+              
+              
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Bio</h5>
+                <p><p>Filip Makraduli is a machine learning engineer with a strong background in AI systems, vector search, and large language models (LLMs). He holds a Master’s degree in Biomedical Data Science from Imperial College London. Currently, Filip works as a founding developer relations engineer at Superlinked, where he focuses on building real-time, multi-attribute search and recommendation systems. His work emphasizes the use of multi-encoder architectures to enhance retrieval quality and reduce reliance on reranking strategies. In the past, Filip worked as a data scientist at Marks &amp; Spencer, where he contributed to AI-driven solutions for retail. He has also held machine learning engineering roles across several UK-based startups, focusing on applied AI and product-oriented ML development. In addition to his industry work, Filip has been active in the open-source community, particularly around LLM tooling and pipelines. He has delivered various talks on practical machine learning applications.</p></p>
+              </div>
+              
+
+              
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Video</h5>
+                
+                <div class="" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
+                  
+                  <button type="button" aria-label="Play video"
+                    data-src="https://www.youtube-nocookie.com/embed/O2cYDahuLeQ?autoplay=1"
+                    onclick="var f=document.createElement('iframe');f.src=this.dataset.src;f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;f.style.cssText='position:absolute;top:0;left:0;width:100%;height:100%;border:0;';this.replaceWith(f);"
+                    style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;padding:0;cursor:pointer;background:#000 url('https://i.ytimg.com/vi/O2cYDahuLeQ/hqdefault.jpg') center/cover;">
+                    <svg width="68" height="48" viewBox="0 0 68 48" aria-hidden="true"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.2.3 34 .3 34 .3s-21.2 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.3 13 .3 24 .3 24s0 11 1.2 16.3a8.5 8.5 0 0 0 6 6C12.8 47.7 34 47.7 34 47.7s21.2 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.7 35 67.7 24 67.7 24s0-11-1.2-16.3z" fill="#f00"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
+                  </button>
+                </div>
+                <a class="talk-yt-link" href="https://youtu.be/O2cYDahuLeQ" target="_blank" rel="noopener">Watch on YouTube</a>
+              </div>
+              
+
+          </div><!--//card-->
+          <div class="card-footer text-muted">
+          </div>
+        </div><!--//card-->
+      </div><!--//col--> 
+
+    </div><!--//row-->
+  <div class="text-center mt-4 mb-2">
+    <a class="btn btn-secondary btn-lg" href="./">Full lineup and tickets</a>
+  </div>
+  </div><!--//container-->
+
+</section><!--//speakers-section-->
+
+
+
+<section id="sponsors-section" class="sponsors-section section">
+  <div class="container">
+    <h3 class="section-heading text-center mb-3">Sponsors &amp; Partners</h3>
+    <div class="section-intro text-center single-col-max mx-auto mb-5">Want to become a sponsor? Get in touch!</div>
+    <div class="row logos justify-content-center">
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://arato.ai/" target="_blank"><img src="../sponsors/arato.png?v=a165f9e9a7" style="--trim:33%" alt="Arato"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.comet.com/" target="_blank"><img src="../sponsors/comet.webp?v=ca18182f9a" style="--trim:31%" alt="Comet"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.skool.com/ai-productivity-hub/about" target="_blank"><img src="../sponsors/aiproductivityhub.png?v=69cbce8aae" style="--trim:27%" alt="AI Productivity Hub"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.prompthub.us/" target="_blank"><img src="../sponsors/prompt-hub.webp?v=ce2ba9b74c" style="--trim:39%" alt="PromptHub"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://packtpub.com/" target="_blank"><img src="../sponsors/packt.webp?v=db391e501b" style="--trim:38%" alt="Packt"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/promptengineering-community/" target="_blank"><img src="../sponsors/pe-norway-full.webp?v=837fa85d00" style="--trim:16%" alt="Prompt Engineering Norway"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/gdglondon/" target="_blank"><img src="../sponsors/gdg_london.webp?v=47aa138e0f" style="--trim:17%" alt="GDG London"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/london-agentic-ai/" target="_blank"><img src="../sponsors/london-agentic-ai-meetup.webp?v=4d0827135f" style="--trim:16%" alt="London Agentic AI Meetup"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.it-schulungen.com/" target="_blank"><img src="../sponsors/it-schulungen.webp?v=2f92e8e346" style="--trim:34%" alt="IT-Schulungen.com"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.pec.asia/2025/conference" target="_blank"><img src="../sponsors/pec.webp?v=468a092bea" style="--trim:28%" alt="Prompt Engineering Conference"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://cubixai.com/" target="_blank"><img src="../sponsors/cubixai.webp?v=d18f591e44" style="--trim:34%" alt="CubixAI"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/angular-london/" target="_blank"><img src="../sponsors/angular-london.webp?v=63f750d1c5" style="--trim:17%" alt="Angular London"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/freecodecamp-london/" target="_blank"><img src="../sponsors/freecodecamp-london.webp?v=b0eca0099d" style="--trim:41%" alt="freeCodeCamp London"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/london-pytorch-meetup/" target="_blank"><img src="../sponsors/london-pytorch.webp?v=a926953dd9" style="--trim:26%" alt="London PyTorch Meetup"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://techleadconf.com/" target="_blank"><img src="../sponsors/techleadconf.webp?v=32adf62f3e" style="--trim:16%" alt="TechLead Conf"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://gitnation.com/" target="_blank"><img src="../sponsors/gitnation.webp?v=81332a80f8" style="--trim:32%" alt="GitNation"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://cityjsconf.org/" target="_blank"><img src="../sponsors/city-js.webp?v=7861011575" style="--trim:35%" alt="CityJS"></a></div>
+      
+    </div><!--//row-->
+    <div class="sponsors-cta text-center pt-5">
+<div class="lead-scope">
+<div class="text-center">
+  <button class="btn-lead" id="lead-toggle" type="button" onclick="leadToggle()" aria-expanded="false" aria-controls="lead-panel">
+    Become A Sponsor
+    <span class="btn-lead-icon" aria-hidden="true">
+      <svg class="btn-lead-chevron" width="17" height="10" viewBox="0 0 14 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1,1 7,7 13,1"/></svg>
+    </span>
+  </button>
+</div>
+<div class="lead-panel" id="lead-panel">
+  <div class="lead-inner">
+    <form id="lead-form" novalidate>
+      <div class="lead-title">Let's talk!</div>
+      <div class="lead-sub">We'll email you and share prospectuses for relevant events.</div>
+      <div class="lead-grid">
+        <label class="lead-field"><span>Name</span><input type="text" name="name" autocomplete="name" required maxlength="80"></label>
+        <label class="lead-field"><span>Company</span><input type="text" name="company" autocomplete="organization" required maxlength="120"></label>
+        <label class="lead-field lead-field-wide"><span>Work email</span><input type="email" name="email" autocomplete="email" required maxlength="254"></label>
+      </div>
+      <div class="lead-group" data-group="interests">
+        <div class="lead-group-label">We'd like to <em>(one or more)</em></div>
+        <div class="lead-chips">
+          
+          <label class="lead-chip"><input type="checkbox" name="interests" value="Sponsor"><span>Sponsor</span></label>
+          
+          <label class="lead-chip"><input type="checkbox" name="interests" value="Host"><span>Host</span></label>
+          
+          <label class="lead-chip"><input type="checkbox" name="interests" value="Partner"><span>Partner</span></label>
+          
+        </div>
+        <div class="lead-group-hint">Pick at least one</div>
+      </div>
+      <div class="lead-group" data-group="budget">
+        <div class="lead-group-label">Budget</div>
+        <div class="lead-chips">
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="No budget"><span>No budget</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="Under $1K"><span>Under $1K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$1K-5K"><span>$1K-5K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$5K-10K"><span>$5K-10K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$10K-25K"><span>$10K-25K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$25K+"><span>$25K+</span></label>
+          
+        </div>
+        <div class="lead-group-hint">Pick one</div>
+      </div>
+      <div class="lead-group lead-consent" data-group="consent">
+        <label class="lead-consent-label"><input type="checkbox" name="consent" value="yes" required><span>I agree to share all the information above with the organizer</span></label>
+        <div class="lead-group-hint">Required</div>
+      </div>
+      
+      <div class="lead-hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div class="lead-actions">
+        <button type="submit" class="btn btn-lead-send btn-lg" id="lead-submit">Send</button>
+        <a href="mailto:hello@promptengineering.rocks?subject=We%27d%20like%20to%20sponsor" class="lead-mailto-link" id="lead-mailto">use mailto instead</a>
+        <div class="lead-error" id="lead-error" hidden></div>
+      </div>
+    </form>
+    <div class="lead-done" id="lead-done" hidden></div>
+  </div>
+</div>
+</div>
+<style>
+.lead-scope { --lead-accent: #6b40d8; --lead-accent-hover: #5a32b3; --lead-accent-rgb: 107,64,216; --lead-pill-text: #6b40d8; }
+.btn-lead {
+  display: inline-flex; align-items: center; gap: 12px;
+  background: #EC645E; color: #fff; border: none; border-radius: 999px;
+  padding: 13px 34px; font-family: 'Montserrat', sans-serif; font-size: 1.14rem; font-weight: 600;
+  letter-spacing: .01em; cursor: pointer; box-shadow: 0 4px 20px rgba(0,0,0,.07);
+  transition: background .2s, transform .1s, box-shadow .2s;
+}
+.btn-lead:hover  { background: #e73830; box-shadow: 0 4px 18px rgba(236,100,94,.35); }
+.btn-lead:active { transform: scale(.97); }
+.btn-lead-icon { display: flex; align-items: center; flex-shrink: 0; }
+.btn-lead-chevron { transition: transform .3s ease; }
+.btn-lead.open .btn-lead-chevron { transform: rotate(180deg); }
+.lead-panel { overflow: hidden; max-height: 0; transition: max-height .585s cubic-bezier(.4,0,.2,1); }
+.lead-inner {
+  background: #fff; color: #111; border: 1px solid #eee; border-radius: 16px; margin: 20px auto 0; padding: 36px 40px;
+  max-width: 700px; text-align: left; box-shadow: 0 4px 20px rgba(0,0,0,.07);
+}
+.lead-title { font-family: 'Montserrat', sans-serif; font-size: 1.1rem; font-weight: 700; color: #111; margin-bottom: 2px; }
+.lead-sub { font-size: .9rem; color: #555; margin-bottom: 22px; }
+.lead-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 16px; margin-bottom: 20px; }
+.lead-field { display: block; margin: 0; }
+.lead-field-wide { grid-column: 1 / -1; }
+.lead-field > span { display: block; font-size: .8rem; font-weight: 600; color: #333; margin-bottom: 5px; letter-spacing: .02em; }
+.lead-field input {
+  width: 100%; border: 1px solid #ddd; border-radius: 10px; padding: 11px 14px; font-size: 1rem; color: #111;
+  background: #fff; outline: none; transition: border-color .2s, box-shadow .2s;
+}
+.lead-field input:focus { border-color: var(--lead-accent); box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.15); }
+.lead-field input.is-invalid { border-color: #EC645E; }
+.lead-group { margin-bottom: 18px; }
+.lead-group-label { font-size: .8rem; font-weight: 600; color: #333; margin-bottom: 8px; letter-spacing: .02em; }
+.lead-group-label em { display: none; font-style: normal; font-weight: 400; color: #888; }
+.lead-group.is-invalid .lead-group-label em { display: inline; }
+.lead-group-hint { display: block; visibility: hidden; font-size: .8rem; line-height: 1.2; min-height: 1.2em; color: #c0392b; margin-top: 6px; }
+.lead-group.is-invalid .lead-group-hint { visibility: visible; }
+.lead-group.is-invalid .lead-chip span { border-color: #EC645E; }
+.lead-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.lead-chip { position: relative; margin: 0; cursor: pointer; }
+.lead-chip input { position: absolute; opacity: 0; width: 0; height: 0; }
+.lead-chip span {
+  display: inline-block; padding: 8px 16px; border-radius: 999px; border: 1px solid #ddd;
+  background: #f0f0f0; color: #555; font-size: .9rem; font-weight: 600; user-select: none;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.lead-chip:hover span { border-color: var(--lead-accent); }
+.lead-chip input:checked + span { background: var(--lead-accent); border-color: var(--lead-accent); color: #fff; }
+.lead-chip input:focus-visible + span { box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.3); }
+.lead-consent-label { display: flex; align-items: flex-start; gap: 10px; margin: 0; cursor: pointer; font-size: .9rem; color: #333; }
+.lead-consent-label input { appearance: none; -webkit-appearance: none; width: 18px; height: 18px; margin-top: 2px; flex-shrink: 0; border: 2px solid #bbb; border-radius: 4px; background: #fff; cursor: pointer; }
+.lead-consent-label input:checked { background: var(--lead-accent) url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' d='M2 6.5l2.5 2.5L10 3.5'/%3E%3C/svg%3E") center / 12px 12px no-repeat; border-color: var(--lead-accent); }
+.lead-consent-label input:focus-visible { outline: none; box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.3); }
+.lead-group.is-invalid .lead-consent-label { color: #c0392b; }
+.lead-hp { position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+.lead-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 6px; }
+.btn-lead-send { min-width: 140px; background: var(--lead-accent); color: #fff; border: none; }
+.btn-lead-send:hover, .btn-lead-send:focus { background: var(--lead-accent-hover); color: #fff; }
+.btn-lead-send[disabled] { opacity: .65; cursor: default; }
+.lead-mailto-link { font-size: .9rem; color: #888; text-decoration: none; }
+.lead-mailto-link:hover, .lead-mailto-link:focus { color: #555; text-decoration: underline; }
+.lead-error { font-size: .9rem; color: #c0392b; }
+.lead-error a { color: var(--lead-accent); font-weight: 600; }
+.lead-done { font-size: 1rem; color: #111; line-height: 1.6; }
+.lead-done strong { font-family: 'Montserrat', sans-serif; }
+@media (max-width: 575.98px) {
+  .lead-inner { padding: 26px 20px; }
+  .lead-grid { grid-template-columns: 1fr; }
+}
+/* ── dark variant for event pages (white page background) ── */
+.lead-inner { background: #1a1a1a; color: #f2f2f2; border: 1px solid #2a2a2a; box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+.lead-title { color: #fff; }
+.lead-sub { color: #cfcfcf; }
+.lead-field > span, .lead-group-label { color: #e6e6e6; }
+.lead-group-label em { color: #b5b5b5; }
+.lead-field input { background: #e9e9e9; border-color: #e9e9e9; color: #111; }
+.lead-field input:focus { border-color: var(--lead-accent); box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.3); }
+.lead-field input.is-invalid { border-color: #EC645E; box-shadow: 0 0 0 2px rgba(236,100,94,.35); }
+.lead-chip span { background: #3a3a3a; border-color: #4d4d4d; color: #f2f2f2; }
+.lead-chip:hover span { border-color: var(--lead-accent); }
+.lead-chip input:checked + span { background: var(--lead-accent); border-color: var(--lead-accent); color: #fff; }
+.lead-chip input:focus-visible + span { box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.4); }
+.lead-group.is-invalid .lead-chip span { border-color: #ff8a80; }
+.lead-group-hint, .lead-error { color: #ffb3ad; }
+.lead-error a { color: #f0b95a; }
+.lead-consent-label { color: #f2f2f2; }
+.lead-consent-label input { border-color: #777; background: #e9e9e9; }
+.lead-consent-label input:checked { background: var(--lead-accent) url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' d='M2 6.5l2.5 2.5L10 3.5'/%3E%3C/svg%3E") center / 12px 12px no-repeat; border-color: var(--lead-accent); }
+.lead-group.is-invalid .lead-consent-label { color: #ffb3ad; }
+.lead-mailto-link { color: #cfcfcf; }
+.lead-mailto-link:hover, .lead-mailto-link:focus { color: #fff; }
+.lead-done { color: #f2f2f2; }
+/* "No budget" switches the Sponsor chip off (hint on hover) */
+.lead-chips .lead-chip.is-off { cursor: not-allowed; }
+.lead-chips .lead-chip.is-off span { opacity: .4; border-style: dashed; }
+.lead-chips .lead-chip.is-off span, .lead-chips .lead-chip.is-off:hover span { border-color: #999; }
+.lead-chip.is-off::after {
+  content: attr(data-hint); position: absolute; left: 0; bottom: calc(100% + 6px); z-index: 5;
+  background: var(--lead-accent); color: #fff; font-size: .78rem; font-weight: 600; white-space: nowrap;
+  padding: 5px 10px; border-radius: 6px; box-shadow: 0 4px 14px rgba(0,0,0,.18);
+  opacity: 0; pointer-events: none; transition: opacity .15s;
+}
+.lead-chip.is-off:hover::after { opacity: 1; }
+</style>
+<script>
+var LEAD_FORM_URL = "https://script.google.com/macros/s/AKfycbxq_ZaBpS3C0vp9OIGZz3VboGh83sgfW9D-nTF3s_8HSmdWICh268bXqmTpsgOV8CslDw/exec";
+var LEAD_BRAND    = "pec";
+var LEAD_MAILTO   = "mailto:hello@promptengineering.rocks";
+
+function leadFit() {
+  var btn = document.getElementById('lead-toggle'), panel = document.getElementById('lead-panel');
+  if (btn.classList.contains('open')) panel.style.maxHeight = panel.scrollHeight + 'px';
+}
+function leadToggle() {
+  var btn = document.getElementById('lead-toggle'), panel = document.getElementById('lead-panel');
+  var open = btn.classList.toggle('open');
+  panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0';
+  btn.setAttribute('aria-expanded', String(open));
+  if (open) setTimeout(function() {
+    var first = panel.querySelector('input[name="name"]');
+    if (first && !first.disabled) first.focus({ preventScroll: true });
+  }, 600);
+}
+window.addEventListener('resize', leadFit);
+// Open (never close) the panel - used when the visitor arrives via the navbar "Sponsor" link or #sponsor
+function leadOpen() {
+  if (!document.getElementById('lead-toggle').classList.contains('open')) leadToggle();
+}
+if (location.hash === '#sponsors') document.addEventListener('DOMContentLoaded', leadOpen);
+window.addEventListener('hashchange', function() { if (location.hash === '#sponsors') leadOpen(); });
+document.querySelectorAll('a[href="#sponsors"]').forEach(function(a) {
+  a.addEventListener('click', function() { setTimeout(leadOpen, 0); });
+});
+
+function leadCollect(form) {
+  var fd = new FormData(form);
+  return {
+    name:      (fd.get('name') || '').trim(),
+    email:     (fd.get('email') || '').trim(),
+    company:   (fd.get('company') || '').trim(),
+    interests: fd.getAll('interests'),
+    brands:    ['Prompt Engineering Conference'],   // PEC: single brand, no conference picker
+    regions:   [],   // PEC: no region picker
+    budget:    fd.get('budget') || '',
+    consent:   fd.get('consent') === 'yes',
+    website:   fd.get('website') || '',
+    brand:     LEAD_BRAND,
+    page:      location.href
+  };
+}
+function leadInterestPhrase(d) {
+  var map = { Sponsor: 'Sponsoring', Host: 'Hosting', Partner: 'Partnering' };
+  var parts = d.interests.map(function(i) { return map[i] || i; });
+  return parts.length ? parts.join(' and ') : 'Sponsoring';
+}
+function leadMailto(d) {
+  var subject = (d.company || 'Sponsorship inquiry') + (d.brands.length ? ' <> ' + d.brands.join(', ') : '');
+  var body = 'Hi Mark,\n\n' + d.name + ' from ' + d.company + ' would like to learn more about ' + leadInterestPhrase(d) + ':\n\n' +
+             '- Name: ' + d.name + '\n- Email: ' + d.email + '\n- Company: ' + d.company + '\n' +
+             '- Conferences: ' + d.brands.join(', ') + '\n- Budget: ' + d.budget + '\n\nThanks!';
+  return LEAD_MAILTO + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+}
+function leadValidate(form, d) {
+  var firstBad = null;
+  ['name', 'email', 'company'].forEach(function(k) {
+    var el = form.elements[k];
+    var bad = !d[k] || (k === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d[k]));
+    el.classList.toggle('is-invalid', bad);
+    if (bad && !firstBad) firstBad = el;
+  });
+  ['interests', 'budget', 'consent'].forEach(function(k) {
+    var group = form.querySelector('.lead-group[data-group="' + k + '"]');
+    var bad = Array.isArray(d[k]) ? d[k].length === 0 : !d[k];
+    group.classList.toggle('is-invalid', bad);
+    if (bad && !firstBad) firstBad = group.querySelector('input');
+  });
+  if (firstBad) firstBad.focus({ preventScroll: true });   // mark + focus, but never scroll the page
+  leadFit();
+  return !firstBad;
+}
+function leadShowError(msg, d) {
+  var err = document.getElementById('lead-error');
+  err.innerHTML = msg + ' <a href="' + leadMailto(d) + '">Email us directly</a> instead.';
+  err.hidden = false;
+  leadFit();
+}
+// "No budget" = no sponsorship: untick + switch off the Sponsor chip, back on for any real budget
+function leadBudgetGate(form) {
+  var b = form.querySelector('input[name="budget"]:checked');
+  var none = !!b && b.value === 'No budget';
+  var sp = form.querySelector('input[name="interests"][value="Sponsor"]');
+  if (!sp) return;
+  if (none) sp.checked = false;
+  sp.disabled = none;
+  var chip = sp.closest('.lead-chip');
+  chip.classList.toggle('is-off', none);
+  if (none) chip.setAttribute('data-hint', 'no budget = no sponsorship'); else chip.removeAttribute('data-hint');
+}
+// Clear a group's "pick at least one" marker as soon as something is picked
+document.getElementById('lead-form').addEventListener('change', function(ev) {
+  var group = ev.target.closest('.lead-group');
+  if (group) group.classList.remove('is-invalid');
+  if (ev.target.classList) ev.target.classList.remove('is-invalid');
+  if (ev.target.name === 'budget') leadBudgetGate(this);
+  leadFit();
+});
+document.getElementById('lead-form').addEventListener('submit', function(ev) {
+  ev.preventDefault();
+  var form = this, d = leadCollect(form);
+  var err = document.getElementById('lead-error'); err.hidden = true;
+  if (!leadValidate(form, d)) return;
+  if (!LEAD_FORM_URL) { location.href = leadMailto(d); return; }   // endpoint not configured yet
+  var btn = document.getElementById('lead-submit');
+  btn.disabled = true; btn.textContent = 'Sending...';
+  var ctrl = ('AbortController' in window) ? new AbortController() : null;
+  var timer = ctrl ? setTimeout(function() { ctrl.abort(); }, 12000) : null;
+  fetch(LEAD_FORM_URL, { method: 'POST', body: JSON.stringify(d), signal: ctrl ? ctrl.signal : undefined })
+    .then(function(r) { return r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status)); })
+    .then(function(res) {
+      if (!res || !res.ok) throw new Error((res && res.error) || 'rejected');
+      var first = d.name.split(/\s+/)[0].replace(/[<>&"]/g, '');
+      var done = document.getElementById('lead-done');
+      done.innerHTML = "<strong>Thanks " + first + "!</strong> Check your inbox and spam, we'll be in touch soon.";
+      form.hidden = true; done.hidden = false;
+      if (typeof gtag === 'function') gtag('event', 'lead_form_submit', { brand: LEAD_BRAND });
+      leadFit();
+    })
+    .catch(function() {
+      btn.disabled = false; btn.textContent = 'Send';
+      leadShowError("Hmm, that didn't go through.", d);
+    })
+    .then(function() { if (timer) clearTimeout(timer); });
+});
+</script></div>
+  </div><!--//container-->
+</section><!--//sponsors-section-->
+
+
+
+
+
+
+
+<footer class="footer py-5 theme-bg-primary">
+    <div class="container text-center">
+
+        <ul class="social-list list-inline mb-4">
+            <li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+            <li class="list-inline-item me-3"><a href="mailto:hello@promptengineering.rocks"><i class="fas fa-envelope fa-fw"></i></a></li>
+            <li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+        </ul>
+        
+        <style>.footer-family { color: rgba(255,255,255,.85); font-size: .85rem; } .footer-family a { color: #fff; font-weight: 700; text-decoration: none; }
+          .footer-family a:hover, .footer-family a:focus { color: #FFEFC7; opacity: 1; text-decoration: none; }</style>
+        
+        <p class="footer-family mb-2">Our other brands: <a href="https://llmday.com/">LLMday</a>, <a href="https://www.conf42.com/">Conf42</a></p>
+        <p class="footer-family mb-4"><a href="/assets/tnc.pdf" target="_blank">Terms &amp; conditions</a> &middot; <a href="/assets/privacy.pdf" target="_blank">Privacy Policy</a> &middot; <a href="/llms.txt">llms.txt</a></p>
+
+    </div><!--//container-->
+</footer>
+
+
+<!-- Javascript -->
+<script defer src="/assets/plugins/bootstrap/js/bootstrap.bundle.min.js?v=d722fa9982"></script>
+<script defer src="/assets/plugins/smoothscroll.min.js?v=5d08587d4d"></script>
+<script defer src="/assets/plugins/gumshoe/gumshoe.polyfills.min.js?v=c16ae2d7c9"></script>
+<script defer src="/assets/js/main.js?v=66c966f305"></script>
+
+<script>
+/* Speaker shards lean up to 1 degree towards the cursor - desktop mouse only, off for reduced motion */
+(function shardTilt() {
+  if (!matchMedia('(hover: hover) and (pointer: fine)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var SEL = '.spk-glass .card:not(.talk-speaker):not(.talk-content)', MAX = 1;   /* talk pages hold still: easier to read (Marek 2026-10-31) */
+  var active = null, st = null, raf = 0;
+  function frame() {
+    raf = 0;
+    if (!st) return;
+    st.rx += (st.tx - st.rx) * .14; st.ry += (st.ty - st.ry) * .14;
+    st.card.style.transform = 'perspective(900px) rotateX(' + st.rx.toFixed(3) + 'deg) rotateY(' + st.ry.toFixed(3) + 'deg)';
+    if (Math.abs(st.tx - st.rx) + Math.abs(st.ty - st.ry) > .005) raf = requestAnimationFrame(frame);
+    else if (!st.on) { st.card.style.transform = ''; st = null; }
+  }
+  function kick() { if (!raf) raf = requestAnimationFrame(frame); }
+  function release() { if (st) { st.on = false; st.tx = st.ty = 0; kick(); } active = null; }
+  document.addEventListener('pointermove', function (e) {
+    if (e.pointerType !== 'mouse') return;
+    var card = e.target.closest ? e.target.closest(SEL) : null;
+    if (card !== active) {
+      release();
+      active = card;
+      if (card) st = { card: card, rx: 0, ry: 0, tx: 0, ty: 0, on: true };
+    }
+    if (!st || !active) return;
+    var r = active.getBoundingClientRect();
+    var m = Math.min(3, MAX * Math.max(1, 600 / r.width));   /* narrow cards lean further, so every card reads like a 1 degree event card */
+    st.tx = -((e.clientY - r.top) / r.height - .5) * m * 2;
+    st.ty = ((e.clientX - r.left) / r.width - .5) * m * 2;
+    kick();
+  }, { passive: true });
+  document.documentElement.addEventListener('pointerleave', release);
+})();
+</script>
+
+<script>/* rewrite_assets.py: reload when a newer copy of this page is out */(function(){var m=document.querySelector('meta[name="build"]');if(!m||!window.fetch)return;var mine=m.getAttribute('content'),busy=0,bar=null,seg=location.pathname.split('/')[1]||'',base=/^20\d\d-/.test(seg)?'/'+seg+'/':'/',key='';try{key=decodeURIComponent(location.pathname.slice(base.length))}catch(e){return}function live(j){var p=j&&j.pages;if(!p)return null;return p[key]||p[key+'index.html']||p[key+'.html']||p[key+'/index.html']||null}function engaged(){var a=document.activeElement;if(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))return true;var f=document.querySelectorAll('input,textarea');for(var i=0;i<f.length;i++){var e=f[i];if(/^(checkbox|radio)$/.test(e.type)?e.checked!==e.defaultChecked:(e.type!=='hidden'&&e.value!==e.defaultValue))return true}return !!document.querySelector('.modal.show')}function offer(){if(bar||!document.body)return;bar=document.createElement('div');bar.setAttribute('role','status');bar.style.cssText='position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:2000;display:flex;gap:12px;align-items:center;max-width:calc(100% - 32px);background:#111;color:#fff;padding:10px 12px 10px 18px;border-radius:999px;font:600 14px/1.3 Montserrat,sans-serif;box-shadow:0 4px 18px rgba(0,0,0,.3)';var t=document.createElement('span');t.textContent='This page was just updated (schedule, speakers or sponsors)';bar.appendChild(t);var b=document.createElement('button');b.type='button';b.textContent='Refresh';b.style.cssText='border:0;border-radius:999px;padding:6px 14px;font:inherit;cursor:pointer;background:#fff;color:#111';b.onclick=function(){location.reload()};bar.appendChild(b);document.body.appendChild(bar)}function check(auto){if(busy||document.visibilityState==='hidden')return;busy=1;fetch(base+'build.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(j){busy=0;var now=live(j);if(!now||now===mine)return;var again=false,k='fresh-reload:'+location.pathname;try{again=sessionStorage.getItem(k)===now;sessionStorage.setItem(k,now)}catch(e){}if(auto&&!again&&!engaged())location.reload();else offer()})['catch'](function(){busy=0})}check(true);document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')check(true)});addEventListener('pageshow',function(e){if(e.persisted)check(true)});setInterval(function(){check(false)},300000)})()</script>
+</body>
+</html>

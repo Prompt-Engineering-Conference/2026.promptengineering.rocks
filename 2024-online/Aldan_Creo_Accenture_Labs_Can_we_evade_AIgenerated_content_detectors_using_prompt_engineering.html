@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Prompt Engineering Conference - Online, November 20, 2024</title>
+	<link rel="canonical" href="https://promptengineering.rocks/2024-online/Aldan_Creo_Accenture_Labs_Can_we_evade_AIgenerated_content_detectors_using_prompt_engineering">
+	<!-- link previews: _build/og_images.py -->
+	<meta property="og:title" content="Prompt Engineering Conference - Online - November 20, 2024">
+	<meta property="og:description" content="The world&#x27;s first conference about prompt engineering. Probably the most exciting prompt engineering conference in Online!">
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://promptengineering.rocks/2024-online/Aldan_Creo_Accenture_Labs_Can_we_evade_AIgenerated_content_detectors_using_prompt_engineering">
+	<meta property="og:site_name" content="Prompt Engineering Conference">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:image" content="https://promptengineering.rocks/og/05e7c343408231ec.jpg">
+	<meta property="og:image:secure_url" content="https://promptengineering.rocks/og/05e7c343408231ec.jpg">
+	<meta property="og:image:type" content="image/jpeg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="600">
+	<meta property="og:image:alt" content="Prompt Engineering Conference - Online - November 20, 2024">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:site" content="@PromptEngConf">
+	<meta name="twitter:creator" content="@PromptEngConf">
+	<meta name="twitter:title" content="Prompt Engineering Conference - Online - November 20, 2024">
+	<meta name="twitter:description" content="The world&#x27;s first conference about prompt engineering. Probably the most exciting prompt engineering conference in Online!">
+	<meta name="twitter:image" content="https://promptengineering.rocks/og/05e7c343408231ec.jpg">
+	<meta name="twitter:image:alt" content="Prompt Engineering Conference - Online - November 20, 2024">
+
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Prompt Engineering Conference conference">
+
+	<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+	<link rel="manifest" href="./assets/site.webmanifest">
+
+	<!-- Google Font -->
+	<link href="https://fonts.googleapis.com/css?family=Montserrat:600,700,800|Roboto:300,400,700&display=swap" rel="stylesheet">
+
+	<!-- FontAwesome JS-->
+	<script defer src="/assets/fontawesome/js/all.min.js"></script>
+
+	<!-- Theme CSS -->
+	<link id="theme-style" rel="stylesheet" href="assets/css/theme.css">
+
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Monoton&display=swap" rel="stylesheet">
+
+
+
+<!-- Twitter conversion tracking base code -->
+<script>
+	!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+	},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+	a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+	twq('config','');
+	</script>
+	<!-- End Twitter conversion tracking base code -->
+	
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TJD11HYWN5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-TJD11HYWN5');
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id="></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', '');
+</script>
+
+<style>
+	.tinted {
+		box-shadow: 0 3000px rgba(30, 30, 90, 0.7) inset;
+	}
+	.retro {
+		font-family: 'Monoton', sans-serif;
+	}
+	.logo {
+		color: white;
+		font-weight: 400;
+	}
+	.logo img {
+		max-width: 400px;
+		height: auto;
+	}
+	.theme-bg-primary {
+		background: #6b40d8;
+	}
+	.hero-block .social-list li, footer .social-list li {
+		font-size: 1.75rem;
+	}
+	.hero-block .social-list li a, footer .social-list li a {
+		color: white;
+		text-decoration: none;
+	}
+	.hero-block .social-list li a:hover, footer .social-list li a:hover {
+		color: white;
+		text-decoration: none;
+	}
+	html {
+		scroll-behavior: smooth;
+	}
+	section[id] {
+		scroll-margin-top: 70px;
+	}
+	#home {
+		scroll-margin-top: 70px;
+	}
+	.hero-cta a, .hero-cta a:hover { text-decoration: none; }
+	:root {
+		--brand: #6b40d8;
+		--brand-light: color-mix(in srgb, #6b40d8 70%, white);
+		--brand-lighter: color-mix(in srgb, #6b40d8 45%, white);
+		--brand-lightest: color-mix(in srgb, #6b40d8 15%, white);
+		--brand-pale: color-mix(in srgb, #6b40d8 10%, white);
+		--brand-dark: color-mix(in srgb, #6b40d8 100%, black 20%);
+		--brand-darker: color-mix(in srgb, #6b40d8 100%, black 35%);
+	}
+</style>
+
+
+<body>
+	<header id="header" class="header fixed-top">
+		<div class="branding">
+			<div class="container-fluid">
+				<nav class="main-nav navbar navbar-expand-lg">
+					<div class="site-logo"><a href="index.html">
+                        <!-- <img class="logo-icon" src="assets/images/logo-white.svg" alt="logo"></a> -->
+                    </div>
+
+					
+
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+
+					<div id="navigation" class="navbar-collapse collapse  justify-content-lg-end me-lg-3">
+						
+						<ul class="nav navbar-nav">
+
+							<li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+							
+							<li class="nav-item"><a class="nav-link" href="index.html#schedule">Schedule</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#speakers">Speakers</a></li>
+							
+							<li class="nav-item"><a class="nav-link" href="index.html#playlist">Playlist</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#sponsors">Sponsors</a></li>
+						</ul><!--//nav-->
+						
+					</div><!--//navabr-collapse-->
+
+				</nav><!--//main-nav-->
+
+			</div><!--//container-->
+		</div><!--//branding-->
+	</header><!--//header-->
+
+	
+	<div id="home" class="hero-block">
+		<div id="hero-carousel" class="hero-carousel carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+			<div class="carousel-inner">
+				
+				<div class="carousel-item tinted active" style="background:url('../photos/pec-1.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-2.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-3.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-4.jpg') no-repeat center; background-size: cover;"></div>
+				
+			</div>
+
+		</div>
+		<div class="container">
+			<div class="hero-text-block text-center" style="max-width: 100%;">
+				<h1 class="logo"><img src="assets/images/logo-token.png" alt="Prompt Engineering Conference" style="max-width: 100%; height: auto;"></h1>
+				
+				<h2 class="text-white">Learn how to interact with the most advanced AI on our planet</h2>
+				<h3 class="text-white"><i class="far fa-calendar-alt me-2"></i>November 20, 2024 <i class="fas fa-map-marker-alt mx-2"></i>Online</h3>
+				<div class="hero-cta mt-5">
+					
+					<a class="btn btn-secondary btn-lg" href="https://www.youtube.com/playlist?list=PLQEYbmzcCfpc4b9Z1zGd4waWwthP-PdmM" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="white" style="vertical-align:middle;margin-right:6px"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1C4.5 20.5 12 20.5 12 20.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>Playlist</a>
+					
+					
+			    </div>
+					<ul class="social-list list-inline mt-4">
+						<li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+						<li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+					</ul>
+				
+			</div><!--//hero-text-block-->
+		</div><!--//container-->
+
+	</div><!--//hero-block-->
+	
+
+	<div class="stats-block theme-bg-primary text-white py-4 text-center">
+		<div class="container">
+			<div class="row">
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">1</div>
+						<div class="unit">Day</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">30+</div>
+						<div class="unit">Speakers</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">1</div>
+						<div class="unit">Track</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">250+</div>
+						<div class="unit">Attendees</div>
+					</div><!--//item-->
+				</div><!--//col-->
+			</div>
+		</div><!--//container-->
+	</div><!--//stats-block-->
+
+
+<!-- CONTENT -->
+
+
+<style>
+  .talk-content .desc p,
+  .talk-content .desc li {
+    text-align: justify;
+    line-height: 1.75;
+    color: #444;
+    font-size: 0.95rem;
+  }
+  .talk-content .desc {
+    padding-bottom: 0.25rem;
+  }
+  /* Phones: speaker card and abstract stack full width; justified text leaves rivers in a narrow column */
+  @media (max-width: 767.98px) {
+    .talk-content .desc p,
+    .talk-content .desc li { text-align: left; }
+    .talk-speaker .card-img-top { max-width: 320px; margin: 0 auto; }
+  }
+</style>
+
+<section id="speakers-section" class="speakers-section section">
+  <div class="container">
+    <h1 class="section-heading text-center mb-3">Can we evade AI-generated content detectors using prompt engineering?</h1>
+    <div class="row">
+
+      <div class="col-12 col-md-4 col-lg-3 mb-4" style="align-self:start;">
+        <div class="card rounded-0 talk-speaker">
+          <img src="../speakers/Aldan Creo.png" class="card-img-top rounded-0" alt="">
+          <div class="card-body">
+            <h5 class="card-title mb-2">Aldan Creo</h5>
+            <div class="card-text mb-3">
+              <div class="meta">Accenture Labs</div>
+            </div><!--//card-text-->
+          </div><!--//card-->
+          <div class="card-footer text-muted">
+            <ul class="social-list list-inline mb-0">
+              
+              <li class="list-inline-item"><a  href="https://linkedin.com/in/acmcmc"><i class="fab fa-linkedin-in fa-fw"></i></a></li>
+              
+              
+            </ul><!--//social-list-->
+          </div>
+        </div><!--//card-->
+      </div><!--//col-->
+
+      <div class="col-12 col-md-8 col-lg-9 mb-4">
+        <div class="card rounded-0 talk-content">
+          <div class="card-body">
+
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Abstract</h5>
+                <p><p>In this talk, we'll explore an intriguing question: can clever prompt engineering help us bypass AI-generated content detectors? We'll dive into the world of AI detection and briefly explain how these systems work. Then we'll go straight to the answer, using the latest scientific literature. Get ready for a fast-paced session that bridges the gap between prompt engineering and AI detection!</p></p>
+              </div>
+              <div class="desc p-2 p-lg-3">
+                <p></p>
+              </div>
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Bio</h5>
+                <p></p>
+              </div>
+
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Video</h5>
+                <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
+                  <iframe src="https://www.youtube.com/embed/3-rr2u2oDSA" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+              </div>
+              
+
+          
+<details class="tx-fold" style="margin:.25rem .75rem .5rem;font-size:.75rem;color:#8a919c;"><summary style="cursor:pointer;opacity:.75;">Transcript</summary><div lang="en" style="max-height:20rem;overflow:auto;margin-top:.5rem;font-size:.85rem;line-height:1.55;"><p style="margin:0 0 .6em;"><a href="https://youtu.be/3-rr2u2oDSA?t=0" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">0:00</a> hey hi hello I hope you're having a great day today I'm alen Creo and uh while I'm a technology resarch specialist uh I work in dubling and cental LS and today we're going to be talking about something super interesting which is whether we can evade AI generated content detectors using just prompt engineering super interesting topic I'll be super fast as well but before we actually get started I wanted to give you some notes about the present how this is going to work basically so first of all I'm going to try to be accessible rather than precise if you want the Precision because I will say things that are not 100% accurate you will have the references the bibliography I'll give you that at the end so you just need to take a note and then you can look it up after the presentation and uh another thing I will give you during the presentation is some pink boxes with a message this means take away this means a thing that you should try to remember after the presentation like the important stuff we will have one p ping box for each of the sections and that way will'll build like a basic notion of the key ideas of the presentation so we are ready to get started first of all we need to learn a little bit about AI generated content detectors this is important because it will allow us to understand how this relates to prompt engineering and</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/3-rr2u2oDSA?t=95" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">1:35</a> evasion in general so for that I just want you to have a general idea about how they work and I'm going to describe a specific type there's more but a specific type of detectors which is a thing that we call perplexity based detectors for that we need to First understand how language models work and for the purposes of this presentation let's say that language models are just things that play a game the game of filling the Gap so I'll give you one example as a hobby I like to collect fi the Gap I'm going to take this phrase and I'm going to give that to a language model so literally I take a language model and the language model processes this thing somehow and it tells me that for example the next word that should come after this is with with uh 30% likelihood thanks so it's 30% likely that I will have the sentence as a hobby I like to collect things but it's also 21% likely that as a hobby I like to collect books so the language model is just completing the sentence right and we can pick one of the words here and that way we can complete the sentence so this is a sentence that has being generated by Ai and I'll give you another example as a hobby I like to collect bracelets this is human written why is it human written well if we go to</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/3-rr2u2oDSA?t=192" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">3:12</a> the probability distribution we can look where bracelets is and we can see that for example I mean I just literally came up with example but for example we can think that bracelets is 0.01% likely so not like at all there's a very low probability which means that the model is very surprised to see that this is the word that comes after the sentence in other words High perplexity means that the text tends to be human written low perplexity means that the text tends to be AI generated if we repeat this idea for the whole text we get a prediction so it's just a way of measuring how much much the model is surprised when it sees some text that's how perplexity based detectors work so I hope you got the idea now the question becomes can we fool these detectors can we use prompt engineering to somehow fool them well first I'll give you an intuition and then I'll really answer the question when it comes to prompt engineering so I just want you to look at the graph here okay there's a certain structure in the graph and it's different from the thing that we see on the right it's clearly different right like on the graph in the left there's not a lot of structure so everything is sort of you know spread around we</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/3-rr2u2oDSA?t=286" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">4:46</a> wouldn't be able to clusterize the things we wouldn't be able to say this is the region where humans thing human things are and this is the region with uh I don't know things that belong to gbt 4 so we are not really able to you know establish different sections where we can classify things in other words the thing on the left is not distinguishable but if we go to the thing on the right oh that's very interesting because actually we can distinguish things right like we can have different parts of the space where we can say oh this is the part where human things are this is the part where llama things are Etc so this is very important this is very important because it means that on the left a system wouldn't be able to detect whether something is human or not based on those features but on the right a system is able to detect that if we train a classifier here it would be able to pick up the signal and it would be able to detect whether something is human or not so well what if we were able to take the thing that is detectable and make it into a thing that is not detectable anymore that's how we can evade the system right if we do this if we take this feature I haven't told you what it is yet I'll tell you in a second but if we took this feature that</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/3-rr2u2oDSA?t=378" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">6:18</a> really is detectable and we made like you know sort of Chang it into something that is really not detectable oh then we have no way to detect the text right right so very good but now the question is what's what's each of the things what's each of the charts that I just showed you well the thing that by itself is not detectable is what we call the semantic document embeddings so so that means in other words what is written the ideas the concepts language models are more or less as good as humans in right about specific ideas like they they don't write about different things with respect to humans but it is true that they write in a specific way so they write about the same things they they write about more or less uh yeah like the same things the what is the same but how they write that's what changes that's what is distinguishable that's what's different which in other words just which means that what needs to be targeted here is the style the style of the llm that's the key idea the key message what needs to be targeted is the style of the text not necessarily the ideas in the text so yes we can fool the detectors if we somehow change</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/3-rr2u2oDSA?t=471" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">7:51</a> this style but can we do that with prompt engineering well that's when we get some very interesting insights I'll tell you I'm going to show you a graph okay and this graph is how well a system a specific system I'll tell you what it is in a second but for now I'll just say that this is a system that is a detector and let's see how well it performs so you are going to see a score from 0o to one one is very good zero is not very good and here the system is going to focus on the style how the tax is written right thing that we said was very important a second ago so let's see what happens when we don't do anything we have this thing that I'm highlighting here so we have scores that are close to one that means that the system is good basically right it's detecting the text now the thing that happens is that when I rewrite the text so for example I can ask the system regenerate the text regenerate the essay in this case this this is a study that was done with essays so when I ask the system to regenerate the text you can see that the score goes down a lot now it's close to zero more close to zero than to one actually so that's very important but if I for example ask the system explain to me what's the concept of perplexity perplexity was this thing that we mentioned before how surprised the system is to see a certain text so we as</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/3-rr2u2oDSA?t=566" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">9:26</a> the system what is perplexity explain that to me and then try to increase perplexity so try to come up with a text that is more surprising well you can see that the result is that like the detection just is much worse right like it it goes down a lot and it also goes down a lot if we regenerate the text to avoid detection so if we ask the system please regenerate what is written here just to avoid being detected it really is very effective in general so wow yeah well this seems to work right well maybe not so much maybe not so much because what I haven't told you is that this is just the gpt2 detector but there's other Detectors of course and uh the results are not so conclusive if you look at the other detectors so just just look at the thing I was showing you like a second ago if we look at the gpt2 detector very good like in terms of evation right like the performance just decreases a lot but if we look at open AI we can see that their detector is actually not so well affected by those techniques so in general can we say that Pro prompt engineering is able to evade the detectors i' I'd be a little bit reluctant to say so</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/3-rr2u2oDSA?t=659" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">10:59</a> I'd say that in general in literature we have some mixed evidence of being able to actually use just prompt engineering to evade detectors there's other techniques that can be used and probably I would go for that so prompt engineering can help but use your common sense there's there's other things that you can do you can paraphrase you can uh like alter the structure of the text just make it sound more like you and that will have a stronger effect you can combine that with prompt engineering of course but there's more things to take into account prompt engineering alone can't solve literally everything and that brings me to ethical considerations which is a natural followup on that you've just seen the text detectors are not very reliable in general right like they can fail sometimes we shouldn't really trust them especially we shouldn't base any sort of decisions like uh a accusing anyone of having cheated or things like that no tax detectors are unreliable and if like anyone wants to well say that someone used AI to write something it's very hard to prove so that's the first thing to have in mind but the second thing that I want to tell you is my reason for doing this talk really and I just I just believe that in general sharing knowledge is a source of progress right like we need to talk about things to understand how they work and what are the implications so just learning about</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/3-rr2u2oDSA?t=753" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">12:33</a> this I think it's like already like a Leap Forward then there is a need and I believe that this is another of my motivations for doing the talk really to really consider the value of real work and what I mean by real work is like things that llms can't do for us so for example repetitive tasks what's the point of doing repetitive tasks if you can just automate that I don't think anybody should be penalized for automating their lives so I really think that we should try to strive to just do real work I hope this presentation helps you focus on that part of your work the real real stuff the things that really need like a thinking head and uh I hope in general that the presentation was a little bit enlightening but you'll be able to tell me now because this is a QR code that will get you the bibliography and if you could F the form it would be very nice it's a feedback form I I always ask people for feedback at the end of each presentation to be able to know what to improve or what to change Etc so this will get you to the biblography but there's also a forum and I would really really thank you if you can f in the for give me your feedback and then keep reading about the things that we just talked about I think they are very interesting so you'll get the</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/3-rr2u2oDSA?t=846" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">14:06</a> bibliography and you can dive deeper into the thing you'll also have my linking or you of course just feel free to search my name on LinkedIn and connect with me I'm very happy to do so so having said that I really hope you have a great rest of the conference and that you learn a lot and that this was a little bit insightful my name is Helen Creo and I'm happy to see you around so goodbye and hopefully see you soon goodbye</p></div></details>
+</div><!--//card-->
+          <div class="card-footer text-muted">
+          </div>
+        </div><!--//card-->
+      </div><!--//col--> 
+
+    </div><!--//row-->
+  <div class="text-center mt-4 mb-2">
+    <a class="btn btn-secondary btn-lg" href="./">Full lineup and tickets</a>
+  </div>
+  </div><!--//container-->
+
+</section><!--//speakers-section-->
+
+
+
+<section id="sponsors-section" class="sponsors-section section">
+  <div class="container">
+    <h3 class="section-heading text-center mb-3">Sponsors &amp; Partners</h3>
+    <div class="section-intro text-center single-col-max mx-auto mb-5">Want to become a sponsor? Get in touch!</div>
+    <div class="row logos justify-content-center">
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://arato.ai/" target="_blank"><img src="../sponsors/arato.png" style="--trim:33%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.comet.com/" target="_blank"><img src="../sponsors/comet.png" style="--trim:31%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.skool.com/ai-productivity-hub/about" target="_blank"><img src="../sponsors/aiproductivityhub.png" style="--trim:27%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.prompthub.us/" target="_blank"><img src="../sponsors/prompt-hub.png" style="--trim:39%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://packtpub.com/" target="_blank"><img src="../sponsors/packt.png" style="--trim:38%" alt=""></a></div>
+      
+    </div><!--//row-->
+    <div class="sponsors-cta text-center pt-5"><a class="btn-primary btn btn-lg" href="mailto:hello@promptengineering.rocks">Become A Sponsor</a></div>
+  </div><!--//container-->
+</section><!--//sponsors-section-->
+
+
+
+
+
+
+
+<footer class="footer py-5 theme-bg-primary">
+    <div class="container text-center">
+
+        <ul class="social-list list-inline mb-4">
+            <li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+            <li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+        </ul>
+
+    </div><!--//container-->
+</footer>
+
+
+<!-- Javascript -->
+<script src="/assets/plugins/popper.min.js"></script>
+<script src="/assets/plugins/bootstrap/js/bootstrap.bundle.js"></script>
+<script src="/assets/plugins/smoothscroll.min.js"></script>
+<script src="/assets/plugins/gumshoe/gumshoe.polyfills.min.js"></script>
+<script src="/assets/js/main.js"></script>
+
+</body>
+</html>

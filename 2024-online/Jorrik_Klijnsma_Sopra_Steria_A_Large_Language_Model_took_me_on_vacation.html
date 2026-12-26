@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Prompt Engineering Conference - Online, November 20, 2024</title>
+	<link rel="canonical" href="https://promptengineering.rocks/2024-online/Jorrik_Klijnsma_Sopra_Steria_A_Large_Language_Model_took_me_on_vacation">
+	<!-- link previews: _build/og_images.py -->
+	<meta property="og:title" content="Prompt Engineering Conference - Online - November 20, 2024">
+	<meta property="og:description" content="The world&#x27;s first conference about prompt engineering. Probably the most exciting prompt engineering conference in Online!">
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://promptengineering.rocks/2024-online/Jorrik_Klijnsma_Sopra_Steria_A_Large_Language_Model_took_me_on_vacation">
+	<meta property="og:site_name" content="Prompt Engineering Conference">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:image" content="https://promptengineering.rocks/og/05e7c343408231ec.jpg">
+	<meta property="og:image:secure_url" content="https://promptengineering.rocks/og/05e7c343408231ec.jpg">
+	<meta property="og:image:type" content="image/jpeg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="600">
+	<meta property="og:image:alt" content="Prompt Engineering Conference - Online - November 20, 2024">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:site" content="@PromptEngConf">
+	<meta name="twitter:creator" content="@PromptEngConf">
+	<meta name="twitter:title" content="Prompt Engineering Conference - Online - November 20, 2024">
+	<meta name="twitter:description" content="The world&#x27;s first conference about prompt engineering. Probably the most exciting prompt engineering conference in Online!">
+	<meta name="twitter:image" content="https://promptengineering.rocks/og/05e7c343408231ec.jpg">
+	<meta name="twitter:image:alt" content="Prompt Engineering Conference - Online - November 20, 2024">
+
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Prompt Engineering Conference conference">
+
+	<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+	<link rel="manifest" href="./assets/site.webmanifest">
+
+	<!-- Google Font -->
+	<link href="https://fonts.googleapis.com/css?family=Montserrat:600,700,800|Roboto:300,400,700&display=swap" rel="stylesheet">
+
+	<!-- FontAwesome JS-->
+	<script defer src="/assets/fontawesome/js/all.min.js"></script>
+
+	<!-- Theme CSS -->
+	<link id="theme-style" rel="stylesheet" href="assets/css/theme.css">
+
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Monoton&display=swap" rel="stylesheet">
+
+
+
+<!-- Twitter conversion tracking base code -->
+<script>
+	!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+	},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+	a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+	twq('config','');
+	</script>
+	<!-- End Twitter conversion tracking base code -->
+	
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TJD11HYWN5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-TJD11HYWN5');
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id="></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', '');
+</script>
+
+<style>
+	.tinted {
+		box-shadow: 0 3000px rgba(30, 30, 90, 0.7) inset;
+	}
+	.retro {
+		font-family: 'Monoton', sans-serif;
+	}
+	.logo {
+		color: white;
+		font-weight: 400;
+	}
+	.logo img {
+		max-width: 400px;
+		height: auto;
+	}
+	.theme-bg-primary {
+		background: #6b40d8;
+	}
+	.hero-block .social-list li, footer .social-list li {
+		font-size: 1.75rem;
+	}
+	.hero-block .social-list li a, footer .social-list li a {
+		color: white;
+		text-decoration: none;
+	}
+	.hero-block .social-list li a:hover, footer .social-list li a:hover {
+		color: white;
+		text-decoration: none;
+	}
+	html {
+		scroll-behavior: smooth;
+	}
+	section[id] {
+		scroll-margin-top: 70px;
+	}
+	#home {
+		scroll-margin-top: 70px;
+	}
+	.hero-cta a, .hero-cta a:hover { text-decoration: none; }
+	:root {
+		--brand: #6b40d8;
+		--brand-light: color-mix(in srgb, #6b40d8 70%, white);
+		--brand-lighter: color-mix(in srgb, #6b40d8 45%, white);
+		--brand-lightest: color-mix(in srgb, #6b40d8 15%, white);
+		--brand-pale: color-mix(in srgb, #6b40d8 10%, white);
+		--brand-dark: color-mix(in srgb, #6b40d8 100%, black 20%);
+		--brand-darker: color-mix(in srgb, #6b40d8 100%, black 35%);
+	}
+</style>
+
+
+<body>
+	<header id="header" class="header fixed-top">
+		<div class="branding">
+			<div class="container-fluid">
+				<nav class="main-nav navbar navbar-expand-lg">
+					<div class="site-logo"><a href="index.html">
+                        <!-- <img class="logo-icon" src="assets/images/logo-white.svg" alt="logo"></a> -->
+                    </div>
+
+					
+
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+
+					<div id="navigation" class="navbar-collapse collapse  justify-content-lg-end me-lg-3">
+						
+						<ul class="nav navbar-nav">
+
+							<li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+							
+							<li class="nav-item"><a class="nav-link" href="index.html#schedule">Schedule</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#speakers">Speakers</a></li>
+							
+							<li class="nav-item"><a class="nav-link" href="index.html#playlist">Playlist</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#sponsors">Sponsors</a></li>
+						</ul><!--//nav-->
+						
+					</div><!--//navabr-collapse-->
+
+				</nav><!--//main-nav-->
+
+			</div><!--//container-->
+		</div><!--//branding-->
+	</header><!--//header-->
+
+	
+	<div id="home" class="hero-block">
+		<div id="hero-carousel" class="hero-carousel carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+			<div class="carousel-inner">
+				
+				<div class="carousel-item tinted active" style="background:url('../photos/pec-1.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-2.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-3.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-4.jpg') no-repeat center; background-size: cover;"></div>
+				
+			</div>
+
+		</div>
+		<div class="container">
+			<div class="hero-text-block text-center" style="max-width: 100%;">
+				<h1 class="logo"><img src="assets/images/logo-token.png" alt="Prompt Engineering Conference" style="max-width: 100%; height: auto;"></h1>
+				
+				<h2 class="text-white">Learn how to interact with the most advanced AI on our planet</h2>
+				<h3 class="text-white"><i class="far fa-calendar-alt me-2"></i>November 20, 2024 <i class="fas fa-map-marker-alt mx-2"></i>Online</h3>
+				<div class="hero-cta mt-5">
+					
+					<a class="btn btn-secondary btn-lg" href="https://www.youtube.com/playlist?list=PLQEYbmzcCfpc4b9Z1zGd4waWwthP-PdmM" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="white" style="vertical-align:middle;margin-right:6px"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1C4.5 20.5 12 20.5 12 20.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>Playlist</a>
+					
+					
+			    </div>
+					<ul class="social-list list-inline mt-4">
+						<li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+						<li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+					</ul>
+				
+			</div><!--//hero-text-block-->
+		</div><!--//container-->
+
+	</div><!--//hero-block-->
+	
+
+	<div class="stats-block theme-bg-primary text-white py-4 text-center">
+		<div class="container">
+			<div class="row">
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">1</div>
+						<div class="unit">Day</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">30+</div>
+						<div class="unit">Speakers</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">1</div>
+						<div class="unit">Track</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">250+</div>
+						<div class="unit">Attendees</div>
+					</div><!--//item-->
+				</div><!--//col-->
+			</div>
+		</div><!--//container-->
+	</div><!--//stats-block-->
+
+
+<!-- CONTENT -->
+
+
+<style>
+  .talk-content .desc p,
+  .talk-content .desc li {
+    text-align: justify;
+    line-height: 1.75;
+    color: #444;
+    font-size: 0.95rem;
+  }
+  .talk-content .desc {
+    padding-bottom: 0.25rem;
+  }
+  /* Phones: speaker card and abstract stack full width; justified text leaves rivers in a narrow column */
+  @media (max-width: 767.98px) {
+    .talk-content .desc p,
+    .talk-content .desc li { text-align: left; }
+    .talk-speaker .card-img-top { max-width: 320px; margin: 0 auto; }
+  }
+</style>
+
+<section id="speakers-section" class="speakers-section section">
+  <div class="container">
+    <h1 class="section-heading text-center mb-3">A Large Language Model took me on vacation</h1>
+    <div class="row">
+
+      <div class="col-12 col-md-4 col-lg-3 mb-4" style="align-self:start;">
+        <div class="card rounded-0 talk-speaker">
+          <img src="../speakers/Jorrik Klijnsma.png" class="card-img-top rounded-0" alt="">
+          <div class="card-body">
+            <h5 class="card-title mb-2">Jorrik Klijnsma</h5>
+            <div class="card-text mb-3">
+              <div class="meta">Sopra Steria</div>
+            </div><!--//card-text-->
+          </div><!--//card-->
+          <div class="card-footer text-muted">
+            <ul class="social-list list-inline mb-0">
+              
+              <li class="list-inline-item"><a  href="https://www.linkedin.com/in/jorrik-klijnsma/"><i class="fab fa-linkedin-in fa-fw"></i></a></li>
+              
+              
+            </ul><!--//social-list-->
+          </div>
+        </div><!--//card-->
+      </div><!--//col-->
+
+      <div class="col-12 col-md-8 col-lg-9 mb-4">
+        <div class="card rounded-0 talk-content">
+          <div class="card-body">
+
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Abstract</h5>
+                <p><p>Imagine handing over your vacation planning to an AI. Sounds crazy, right? That's exactly what Jorrik did for his trip to Porto in Portugal. ChatGPT picked everything from restaurants to the sightseeing spots. But this trip taught Jorrik more than just how to order pastel de nata in Portuguese.</p>
+<p>In this talk, you'll dive into different parallels between prompting engineering AI for travel tips and using it for coding and problem-solving. You'll learn why context is king in AI interactions and ways to provide it effectively. Jorrik will walk you through real examples from my AI-planned adventure, showing how each interaction unlocked new insights into advanced prompting techniques. Plus, he will introduce you to "Indirect Conversation" a new method he describes as "pushing AI's creative boundaries".</p>
+<p>Integrating AI in applications is now everywhere to be found. And creating web applications, prompt engineering is set to become a crucial skill in our developers toolkit. The techniques you'll learn aren't just for planning vacations. They're the building blocks for creating smarter, more intuitive AI-powered tools. Whether you're designing chatbots, implementing AI-assisted search, or build the next-gen AI-driven web app, mastering these prompting skills will give you a significant benefit in creating a seamless user experience.</p>
+<p>By the end of this session, you'll walk away with practical skills to supercharge your AI interactions, whether you're planning your next vacation or tackling complex coding challenges. You'll gain a fresh perspective on AI's capabilities and limitations, and you'll be equipped with strategies to get more innovative, useful responses from AI tools. Get ready for a session that's a bit of fun, part travelogue, mainly tech talk, and entirely eye-opening!</p></p>
+              </div>
+              <div class="desc p-2 p-lg-3">
+                <p></p>
+              </div>
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Bio</h5>
+                <p></p>
+              </div>
+
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Video</h5>
+                <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
+                  <iframe src="https://www.youtube.com/embed/8JRDBpcmjj4" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+              </div>
+              
+
+          
+<details class="tx-fold" style="margin:.25rem .75rem .5rem;font-size:.75rem;color:#8a919c;"><summary style="cursor:pointer;opacity:.75;">Transcript</summary><div lang="en" style="max-height:20rem;overflow:auto;margin-top:.5rem;font-size:.85rem;line-height:1.55;"><p style="margin:0 0 .6em;"><a href="https://youtu.be/8JRDBpcmjj4?t=2" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">0:02</a> hello welcome today I'm going to share something about context in llm models I'm going to show you using an vacation and holiday I did um using jgpt um yeah let's go into it I'm a senior front end engineer at soteria and in this talk I want to do a deep dive in context and large language models and how you can use this context inside your prompts I hope that I can uh give you some insight in writing higher quality prompts uh to get also higher quality out outcome um and maybe turn you from a good prompter into a prompt Whisperer in this talk I'm going to take you on a story a story of my own and that story gave me some core insights I had uh working with AI and we are going to see what I've learned from that and how this improved my own interaction with AI first forward disclaimer obviously I have used different forms of AI in the creation of this presentation you've already seen some of these characters from the previous sheets I want to tell you that when I've used AI I've made sure to verify and check the output and always made sure it was in line with my goals story your process there's been no raw copy pasting um it's still all me you have to have to listen to and it all started over a year ago um on um that summer of</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8JRDBpcmjj4?t=97" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">1:37</a> 2023 I used JT to plan an holiday trip for me and my girlfriend I'd already been using AI for for quite a while um and I didn't know where to go on holiday we did not have a lot of experience um with traveling and going on holiday um so I asked JT to tell me some options about where to go how to what to do what to eat all those things in the end we went to Porto in Portugal I always see this trip uh as the start of my life with AI it was the first time AI went from some digital fun toy um to have an impact on my non-digital life I've had one of the best holidays I've had so far um we had not like I said we have not much experience traveling and chipd took lot of out of our hands in in figuring out stuff um and giving us a Carefree trip before this trip I've only used jgpt to spit out fun projects each day uh write poems um other fun stuff but in this holiday uh was one of my realizing moments the impact AI would have on my life but on every person's life as well if they want it or not it's just there and it's not going to go anywhere so this this impact I wanted to to understand and and and and and this impact made what what I wanted to know more about the</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8JRDBpcmjj4?t=189" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">3:09</a> technique um this trip happened at the same time as I could really got a grasp of what an llm exactly is how does it work like technically and this realization one was of the key moments uh in how I came to use AI now as of today after this realization I had two more big moments that I could pinpoint during that holiday and that really helped me improve my my prompting skills the second one was the way on how to write a prompt using some Sy syntax stuff I have known from my my developer experience but also stuff that was just useful information on how to actually write clear messages for AI and the most recent moment uh that really boosted my skills uh was bringing in things from the outside world or from real life into the llm OR into the AI let's dive deeper into each of those steps uh to see what hidden gems we we can find there when we arrived at our destination in Portugal we wanted to go to to a local market with all kinds of Market stands and Merchants um when we were there I saw some nice fruits and I wanted to buy some just uh to have a nice snack um in in the afternoon um and I asked to to the merchant what what it would cost and he mumbled something back and I wasn't quite sure what he was saying like he didn't spoke English I think um so I just uh thought price will</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8JRDBpcmjj4?t=287" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">4:47</a> probably be fine um so I put up my thumb and that guy got a little bit of a little bit angry um what happened was that over there a thumbs up meant a bit different uh had a bit of a different meaning this guy interpreted it more like giving him the finger and that was something where I to learn that things on holiday are different than at home the context is different and this is what I needed to understand about large language model as well the context is different and to understand the different context we need to understand the technique I'm going to say that way more often it's a language model we've heard this thousands of times and I've had heard it before um in in my uh learn learning curve with large language models it's even in the name large language models but we're so easily uh deceived by the power that AI has that our conscious filters are easily bypassed it's under it's important to understand that and they are really convincing know that you are being tricked every now and then to be aware of that really helps you uh improve your your um interaction how you ask is more important uh than what you ask the quality is of the how is going to determine the result garbage in is Polish garbage out it sometimes look nice but it's still garbage it's important to understand that it has</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8JRDBpcmjj4?t=382" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">6:22</a> absolutely no knowledge for example when you ask jgpt who is the son of Mary Le Fifer um it's going to give you a pretty convincing answer this is this Daniel Baldwin uh what the AI is talking about but actual son of Mary Le Fifer happens to be Tom Cruz although the answer is convincing um here you see it has no knowledge and this is a little bit the same of how our own uh brains and knowledge Works let's say you've been uh to birthday of your friend last year um um now a year later I'm asking you on this date what were you wearing you probably don't don't immediately know on that day you had this birthday party where you went to so purely based on the date you probably don't exactly know what you were wearing but now when I tell you a little bit of context and say that was the day you had this birthday party of your friend and now I ask you do you know what you were wearing now you know because of the context um what you were wearing because might be a dressing up party and you know you had that lovely uh dress or that nice uh set of pants uh with you and there's a big difference between text models and image models and when you language models there's a particular</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8JRDBpcmjj4?t=474" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">7:54</a> problem compared to image video or sound models because text is not something we got by Nature it's not something where our brains have natural filters for it for example um here we see um hands and we immediately notice something is off this is because Vis we have trained ourselves on this our all life this is way more baked in in our body so to say um with text it's more often context and knowledge and context is harder to extract from the text itself um if the llm tells you the model of Tom Cruz is merily fer you don't have a natural biological filter to second guess as with these images of these hands you understand um without more explanation that this will not work or for example in a video model where you have someone walking in the snow and you don't see them leaving Footsteps in the snow you understand something is wrong without maybe even pinpointing it or being able to tell what is wrong it doesn't feel nice so we started to training um a lot on those uh issues images had and now we are able to create perfect uh hands like there's nothing wrong without them at first glance but there are more of these complex</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8JRDBpcmjj4?t=566" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">9:26</a> structures like hands where we still have those problems for example with roller coasters here the image looks very very realistic only to see immediately that this is not possible this is not something that's realistic and these are these sort of biological natural filters we have and what's different with with text with language um so it's important to be aware of of how AI Works in this context of AI and this also why being aware of the risks and implications AI has um is very important um for example this is something uh we've seen around where AI is telling you to put glue on the pizza um it's something where we need to have the knowledge that this is not something good to to do that like if AI felt safe then it is safe that's not how it works um a technical skilled people I spoke with um had asked C GPT a question um ask it if he could share private information and if that would not leak into the system and Cat gbt replied with that the chat is not stored and when the chat is closed the data is removed and simply that answer um made that person um share information with with the large language</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8JRDBpcmjj4?t=658" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">10:58</a> model because it was so convinced by the answer that GPT gave so when I started to understand that an AI model Works differently than how other things work that I already knew I wanted to dive deeper into how can I provide that context and this is where my next learning came along uh we were sitting at a restaurant um with a few on on the bay um we got the menu and the menu was structured in a certain way it was not just some text written out but it has paragraphs columns um Bol piece of text it had lists and this really helped giving context for each part of that um of that menu without me being able to speak Portuguese only based on the on the formatting on the way How It Was Written how it looked the text it already gave me um important information on on the context of each part and as you have seen this this context is is really important let's have an example um when you ask it to J GPT this might get your account banned from uh from open AI um if there are any developers in in the room or people who know JavaScript or or HTML um when I format it like this um it's a different context now when you um see this there's some quotes that</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8JRDBpcmjj4?t=755" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">12:35</a> indicate these are blocks of of of code and for a front end developer like me this immediately tells you you want to do something with with an HTML element um that's nested with another HTML element and only by changing the formatting we change the context and I like to use different building blocks for formatting let let me show you some of them um we can have some sections distinguished from from each other um here above you see I use some back ticks to indicate that there's some code going on so now the AI has some context this is about code without needing to understand the its code based on on on characters and and and embeddings um you can also use triple quotes to to highlight a section um next to a line separator it's also really good way of of adding some attachments for example another one is is using headings um to give some uh uh context about certain sections um use lists with with uh list indicators and this can be ordered and unordered lists and these are ways to separate content and and distinguish different sections within your um within your prompt and you can combine these for example you could choose a list with</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8JRDBpcmjj4?t=849" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">14:09</a> together with a heading um including back ticks for for a small part of code within your list and then have it all wrapped in triple quotes because it's more of an attachment than it's the actual question itself I use this very often to to indicate example Snippets or code I add to to to my prompt we also have in line formatting and and syntax ways of of adding that context here again the single back tick to indicate some um technical content like a path or previously like like a piece of code um single quotes to highlight a certain um phrase naming word in this case I'm highlighting an a company name just to to emphasize that um when you're sharing sensitive information um you can use placeholders with with double curly braces which you then can later replace with the actual content you you don't want to uh give to to an large language model because for privacy security reasons um you can use capitalization to really emphasize a certain part of of the text um you can use um special characters like exclamation marks comments clarification so here you see some key value pair kind of kind of thing going on um and also some language models really work good with with XML text just to separate different parts of of of the</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8JRDBpcmjj4?t=944" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">15:44</a> context and besides this formatting and structuring we also have different techniques and ways how to uh prompt an an large language model one of the most famous prompting techniques is um a raw prompt this is where you tell the AI to act in a certain way uh by imitating a certain role for example this act as a senior developer and give me the goe for a gaming snake uh in JavaScript using the HTML canvas this prompt improved my results massively compared to what I was able to create that moment um now I don't use it that often anymore because I don't think you get the best results uh but we will see that later on in this presentation but overall PR is really easy to understand a prompting technique another technique um an interesting one I I sometimes use and can be surprisingly uh useful and successful using an unfinished chat prompt this prompt focuses on building toward your question and then stopping right at the moment where the answer would be in the hope that the AI or the language model finishes the jat providing the right answer so here's an example let's say I wanted to ask an large language model how to turn on um my dark mode we can also write it in a different way here I simulate a chat with the Apple support employee and I'm explaining some of the context uh just to get it um to answer me on how to uh turn on uh dark mode and</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8JRDBpcmjj4?t=1043" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">17:23</a> right at the moment I stop the chat and let chat GPD finish it in the context of emple support employe and this context has way more information than when you would just ask it to give you the steps needed to to um turn on dark mode on your phone and this a really easy example you probably can figure out how to turn on dark mode but it just shows you how this um unfinished chat uh provides certain context so compared to that unfinished chats you also have a zero shot prompting technique this is a technique just to share your question with jgpt without any examples um so here you see I'm asking jgpt to translate some text for me and I don't give any more context than than this um but with zero shot that also means we have a few shot prompting and this technique is used when you want to have more control over the output by showing some examples and here you see I'm asking for a Gregs list ad and I'm providing the model with two examples of of good working uh ad ads on on CS list um so the AI has some understanding of how those um um cigs list ads work and then build on that uh on those examples that that you have provided and with these different techniques it's nice to understand um how this context um play a role for what you want to achieve so this few shot</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8JRDBpcmjj4?t=1136" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">18:56</a> prompts you can use when you want the context to also contain some structure so some consistency um The Unfinished chat you can use it to have a more interactive way and a more descriptive way um of a result like the steps you uh uh you got when asking for the for the dark mode um that's way more an answer as how would you ask a friend uh over over messages right just that's how important that that context is when we communic unicate with other humans we often have the context of the situation so the context isn't explained in the language that we use um but nonetheless it the context is reflected through the language let me show you what I mean so on the uh third day of our holiday we came downstairs and um talked to this guy at the reception uh because we heard of some of the local uh bases and Suites and treats they they had um and we wanted to uh taste some of them and we asked this uh guy or if he could point us to to some of the best local bakeries and he said us to go to to the Boulevard and when we were there we were walking on this hot day the Sun was shining and there was a nice band playing on the on the streets and when we entered the the bakery uh there were a lot of nice uh pies with for us and they looked so good that I felt like I</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8JRDBpcmjj4?t=1232" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">20:32</a> could already taste them by only only looking at those those pies and I can clearly remember that um traditional Baker standing behind his his counter had the blue head on or maybe it was was red I was focused on those pi and he was looking at me which pie are you going to going to pick and I was looking back and still doubting and and and yeah looking at all those sweetness and then and then I said to him act as a traditional Baker and give me the recipe of your best pie and this is a weird sentence right it doesn't matches the context of a tourist entering a traditional shop and this is something where I would like to think of um context more often being used in implicit conversations um what I mean is when you want to get a recipe for this nice tasting uh pie um you want to set the context right if you asked a baker to act like a baker language wise in the context you're probably um in a theater class where someone is asked to act like a baker um and a is giving pretty good results don't understand me wrong but context wise I think the better ways to give context uh to an AI and get get some results so here um this phrase</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8JRDBpcmjj4?t=1328" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">22:08</a> doesn't tell me what the situation is Give me lyrics for a road trip song in the summer the context can be a lot of um environments a lot of situations uh this can even be the title of an article um but if you want to get lyrics for for a song song um you might want to change the context a little bit so when we have this sentence the music you make is amazing for listening to while being on a road trip after five number one hits what will the lyrics of your new road RP hit song be here you got already some visualization of of the situation what is going on um the text is not saying you are talking to an artist um directly but as an understanding of the context language wise this conversation is way more logical to happen uh with an artist than um without an artist and I think this is something where you can get good results um past the um Persona uh interaction with large language models if you can apply that Persona within the way you talk to to to a large language model so here can you see an um engineer prompt made by by me um immediately it shows the different uh sections I'm using XML Tex um because the model I'm using GL Sonet um is uh</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8JRDBpcmjj4?t=1426" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">23:46</a> particularly good with using the XML text so I'm actually giving it some context uh that um that we are wanting to get some lyricss from this uh from this chat after that I'm providing an an set of instructions to generate the lyrics I'm just giving it the task itself um and showing some of the input types we uh we are we will be using um after that I'm starting a new section and you see the input types are just is just a list but for the output format I want each song that it generates to have a certain um elements like a title lyrics um I want a Sean prompt so I can use this to um prompt sunno a music model um so after that I'm asking it also to include some concept and explanation of what what it has done uh just to improve the quality uh of the of the output then I'm giving it some guidelines to get some idea on how I want the lyrics to look and feel um that it should be catchy or or um what the genre should be about and really capture the feel of of the output then I'm providing some quality control just to have it some improvements and and more emphasizing the the the output quality I want I want</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8JRDBpcmjj4?t=1520" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">25:20</a> to get um and after that I'm I'm giving it some Advanced features to um improve further along uh the chat I'm providing it with an example of of an input uh text create a song uh traditional FK song and then I show the uh lyric that that you would get from that input so it has some understanding of what my question um would be and how the output would look and it also includes the shre prompt in this example as well as the an explanation for the concept and and an innovation assessment on how could it be improved and then after all all that context I just asked it to begin and and ask for specific direction or or or or request so now it's uh telling me it's ready to um to help and and and create those lyrics and now when I provide it with a certain input um where I want to ask it for a Disney song um I provide that input and now it generates a high quality lyrics including an an an genre prompt and all the other information we we ask for and as you can see it's very consistent with the styling um the ryes are are pretty good and uh we can use it right away so let me put it in in um in sunno Ai and see</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8JRDBpcmjj4?t=1617" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">26:57</a> what this um what this song uh sounds like and while the lyrics are generating um I'm pasting it in um in sunno um and let's hear if there's some uh some nice uh nice sounding song [Music] all my life been where iall my world too long but there's a voice inside that's growing strong it Whispers that there's somewhere meant to be I Feel It In My Bones a destiny unknown a power searching through revealing something new my is [Music] here well this song is set playing on the background um I would like to thank you all for um for watching this uh this talk um thanks for your attention and um I'm looking forward to see you in the Q&amp;A</p></div></details>
+</div><!--//card-->
+          <div class="card-footer text-muted">
+          </div>
+        </div><!--//card-->
+      </div><!--//col--> 
+
+    </div><!--//row-->
+  <div class="text-center mt-4 mb-2">
+    <a class="btn btn-secondary btn-lg" href="./">Full lineup and tickets</a>
+  </div>
+  </div><!--//container-->
+
+</section><!--//speakers-section-->
+
+
+
+<section id="sponsors-section" class="sponsors-section section">
+  <div class="container">
+    <h3 class="section-heading text-center mb-3">Sponsors &amp; Partners</h3>
+    <div class="section-intro text-center single-col-max mx-auto mb-5">Want to become a sponsor? Get in touch!</div>
+    <div class="row logos justify-content-center">
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://arato.ai/" target="_blank"><img src="../sponsors/arato.png" style="--trim:33%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.comet.com/" target="_blank"><img src="../sponsors/comet.png" style="--trim:31%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.skool.com/ai-productivity-hub/about" target="_blank"><img src="../sponsors/aiproductivityhub.png" style="--trim:27%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.prompthub.us/" target="_blank"><img src="../sponsors/prompt-hub.png" style="--trim:39%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://packtpub.com/" target="_blank"><img src="../sponsors/packt.png" style="--trim:38%" alt=""></a></div>
+      
+    </div><!--//row-->
+    <div class="sponsors-cta text-center pt-5"><a class="btn-primary btn btn-lg" href="mailto:hello@promptengineering.rocks">Become A Sponsor</a></div>
+  </div><!--//container-->
+</section><!--//sponsors-section-->
+
+
+
+
+
+
+
+<footer class="footer py-5 theme-bg-primary">
+    <div class="container text-center">
+
+        <ul class="social-list list-inline mb-4">
+            <li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+            <li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+        </ul>
+
+    </div><!--//container-->
+</footer>
+
+
+<!-- Javascript -->
+<script src="/assets/plugins/popper.min.js"></script>
+<script src="/assets/plugins/bootstrap/js/bootstrap.bundle.js"></script>
+<script src="/assets/plugins/smoothscroll.min.js"></script>
+<script src="/assets/plugins/gumshoe/gumshoe.polyfills.min.js"></script>
+<script src="/assets/js/main.js"></script>
+
+</body>
+</html>

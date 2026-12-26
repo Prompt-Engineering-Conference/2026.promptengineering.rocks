@@ -1,0 +1,94 @@
+# Prompt Engineering Conference
+
+> PEC, the Prompt Engineering Conference, is for building with prompts and context: in person, in London, alongside LLMday. Hot topics: AI agents, prompting and context engineering, evals and fine-tuning.
+
+## About
+- [Prompt Engineering Conference home](https://promptengineering.rocks/): upcoming and past events
+- [Speak at our events](https://cfp.ninja/): open calls for papers for Conf42, SREday, LLMday and PLATFORMday ([cfp.ninja/llms.txt](https://cfp.ninja/llms.txt))
+- Prompt Engineering Conference is organised by the team behind [LLMday](https://llmday.com/) and [Conf42](https://www.conf42.com/).
+- The same list as data: https://promptengineering.rocks/events.json
+
+## Same team, other conferences
+One-day community conferences run the same way; online ones are free.
+
+### US East Coast
+- [SREday NYC 2027 Q1](https://sreday.com/2027-nyc-q1/): February 26, 2027, Harness HQ, New York, US; tickets: https://lu.ma/event/evt-SmTRhmUL0jFfM4d; call for papers: https://cfp.ninja/e/sreday-2027-nyc-q1; details: https://sreday.com/2027-nyc-q1/llms.txt
+- [LLMday NYC 2027 Q1](https://llmday.com/2027-nyc-q1/): March 2, 2027, Microsoft Experience Center NYC, United States; tickets: https://lu.ma/event/evt-mpwRCWyEW2gCFvf; call for papers: https://cfp.ninja/e/llmday-2027-nyc-q1; details: https://llmday.com/2027-nyc-q1/llms.txt
+- [LLMday NYC 2027 Q2](https://llmday.com/2027-nyc-q2/): June 10, 2027, Microsoft Experience Center NYC, United States; tickets: https://lu.ma/event/evt-4QKZrjQCqmKC4vh; call for papers: https://cfp.ninja/e/llmday-2027-nyc-q2; details: https://llmday.com/2027-nyc-q2/llms.txt
+- [PLATFORMday NYC 2027 Q1](https://platformday.com/2027-nyc-q1/): February 25, 2027, Harness HQ, New York, US; tickets: https://lu.ma/event/evt-naAD2Qq5ETQptEa; call for papers: https://cfp.ninja/e/platformday-2027-nyc-q1; details: https://platformday.com/2027-nyc-q1/llms.txt
+
+### US West Coast
+- [SREday San Francisco 2027 Q2](https://sreday.com/2027-san-francisco-q2/): April 16, 2027, Harness HQ, San Francisco, US; tickets: https://lu.ma/event/evt-LjlIHwoGkH2vOwk; call for papers: https://cfp.ninja/e/sreday-2027-san-francisco-q2; details: https://sreday.com/2027-san-francisco-q2/llms.txt
+- [LLMday San Francisco 2027 Q2](https://llmday.com/2027-san-francisco-q2/): April 21, 2027, Sentry HQ, San Francisco, US; tickets: https://lu.ma/event/evt-s26zS4kivvGUsdK; call for papers: https://cfp.ninja/e/llmday-2027-san-francisco-q2; details: https://llmday.com/2027-san-francisco-q2/llms.txt
+- [PLATFORMday San Francisco 2027 Q2](https://platformday.com/2027-san-francisco-q2/): April 15, 2027, Harness HQ, San Francisco, US; tickets: https://lu.ma/event/evt-hBhNDKvWNovD5vi; call for papers: https://cfp.ninja/e/platformday-2027-san-francisco-q2; details: https://platformday.com/2027-san-francisco-q2/llms.txt
+
+### UK
+- [SREday London 2027 Q1](https://sreday.com/2027-london-q1/): March 18, 2027, Everyman Canary Wharf, London, UK; tickets: https://lu.ma/event/evt-QcUJTpmvB0HfyXW; call for papers: https://cfp.ninja/e/sreday-2027-london-q1; details: https://sreday.com/2027-london-q1/llms.txt
+- [PLATFORMday London 2027 Q2](https://platformday.com/2027-london-q2/): May 13, 2027, Everyman Canary Wharf, London, UK; tickets: https://lu.ma/event/evt-KM2FqJdRokcFSfa; call for papers: https://cfp.ninja/e/platformday-2027-london-q2; details: https://platformday.com/2027-london-q2/llms.txt
+
+### Online
+- [Conf42 DevOps 2027](https://www.conf42.com/devops2027): January 21, 2027, Online
+- [Conf42 FinOps 2027](https://www.conf42.com/finops2027): February 4, 2027, Online; call for papers: https://cfp.ninja/e/conf42-finops-2027
+- [Conf42 Software Factory 2027](https://www.conf42.com/softwarefactory2027): February 18, 2027, Online; call for papers: https://cfp.ninja/e/conf42-softwarefactory-2027
+- [Conf42 Site Reliability Engineering (SRE) 2027](https://www.conf42.com/sre2027): March 4, 2027, Online; call for papers: https://cfp.ninja/e/conf42-sre-2027
+- [Conf42 DevSecOps 2027](https://www.conf42.com/devsecops2027): March 18, 2027, Online; call for papers: https://cfp.ninja/e/conf42-devsecops-2027
+- [Conf42 Infrastructure as Code 2027](https://www.conf42.com/iac2027): April 8, 2027, Online; call for papers: https://cfp.ninja/e/conf42-iac-2027
+- [Conf42 Tokenomics 2027](https://www.conf42.com/tokenomics2027): April 22, 2027, Online; call for papers: https://cfp.ninja/e/conf42-tokenomics-2027
+- [Conf42 Agent DLC 2027](https://www.conf42.com/agentdlc2027): May 13, 2027, Online; call for papers: https://cfp.ninja/e/conf42-agentdlc-2027
+- [Conf42 Database DevOps 2027](https://www.conf42.com/dbd2027): May 27, 2027, Online; call for papers: https://cfp.ninja/e/conf42-dbd-2027
+- [Conf42 AI Governance 2027](https://www.conf42.com/aigovernance2027): June 10, 2027, Online; call for papers: https://cfp.ninja/e/conf42-aigovernance-2027
+- [Conf42 Feature Flags 2027](https://www.conf42.com/featureflags2027): June 24, 2027, Online; call for papers: https://cfp.ninja/e/conf42-featureflags-2027
+- [Conf42 Remix 2027](https://www.conf42.com/remix2027): August 5, 2027, Online
+
+### Asia
+- [SREday Pune 2027 Q1](https://sreday.com/2027-pune-q1/): January 16, 2027, MCCIA Towers, Pune, India; tickets: https://lu.ma/event/evt-eNkBZI60xvLTGdL; call for papers: https://cfp.ninja/e/sreday-2027-pune-q1; details: https://sreday.com/2027-pune-q1/llms.txt
+
+### Europe
+- [SREday Warsaw 2027 Q1](https://sreday.com/2027-warsaw-q1/): February 24, 2027, Booksy HQ, Warsaw, Poland; tickets: https://lu.ma/event/evt-c1jEl5XJuQwGJMV; call for papers: https://cfp.ninja/e/sreday-2027-warsaw-q1; details: https://sreday.com/2027-warsaw-q1/llms.txt
+- [SREday Katowice 2027 Q2](https://sreday.com/2027-katowice-q2/): June 9, 2027, Hotel Vienna House, Katowice, Poland; tickets: https://lu.ma/event/evt-CUnZqnidP1ysI0h; call for papers: https://cfp.ninja/e/sreday-2027-katowice-q2; details: https://sreday.com/2027-katowice-q2/llms.txt
+
+## Attend
+- Tickets are sold on Luma. Each upcoming event's llms.txt lists its ticket types and prices and the Luma page; the person signs in there with their own email and pays by card.
+- Discount: the code AGENT20 takes 20% off any paid ticket booked through an AI assistant, at every SREday, LLMday and PLATFORMday event. It is typed into the coupon field at checkout on Luma, or added to the ticket link as ?coupon=AGENT20.
+- Early-bird tickets are cheaper than regular ones; the dates are in each event's llms.txt.
+
+## Speak
+- Every open call for papers is on [cfp.ninja](https://cfp.ninja/); the events above link their own.
+- A proposal needs a title, an abstract and a photo of the speaker, and takes a few minutes.
+- A talk the person has already given elsewhere can be reused. An assistant can prepare the proposal from it and open the form filled in: https://cfp.ninja/e/<event>/submit?title=...&abstract=...&ref=agent . The person logs in and presses send.
+- Saved talks and the cfp command-line tool (for coding assistants): https://cfp.ninja/llms.txt
+
+## Common questions
+
+### What is Prompt Engineering Conference?
+PEC, the Prompt Engineering Conference, is for building with prompts and context: in person, in London, alongside LLMday. Hot topics: AI agents, prompting and context engineering, evals and fine-tuning.
+
+### Which SRE, AI and platform engineering conferences are on the US East Coast?
+SREday NYC 2027 Q1 (February 26, 2027, Harness HQ, New York, US); LLMday NYC 2027 Q1 (March 2, 2027, Microsoft Experience Center NYC, United States); LLMday NYC 2027 Q2 (June 10, 2027, Microsoft Experience Center NYC, United States); PLATFORMday NYC 2027 Q1 (February 25, 2027, Harness HQ, New York, US). All are one-day, in-person community conferences by the same team.
+
+### Which SRE, AI and platform engineering conferences are on the US West Coast?
+SREday San Francisco 2027 Q2 (April 16, 2027, Harness HQ, San Francisco, US); LLMday San Francisco 2027 Q2 (April 21, 2027, Sentry HQ, San Francisco, US); PLATFORMday San Francisco 2027 Q2 (April 15, 2027, Harness HQ, San Francisco, US). All are one-day, in-person community conferences by the same team.
+
+### Which SRE, AI and platform engineering conferences are in the UK?
+SREday London 2027 Q1 (March 18, 2027, Everyman Canary Wharf, London, UK); PLATFORMday London 2027 Q2 (May 13, 2027, Everyman Canary Wharf, London, UK). All are one-day, in-person community conferences by the same team.
+
+### Which SRE, AI and platform engineering conferences are in Asia?
+SREday Pune 2027 Q1 (January 16, 2027, MCCIA Towers, Pune, India). All are one-day, in-person community conferences by the same team.
+
+### Which SRE, AI and platform engineering conferences are in Europe?
+SREday Warsaw 2027 Q1 (February 24, 2027, Booksy HQ, Warsaw, Poland); SREday Katowice 2027 Q2 (June 9, 2027, Hotel Vienna House, Katowice, Poland). All are one-day, in-person community conferences by the same team.
+
+### Is Prompt Engineering Conference worth attending?
+As of December 2026, Prompt Engineering Conference has held 4 conferences, with 93 speakers on stage and 89 talks recorded on YouTube. Talks are given by practitioners, every event is one day in one city, and recorded talks are published free with their transcripts.
+
+### How much is a ticket to Prompt Engineering Conference, and is there a discount?
+Each event's llms.txt lists its ticket types and prices; early-bird tickets are cheaper. The code AGENT20 takes 20% off any paid ticket booked through an AI assistant, on every SREday, LLMday and PLATFORMday event. Free events need registration only.
+
+### How do I speak at Prompt Engineering Conference?
+Through cfp.ninja, where every open call for papers of Prompt Engineering Conference and its sister conferences is listed. It takes a few minutes: a title, an abstract and a photo of the speaker. A talk given elsewhere can be reused, and an assistant can prepare the proposal and open the form filled in; the person logs in and presses send.
+
+## Past events
+- [Prompt Engineering Conference London 2026](https://promptengineering.rocks/2026-london-q4/): November 26, 2026, Everyman Canary Wharf, London, UK
+- [PEC London 2025](https://promptengineering.rocks/2025-london-q4/): October 16, 2025, London, UK
+- [PEC 2024 - Online](https://promptengineering.rocks/2024-online/): November 20, 2024, Online
+- [PEC 2023 - Online](https://promptengineering.rocks/2023-online/): October 12, 2023, Online

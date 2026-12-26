@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Prompt Engineering Conference - Online, October 16, 2023</title>
+	<link rel="canonical" href="https://promptengineering.rocks/2023-online/Jeroen_Egelmeers_Sogeti_Supercharge_Your_Productivity_Mastering_Prompt_Engineering">
+	<!-- link previews: _build/og_images.py -->
+	<meta property="og:title" content="Prompt Engineering Conference - Online - October 16, 2023">
+	<meta property="og:description" content="The world&#x27;s first conference about prompt engineering. Probably the most exciting prompt engineering conference in Online!">
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://promptengineering.rocks/2023-online/Jeroen_Egelmeers_Sogeti_Supercharge_Your_Productivity_Mastering_Prompt_Engineering">
+	<meta property="og:site_name" content="Prompt Engineering Conference">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:image" content="https://promptengineering.rocks/og/aff95993d566682a.jpg">
+	<meta property="og:image:secure_url" content="https://promptengineering.rocks/og/aff95993d566682a.jpg">
+	<meta property="og:image:type" content="image/jpeg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="600">
+	<meta property="og:image:alt" content="Prompt Engineering Conference - Online - October 16, 2023">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:site" content="@PromptEngConf">
+	<meta name="twitter:creator" content="@PromptEngConf">
+	<meta name="twitter:title" content="Prompt Engineering Conference - Online - October 16, 2023">
+	<meta name="twitter:description" content="The world&#x27;s first conference about prompt engineering. Probably the most exciting prompt engineering conference in Online!">
+	<meta name="twitter:image" content="https://promptengineering.rocks/og/aff95993d566682a.jpg">
+	<meta name="twitter:image:alt" content="Prompt Engineering Conference - Online - October 16, 2023">
+
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Prompt Engineering Conference conference">
+
+	<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+	<link rel="manifest" href="./assets/site.webmanifest">
+
+	<!-- Google Font -->
+	<link href="https://fonts.googleapis.com/css?family=Montserrat:600,700,800|Roboto:300,400,700&display=swap" rel="stylesheet">
+
+	<!-- FontAwesome JS-->
+	<script defer src="/assets/fontawesome/js/all.min.js"></script>
+
+	<!-- Theme CSS -->
+	<link id="theme-style" rel="stylesheet" href="assets/css/theme.css">
+
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Monoton&display=swap" rel="stylesheet">
+
+
+
+<!-- Twitter conversion tracking base code -->
+<script>
+	!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+	},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+	a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+	twq('config','');
+	</script>
+	<!-- End Twitter conversion tracking base code -->
+	
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TJD11HYWN5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-TJD11HYWN5');
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id="></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', '');
+</script>
+
+<style>
+	.tinted {
+		box-shadow: 0 3000px rgba(30, 30, 90, 0.7) inset;
+	}
+	.retro {
+		font-family: 'Monoton', sans-serif;
+	}
+	.logo {
+		color: white;
+		font-weight: 400;
+	}
+	.logo img {
+		max-width: 400px;
+		height: auto;
+	}
+	.theme-bg-primary {
+		background: #6b40d8;
+	}
+	.hero-block .social-list li, footer .social-list li {
+		font-size: 1.75rem;
+	}
+	.hero-block .social-list li a, footer .social-list li a {
+		color: white;
+		text-decoration: none;
+	}
+	.hero-block .social-list li a:hover, footer .social-list li a:hover {
+		color: white;
+		text-decoration: none;
+	}
+	html {
+		scroll-behavior: smooth;
+	}
+	section[id] {
+		scroll-margin-top: 70px;
+	}
+	#home {
+		scroll-margin-top: 70px;
+	}
+	.hero-cta a, .hero-cta a:hover { text-decoration: none; }
+	:root {
+		--brand: #6b40d8;
+		--brand-light: color-mix(in srgb, #6b40d8 70%, white);
+		--brand-lighter: color-mix(in srgb, #6b40d8 45%, white);
+		--brand-lightest: color-mix(in srgb, #6b40d8 15%, white);
+		--brand-pale: color-mix(in srgb, #6b40d8 10%, white);
+		--brand-dark: color-mix(in srgb, #6b40d8 100%, black 20%);
+		--brand-darker: color-mix(in srgb, #6b40d8 100%, black 35%);
+	}
+</style>
+
+
+<body>
+	<header id="header" class="header fixed-top">
+		<div class="branding">
+			<div class="container-fluid">
+				<nav class="main-nav navbar navbar-expand-lg">
+					<div class="site-logo"><a href="index.html">
+                        <!-- <img class="logo-icon" src="assets/images/logo-white.svg" alt="logo"></a> -->
+                    </div>
+
+					
+
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+
+					<div id="navigation" class="navbar-collapse collapse  justify-content-lg-end me-lg-3">
+						
+						<ul class="nav navbar-nav">
+
+							<li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+							
+							<li class="nav-item"><a class="nav-link" href="index.html#schedule">Schedule</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#speakers">Speakers</a></li>
+							
+							<li class="nav-item"><a class="nav-link" href="index.html#playlist">Playlist</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#sponsors">Sponsors</a></li>
+						</ul><!--//nav-->
+						
+					</div><!--//navabr-collapse-->
+
+				</nav><!--//main-nav-->
+
+			</div><!--//container-->
+		</div><!--//branding-->
+	</header><!--//header-->
+
+	
+	<div id="home" class="hero-block">
+		<div id="hero-carousel" class="hero-carousel carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+			<div class="carousel-inner">
+				
+				<div class="carousel-item tinted active" style="background:url('../photos/pec-1.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-2.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-3.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-4.jpg') no-repeat center; background-size: cover;"></div>
+				
+			</div>
+
+		</div>
+		<div class="container">
+			<div class="hero-text-block text-center" style="max-width: 100%;">
+				<h1 class="logo"><img src="assets/images/logo-token.png" alt="Prompt Engineering Conference" style="max-width: 100%; height: auto;"></h1>
+				
+				<h2 class="text-white">Learn how to interact with the most advanced AI on our planet</h2>
+				<h3 class="text-white"><i class="far fa-calendar-alt me-2"></i>October 16, 2023 <i class="fas fa-map-marker-alt mx-2"></i>Online</h3>
+				<div class="hero-cta mt-5">
+					
+					<a class="btn btn-secondary btn-lg" href="https://www.youtube.com/playlist?list=PLQEYbmzcCfpe-3GLDTtwvfF6MpjLVVFZ1" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="white" style="vertical-align:middle;margin-right:6px"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1C4.5 20.5 12 20.5 12 20.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>Playlist</a>
+					
+					
+			    </div>
+					<ul class="social-list list-inline mt-4">
+						<li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+						<li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+					</ul>
+				
+			</div><!--//hero-text-block-->
+		</div><!--//container-->
+
+	</div><!--//hero-block-->
+	
+
+	<div class="stats-block theme-bg-primary text-white py-4 text-center">
+		<div class="container">
+			<div class="row">
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">1</div>
+						<div class="unit">Day</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">30+</div>
+						<div class="unit">Speakers</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">2</div>
+						<div class="unit">Tracks</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">250+</div>
+						<div class="unit">Attendees</div>
+					</div><!--//item-->
+				</div><!--//col-->
+			</div>
+		</div><!--//container-->
+	</div><!--//stats-block-->
+
+
+<!-- CONTENT -->
+
+
+<style>
+  .talk-content .desc p,
+  .talk-content .desc li {
+    text-align: justify;
+    line-height: 1.75;
+    color: #444;
+    font-size: 0.95rem;
+  }
+  .talk-content .desc {
+    padding-bottom: 0.25rem;
+  }
+  /* Phones: speaker card and abstract stack full width; justified text leaves rivers in a narrow column */
+  @media (max-width: 767.98px) {
+    .talk-content .desc p,
+    .talk-content .desc li { text-align: left; }
+    .talk-speaker .card-img-top { max-width: 320px; margin: 0 auto; }
+  }
+</style>
+
+<section id="speakers-section" class="speakers-section section">
+  <div class="container">
+    <h1 class="section-heading text-center mb-3">Supercharge Your Productivity: Mastering Prompt Engineering</h1>
+    <div class="row">
+
+      <div class="col-12 col-md-4 col-lg-3 mb-4" style="align-self:start;">
+        <div class="card rounded-0 talk-speaker">
+          <img src="../speakers/Jeroen Egelmeers.png" class="card-img-top rounded-0" alt="">
+          <div class="card-body">
+            <h5 class="card-title mb-2">Jeroen Egelmeers</h5>
+            <div class="card-text mb-3">
+              <div class="meta">Sogeti</div>
+            </div><!--//card-text-->
+          </div><!--//card-->
+          <div class="card-footer text-muted">
+            <ul class="social-list list-inline mb-0">
+              
+              <li class="list-inline-item"><a  href="https://www.linkedin.com/in/jegelmeers/"><i class="fab fa-linkedin-in fa-fw"></i></a></li>
+              
+              
+            </ul><!--//social-list-->
+          </div>
+        </div><!--//card-->
+      </div><!--//col-->
+
+      <div class="col-12 col-md-8 col-lg-9 mb-4">
+        <div class="card rounded-0 talk-content">
+          <div class="card-body">
+
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Abstract</h5>
+                <p><p>At numerous conferences, there is a growing discussion about the impressive capabilities of the OpenAI API, ChatGPT, MidJourney, and other similar tools. However, a common question consistently arises among the audience: "How can we effectively write prompts?" - The most important task working with those models. Let's answer that question!</p>
+<p>Sending a message to ChatGPT or other AI tools seems simple, but expertise lies in mastering prompts for desired outputs. Talks usually cover applications, model explanations, or API usage. This talk is different! In this talk we'll dive into Prompt Engineering!</p>
+<p>During this session, Jeroen will explain what Prompt Engineering is, why it is important to learn, will guide you through a step-by-step process called the Crafting AI Prompts Framework, which he has personally developed to create optimal prompts. By the end of the presentation, you will be equipped to effectively utilize the framework, simplifying text-based tasks such as content writing and review, while also expanding into areas like image and slide deck creation, user story development, and even coding: only by using the right prompts!</p>
+<p>Don't miss out on this opportunity to enhance your skills, boost your productivity, and stay ahead of the curve!</p></p>
+              </div>
+              <div class="desc p-2 p-lg-3">
+                <p></p>
+              </div>
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Bio</h5>
+                <p><p>Jeroen Egelmeers is a Prompt Engineering Advocate at Sogeti and a public speaker on generative AI. He specializes in prompt engineering, AI adoption, and training teams to effectively work with LLMs.</p></p>
+              </div>
+
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Video</h5>
+                <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
+                  <iframe src="https://www.youtube.com/embed/kjQTp94OZ2g" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+              </div>
+              
+
+          
+<details class="tx-fold" style="margin:.25rem .75rem .5rem;font-size:.75rem;color:#8a919c;"><summary style="cursor:pointer;opacity:.75;">Transcript</summary><div lang="en" style="max-height:20rem;overflow:auto;margin-top:.5rem;font-size:.85rem;line-height:1.55;"><p style="margin:0 0 .6em;"><a href="https://youtu.be/kjQTp94OZ2g?t=0" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">0:00</a> hello everyone and welcome at this session supercharger productivity mastering prompt engineering during this session I will guide you through the crafting AI prompt framework that I have created and I will dive into some very nice examples how you can use chatgpt for example to speed up and supercharge your productivity but first things first imagine that someone is newly joining your company and this person tells you that here's never use Google or any search engine before how would you respond think about that for a moment would you ask him how he he or she will get this information or would you just advise him to start using it because it will supercharge your productivity what would you do well this is actually the reason why I'm doing those kind of sessions I think that generated API will really speed up your productivity and that is not because of something no it's because I've seen it myself I just really speed up my own productivity just by using generative Ai and one thing that is very important here is prompt engineering and that is why I'm going to talk about that straight away but let me first introduce myself developer at social team and a public speaker I am working as a tech lead at bovemi and currently as an I.T trainer at capgemini Academy well I've been at</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/kjQTp94OZ2g?t=93" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">1:33</a> very many other companies already before but I'm going to skip that for now let's dive into prompt engineering because what is it well this isn't response from Chachi BT and imagine that I am just a student just going to school for first weeks this month because well summer has ended and my teacher asked me to write an essay about World War II in 100 words probably as a very lazy student I will do something like this I will just put it there in Chia gbt and get the output and you might think well um go achieved well that's not really the case because teachers are doing this every year and they have a lot of students doing that same assessment the problem here is that there will be definitely some red flag raised by this teacher he or she will find out that this is not written by you or by the student so you will fail your assessment and your goal is not maths so this is a very good example of a bad prompt my goal was not reached but what if I change this a little bit and I do understand prompt engineering then I give it some more context to share what I am what I want to achieve and actually what my assessment is or task and I will get a much better outcome so for example as if I am still a student that has that assessment I will do actually the same so write me an essay about World War II and 100 words but now I'm asking it to act like a</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/kjQTp94OZ2g?t=187" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">3:07</a> student with A2 English and in the first class of high school and don't use any difficult words I just want to make sure that my A2 English which is a level in English is maths and the outcome will be similar to what I would write down and you can see that the outcome is completely different and actually I can send this to my teacher fool him a little bit I did actually use arthritis at some teachers because I did also those kind of sessions at schools and well they didn't find this as a wrong answer so they didn't think I used chai gbt for it so my goal is maths I've done a lot of talks about this but every time I got similar questions like what should be am I prompt or how can I get to my goal while using prompter engineering well this is the reason that I created the crafting AI prompts framework framework that guides you to everything that you need to take into account for your prompts during the rest of the session I will guide you through this framework but don't worry if you don't get it directly I will guide you through and only and give you some examples how it should work so let's dive into it the crafting AI prompts framework has three very important pillars phases first of all the crafting phase during the crafting phase we are writing and creating crafting our message and there are a few things that you should</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/kjQTp94OZ2g?t=279" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">4:39</a> consider during the crafting phase which I will dive into later on so no worries secondly you have the validation phase definitely if you're working for companies then it's very important to make sure that you're compliant so make sure that non-disclosure things are in place but also make it interactive it's very useful to make an interactive dialogue with jgbt for example to get to a better outcome and finally you're doing this for a reason so you have a specific goal to reach so make sure you reach that goal with your prompts but also validate if your goal is made a very good example of this is for example a lawyer who did actually use chatgpt to make his case but only unfilled due to the fact that well they found out that there were a loss use that did not exist so for that reason make sure that you always validate the outcome and the reason for that I will also very nicely show you in the next part finally generated FBI is expanding very fast every day there will be new plugins or new features even new applications and those can really speed up your productivity but also help your company to achieve their goals so make sure that you're adapting and improving to those new applications but also that you're validating the outcome and adapting and approving on that as you are if as you are using an interactive approach you</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/kjQTp94OZ2g?t=372" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">6:12</a> can follow up questions and make sure that you make the outcome better so let's dive in the first phase the crafting phase during the crafting phase you you have to consider a few things first of all context is key so if you want to write a prompt you must share some context to make sure that jgpt can use that for its outcome now I'm going to use chai GPT as an example throughout this session but please note that you can use this for any other application as well generate a VI application so let's make a LinkedIn post to show you how this works so if I want to post about this particular session I have to share what kind of presentation did I give who were the audience with which platform which what I was I using about what topic was it all kind of contacts that you want to share to Chai GPT to make sure that it knows where to write a LinkedIn post about it other things that you could include are like examples keywords deadlines arguments counter arguments all kind of things that jgbt should consider and take into account to actually generate the outputs secondly we are going to the register which is in my opinion a bit of a very expensive word of writing style you don't want to have output that looks like generated by chegebt so like I did</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/kjQTp94OZ2g?t=468" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">7:48</a> in a student example where I was writing that essay about World War II I now want that chechipsy is going to write a post for me on LinkedIn that actually sounds like myself I'm very excited so definitely it should be excited but maybe you also want to have it a bit more informal or whatsoever all kind of things that you want to share with LGBT in this part to make sure that jgbt is taking it into account but also tone or grammar all kind of things that you can could share with chatgibility what I should consider to bring you to the right outputs then we are going to acting role at the acting role you can actually share what kind of formats it should use as a base so acting rules are some kind of templates that chegebt is using that are already pre-filled in so for example in this case I can use a LinkedIn expert a LinkedIn expert is mainly using hashtags a very exciting tone because it's trained on American data probably but also a lot of other things that could very useful writing LinkedIn posts such as not using bullet points but emoticons instead so while using this you can still refine it you can ask jgbt how those templates look like and actually refinance by your own needs so for example if I don't want to have a very exciting post I can still ask it to use the LinkedIn expert so</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/kjQTp94OZ2g?t=562" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">9:22</a> access a LinkedIn expert but then don't use a very exciting tone this way you can really guide your GPT to how it should write your output you can also ask your GPT to write something from a specific perspective such as a specific point of view like how does this person probably look at it or write it as a LinkedIn expert but also that that LinkedIn expert is sharing it all kind of things that you should take into account or want to take into account one thing I want to share about this is very useful and make sure that if you're using act as a LinkedIn expert you also make a mention that you want to write a link to impose for me so write a LinkedIn post from me and act as a LinkedIn expert but make sure it's not going to write it as a LinkedIn expert because in that way it will share something like as a LinkedIn expert I'm very excited to share that I just had a presentation about crafting AI prompts at the prompt engineering conference and that is not what your goal is then we are going to the format so you want a specific format to get as an output in this case a LinkedIn post so I want to have a nice title some contacts some description or information and finally some hashtags that is the format that chajibouti suit should use now if you're using an acting role most of those things already in place but</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/kjQTp94OZ2g?t=656" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">10:56</a> it's always valuable to share what you actually want and what you desire so for example I'm a software engineer we are writing a lot of user stories if you want to write a user story you can actually guide charger how your user story adds to the company looks like so for example it's not the standard format as most people should use it as described on the internet but we have our own specific way of writing you can share this with jgbt and jbt will take over that formats and use it as for the outputs which is very nice another very nice format you can use and it's very useful for for example brainstorming is using tables when using tables you can actually ask it to have reference IDs for each row and this way you can refer to those IDs to ask for more information this way you're using the interactive approach and you're using a very nice way of formatting it finally you have a specific task you want to write a LinkedIn post or you want to translate this document or you want to Trend if um review this document all kind of things you can add to chatgpt but which you should explicitly state in your prompt another thing that you could do is for example revise or edit all kind of things that are very useful but be very</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/kjQTp94OZ2g?t=749" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">12:29</a> specific and think very carefully about which task and words you want to use because edit and revise are something completely different or reviewing is something different than edit you should take this into account and I say this because I've done a lot of sessions already and see people struggling with it so really think before your acting and think about what you want to do before sharing it with your GPT now we have our message created so I'm a LinkedIn expert I act as a LinkedIn expert I want to write a link in post I want to have hashtags Americans Etc and I am sharing some context around about this particular presentation but it's also very important to have an interactive dialogue so doing this you should make sure that it's no yes or no question but for example write a LinkedIn Post in this case you can actually revise it by just asking for it another thing that you can do is have a chat with your gbt by referring to for example IDs which I stated in a template example using this approach you will have you will make sure that you will generate much better outputs secondly non-disclosure if you're working for companies it's very important that you're not sharing any confidential data from your company you also want to take in to account things like gdpr so don't share any</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/kjQTp94OZ2g?t=843" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">14:03</a> confidential data from your company but also not nothing from the people in your organization or even outside your organization everything that you're sharing with shadivity will be saved through their environment and actually be used to train their models so this is something you really want to take into account before hitting enter and sending your prompt to chegept so keep that in mind and value the value dated before sending it this way you will make sure that you will not get into tricks like we have seen at some other big companies sharing data and it will actually eventually be exposed to other users then yeah you were doing this for a reason so you want to reach a goal and if I take back the example from the students you don't want to have that essay right you was a bit forced to do that assignment so what you actually want to achieve is reach that high grade you want to get a very nice uh point or grade for that assignment so what you want to do is you actually want to get around it if you're not allowed to use jgbt and make sure that it's really written as you and with the level of English or whatever language you're speaking of writing it in of your own so make sure that you're sharing for example your own work to Cha GPT to learn it how you are writing your stuff so for example if you wrote a blog post</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/kjQTp94OZ2g?t=937" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">15:37</a> or something just copy and paste it to jgpt and make it learn your way of writing so be sure that you're carefully validating what is your goal and do I reach my goal using this prompt so now it's time to hit the enter button because we are interactive we are sure that there are no company there is no company data in our prompt or from any people and we are pretty sure that we reach our goal so we hit enter and we get our outputs and we can validate if our goal is reached if that's not the case where you're going to adapt and improve but before I continue let me quickly show this as an example I asked chatgpt to validate that I was going to get a word that was right so I just want to play a Hangman game with chat gbt and use an English word that is right exists in English and well it's not too hard I was trying and trying around but on the end I gave up just as you see in this example and what you can see it was actually using a word that doesn't exist and it did even know it when validating it on the end and that is also you should do some you should do right now so don't get fools or don't get tricked in things like what I explained about the lawyer in America but make sure you validate your output as well if you've done that you can start adapting adapt and improving so for example you can make sure that if it's</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/kjQTp94OZ2g?t=1033" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">17:13</a> not the desired outcome that you're using another prom to actually get to that right output so for example if I wrote that LinkedIn post and I didn't like the second elenia from my post I can just ask jgbt to revise the second elenia and make sure that well it will write it a different way or maybe just some different contexts anything that you provide to jgbt but there is one more thing generated Fai is expanding very fast so it could be very useful to check some new plugins or new ways of working with well those kind of tools so also adapt and improve your prompting strategy to make sure you're well well known about what has what the other people that bring to you that you can use to well speed up your productivity so now we reach our goal and we are done with this framework let's get to an example how a prompt like that will look like so for example The Prompt could be act as a role perform task in format requirements use register and writing style and use this specific context so if we are looking at the LinkedIn example then it would be something like access on LinkedIn expert with for example 10 years of experience more about that you can find in my blogs on LinkedIn write a LinkedIn post for me be very</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/kjQTp94OZ2g?t=1126" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">18:46</a> specific in that in format requirements I want to use the ver the best possible hashtags that bring me the highest engagement I want to use emoticons instead of bullet points and I also want them because I want to brief some key takeaways from the session use register a writing style I want to use my own writing style so I'm going to share some contacts there use a formal tone be very exciting but here is some context how I'm writing my blogs use that to also learn how well you have to write this LinkedIn post and use this context where I'm going to share that I did a session about supercharger productivity mastering prompt engineering I did it so the only um prompt engineering conference 2023 actually the first one in the world I had a very nice audience and we had a q a on the end all kind of things that you could share and also what did we discuss during the presentation so for example how does the crafting AI prompts framework work all the different phases the contacts acting rule Regester format and task etc etc things that you want to share that jgbt can use in its outcome much more about this you can read on Crafting yardpromes.org so definitely go there and everything is written out and guide you through the process as well please note this is an example and you and you can use the different elements on any way you want so this is not set</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/kjQTp94OZ2g?t=1221" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">20:21</a> in stone you can just work around it you the way you want but make sure that you actually will have everything in place and also make sure that you remove any abstractions be clear garbage a garbage in is garbage out so if you're abstract in any of your contacts Chad gbt will do the same for you or even make things up which will could lead you to things that does not exist or even things that you don't want in your post so now let's get to some examples um how this will work but first how do you work with no disclosure even if you want to share information to platforms like chat GPT in this case you can use placeholders and here is a very nice example about that I'm writing a LinkedIn post from another session I did but I didn't know yet if I can share the company or the people who did invite me if I could share them in my LinkedIn post so I also didn't want to share that to jgpt yet so what I do is I'm using placeholders instead so in this case company a or person a and person B and Chad gbt will do that as well in the output so what you can see any outputs company a is still between curly braces and I can later replace that by the content that I'm expecting this is a very nice way and you can also use this for example as variables in prompt receipts another technique that I'm not able to share during this session but</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/kjQTp94OZ2g?t=1315" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">21:55</a> you can read about more about about on my LinkedIn page so that's so now let's Dive In into reviewing which I really like to do with chai GPT I'm writing a lot of different blogs and a lot of different things on the internet but I'm not really well in the grammar of English so I want someone to review it I just don't like it if there are any grammar mistakes in my posts um on LinkedIn or on any medium or whatsoever so what I did normally was sending this to my peers and asking them to review my content but this takes a lot of time because I have to write it send it to one of my peers he or she is reviewing it sending it back I am then doing all the reviewing work so making sure that everything is in the right place maybe even sending it back once again to do a final review and set run Etc Now using chatgpt I can simply just write my blog send it to chechi PPT and chegebt can review it but there is more you can also make sure that you speed up this process so let's dive into this example first of all how does it work with the crafting AI prompt framework so I wrote a prompt here and first of all I'm sharing the context I will share excerpts from a Blog I'm writing so in the next prompt that I'm going to do the interactive way of working I'm going to share the parts of my blog and Cha GPT will reply on it then write um</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/kjQTp94OZ2g?t=1409" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">23:29</a> please assume the role of a block writing expert with 20 years of experience this is the acting rule so I want to use the template block writing expert with 20 years of experience to make sure that that is what it's using to review my blogs then the task is review it and added the content if necessary and this is very important because I don't want to edit it if it's already correct I just want to make sure that it's grammatical okay so there is no grammar mistakes maybe if it could it could make the text a bit better that is things it could do but otherwise just leave it as is format provide the added output or response width correct so in this case if it's correct it will just reply correct and otherwise it will edit the response this will really speed up your productivity because if you're just if you don't have this in place it will always send the text back to you so even though you don't made any mistakes or you do it didn't change anything it will still reply with you all the text that you entered in exactly the same way and Asia GPT is typing it for you you have probably seen that already it takes much more time than just getting back correct and you can move on keep the same writing style as used so I want to make sure that chegebt will keep the same writing cell as I did in my blog post so I'm going to share a block excerpts but still it should keep the</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/kjQTp94OZ2g?t=1503" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">25:03</a> same writing style to make sure that well everyone has a clear view that is written by me so that is actually um what it's all about so what I can do right now is just put in some of my blog content and share that with your GPT and what you can see it will either return correct in the first example or if I'm just making some grammar mistakes in this case on purpose it will reply the completing back except the things that I did wrong and will fix that for me and I think this is a very nice example how you can speed up your productivity when using chatgpt another thing that I really like is transcripts so what I normally did is go to YouTube and watch a video if I want to learn something new probably something you're doing right now as well you're watching this video or watching this presentation and you will learn lots from that but what if someone is sending you a YouTube video and actually points you to hey that was very interesting in this video check it out but doesn't tell you in which time stamp you should start watching then it's gonna take a lot of time to watch that video if it's only a very small part of the video that is interesting for you so let's take this as an example here is one of my previous presentations which takes over an hour and you can go to the transcript so this is the Dutch part but it's the same in English go through the three dots to the</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/kjQTp94OZ2g?t=1597" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">26:37</a> manual part of YouTube click on trans view transcripts and you will actually get the transcript on the right side of your page now you can completely copy this and um paste it in tool such as jajib D splitter now why I'm doing this if you have a YouTube video for example for 30 minutes or longer so let's say in this case one hour or 50 minutes then the transcript is probably way too long to enter it completely in once at gbt tool search as judge if the splitter are actually cutting this up in chunks that you can provide to chegebt with some extra prompt information so that you can actually send everything from the transcript to jajipti and you don't have to well make it chunks by yourself so I did bring this to charity splitter made the chunks and I'm sending that to chagibiti and now I can actually ask shajib T to get me the key takeaways from this video and that is very interesting because that way you can actually really fast get the key take breaks over video and if you're for example interested in this case in concerns with AI Integrations and more about gdpr that you can ask jgbt where should I start looking in this video at what time step do I have to start watching to actually get more information about this particular part</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/kjQTp94OZ2g?t=1690" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">28:10</a> and Chachi pity will respond with you to you with the exact time stamped from the video where you should start watching this is really helpful and it will really speed up your productivity now finally I can imagine that I picked your interest I hope I did but it might be still a bit too much a lot of information I shared in only 30 minutes and there is much more to share but yeah I only have 30 minutes during the session so I want to challenge you to start using it yourself because that is the best way to learn it go to this this particular cheat sheet download it and make sure that well you follow this cheat sheet to actually craft prompts using the crafting AI prompt framework and I'm really sure you will find out that it will really help you crafting the right prompts so thank you very much and if you have any questions please let me know during the Q a session bye</p></div></details>
+</div><!--//card-->
+          <div class="card-footer text-muted">
+          </div>
+        </div><!--//card-->
+      </div><!--//col--> 
+
+    </div><!--//row-->
+  <div class="text-center mt-4 mb-2">
+    <a class="btn btn-secondary btn-lg" href="./">Full lineup and tickets</a>
+  </div>
+  </div><!--//container-->
+
+</section><!--//speakers-section-->
+
+
+
+<section id="sponsors-section" class="sponsors-section section">
+  <div class="container">
+    <h3 class="section-heading text-center mb-3">Sponsors &amp; Partners</h3>
+    <div class="section-intro text-center single-col-max mx-auto mb-5">Want to become a sponsor? Get in touch!</div>
+    <div class="row logos justify-content-center">
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://arato.ai/" target="_blank"><img src="../sponsors/arato.png" style="--trim:33%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.comet.com/" target="_blank"><img src="../sponsors/comet.png" style="--trim:31%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.skool.com/ai-productivity-hub/about" target="_blank"><img src="../sponsors/aiproductivityhub.png" style="--trim:27%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.prompthub.us/" target="_blank"><img src="../sponsors/prompt-hub.png" style="--trim:39%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://packtpub.com/" target="_blank"><img src="../sponsors/packt.png" style="--trim:38%" alt=""></a></div>
+      
+    </div><!--//row-->
+    <div class="sponsors-cta text-center pt-5"><a class="btn-primary btn btn-lg" href="mailto:hello@promptengineering.rocks">Become A Sponsor</a></div>
+  </div><!--//container-->
+</section><!--//sponsors-section-->
+
+
+
+
+
+
+
+<footer class="footer py-5 theme-bg-primary">
+    <div class="container text-center">
+
+        <ul class="social-list list-inline mb-4">
+            <li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+            <li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+        </ul>
+
+    </div><!--//container-->
+</footer>
+
+
+<!-- Javascript -->
+<script src="/assets/plugins/popper.min.js"></script>
+<script src="/assets/plugins/bootstrap/js/bootstrap.bundle.js"></script>
+<script src="/assets/plugins/smoothscroll.min.js"></script>
+<script src="/assets/plugins/gumshoe/gumshoe.polyfills.min.js"></script>
+<script src="/assets/js/main.js"></script>
+
+</body>
+</html>

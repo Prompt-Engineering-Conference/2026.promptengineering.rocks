@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Sjoerd Tiemensma & Goda Go: Lessons learned from teaching & building AI Second Brain | Prompt Engineering Conference London 2025 Q4</title>
+	<link rel="canonical" href="https://promptengineering.rocks/2025-london-q4/Sjoerd_Tiemensma__Goda_Go_TwoFeetUp__AI_Productivity_Hub_Lessons_learned_from_teaching__building_AI_">
+	<!-- link previews: _build/og_images.py -->
+	<meta property="og:title" content="Sjoerd Tiemensma &amp; Goda Go: Lessons learned from teaching &amp; building AI Second Brain | Prompt Engineering Conference London">
+	<meta property="og:description" content="**Over 18 months**, JarvisJr evolved from a naive *“search everything”* chatbot into an intelligent memory agent that **decides when to search**. Built around the **CODE framework** (Capture...">
+	<meta property="og:type" content="article">
+	<meta property="og:url" content="https://promptengineering.rocks/2025-london-q4/Sjoerd_Tiemensma__Goda_Go_TwoFeetUp__AI_Productivity_Hub_Lessons_learned_from_teaching__building_AI_">
+	<meta property="og:site_name" content="Prompt Engineering Conference">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:image" content="https://promptengineering.rocks/og/d80d3e2ae982c077.jpg">
+	<meta property="og:image:secure_url" content="https://promptengineering.rocks/og/d80d3e2ae982c077.jpg">
+	<meta property="og:image:type" content="image/jpeg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="675">
+	<meta property="og:image:alt" content="Sjoerd Tiemensma &amp; Goda Go: Lessons learned from teaching &amp; building AI Second Brain | Prompt Engineering Conference London">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:site" content="@PromptEngConf">
+	<meta name="twitter:creator" content="@PromptEngConf">
+	<meta name="twitter:title" content="Sjoerd Tiemensma &amp; Goda Go: Lessons learned from teaching &amp; building AI Second Brain | Prompt Engineering Conference London">
+	<meta name="twitter:description" content="**Over 18 months**, JarvisJr evolved from a naive *“search everything”* chatbot into an intelligent memory agent that **decides when to search**. Built around the **CODE framework** (Capture...">
+	<meta name="twitter:image" content="https://promptengineering.rocks/og/d80d3e2ae982c077.jpg">
+	<meta name="twitter:image:alt" content="Sjoerd Tiemensma &amp; Goda Go: Lessons learned from teaching &amp; building AI Second Brain | Prompt Engineering Conference London">
+
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="**Over 18 months**, JarvisJr evolved from a naive *“search everything”* chatbot into an intelligent memory agent that **decides when to search**. Built around the **CODE framework** (Capture...">
+
+	<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=6c076a468c">
+	<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png?v=6cfbabe03d">
+	<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=e531c130f6">
+	<link rel="manifest" href="./assets/site.webmanifest?v=7dcecc9c23">
+
+	<!-- Google Font -->
+	<link rel="stylesheet" href="/assets/css/fonts.css?v=ac4f21e544">
+
+	<!-- FontAwesome JS-->
+	<link rel="stylesheet" href="/assets/css/icons.css?v=25ca3d318d">
+
+	<!-- Theme CSS -->
+	<link id="theme-style" rel="stylesheet" href="/assets/css/theme.css?v=fe79d8a2eb">
+
+
+
+
+
+<script>/* analytics load after the page is shown (venue wifi) */function _later(f){addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(f)})}</script>
+<!-- Twitter conversion tracking base code -->
+<script>
+	!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+	},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+	a=t.getElementsByTagName(n)[0],_later(function(){a.parentNode.insertBefore(u,a)}))}(window,document,'script');
+	twq('config','');
+	</script>
+	<!-- End Twitter conversion tracking base code -->
+	<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "VideoObject",
+ "name": "Lessons learned from teaching & building AI Second Brain",
+ "description": "Over 18 months, JarvisJr evolved from a naive *“search everything”* chatbot into an intelligent memory agent that decides when to search. Built around the CODE framework (Capture, Organize, Distill, Express), it transformed from technically impressive but contextually inefficient into genuinely useful. Results: - 3× faster responses - 80% cost reduction - Actual context understanding Goda Go and Sjoerd Tiemensma share hard-won lessons from building an AI Second Brain and onboarding 200+ community members along the way: - Why *“smart context”* beats traditional RAG—AI that thinks before it searches - The breakthrough that cut setup time from 60 minutes to under 10 - Scaling & modular system design that adapts from one user to supporting teams with privacy and access controls - How MCP and Supabase Edge Functions transformed the architecture - The hardest problem: teaching AI when to forget, not just remember - What users actually requested: control over magic, not more magic",
+ "thumbnailUrl": [
+  "https://promptengineering.rocks/2025-london-q4/teasers/Sjoerd%20Tiemensma%20%26%20Goda%20Go.png",
+  "https://i.ytimg.com/vi/0hW9Hc5SYL0/hqdefault.jpg"
+ ],
+ "embedUrl": "https://www.youtube.com/embed/0hW9Hc5SYL0",
+ "url": "https://promptengineering.rocks/2025-london-q4/Sjoerd_Tiemensma__Goda_Go_TwoFeetUp__AI_Productivity_Hub_Lessons_learned_from_teaching__building_AI_.html",
+ "inLanguage": "en",
+ "publisher": {
+  "@type": "Organization",
+  "name": "Prompt Engineering Conference",
+  "url": "https://promptengineering.rocks/"
+ },
+ "uploadDate": "2025-11-20T09:00:00+01:00",
+ "recordedAt": {
+  "@type": "Event",
+  "@id": "https://promptengineering.rocks/2025-london-q4/#event",
+  "name": "Prompt Engineering Conference London 2025 Q4",
+  "url": "https://promptengineering.rocks/2025-london-q4/",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Everyman Canary Wharf",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "London",
+    "streetAddress": "Crossrail Place, Canary Wharf, Level -2, E14 5AR, London, UK",
+    "addressCountry": "UK"
+   }
+  },
+  "startDate": "2025-10-16T09:00:00+01:00",
+  "endDate": "2025-10-16"
+ },
+ "author": [
+  {
+   "@type": "Person",
+   "name": "Sjoerd Tiemensma",
+   "worksFor": {
+    "@type": "Organization",
+    "name": "TwoFeetUp"
+   },
+   "sameAs": "https://www.linkedin.com/in/sjoerd-tiemensma-67aa703a/"
+  },
+  {
+   "@type": "Person",
+   "name": "Goda Go",
+   "worksFor": {
+    "@type": "Organization",
+    "name": "AI Productivity Hub"
+   },
+   "sameAs": "https://www.linkedin.com/in/godago/"
+  }
+ ],
+ "keywords": [
+  "Prompt Engineering Conference",
+  "Prompt Engineering Conference London 2025 Q4"
+ ],
+ "transcript": "So the conference you had technical talks, you had insightful talks about mental health. So we really try to cover from different angles. Maybe some of you got a sense that we myself and short actually go way back to the prompt engineering, prompt hacking and we both actually met in a discord community from Sanders. Sanders is not yet here but he's coming. So from learnprompting.org and we were first contributor. So this is how we go way back to that a lot of things changed and we went diff explore different ways with LLMs and now we lead a community which is called AI productivity hub. So basically we will talk more about our goal but I also have a YouTube channel where I cover commentary on AI and also automations and building such things like AI second brain and recently started dabbing into venture capital. So if any of you have any great ideas and building stuff I'm very curious to hear as well. Okay short. >> Yes. Hi, I'm short and three years ago like we met each other and I stumbled into AI when JBT came out and since then I've been just fascinated by it carved my own route in in the world of AI and I've been building stuff with the help of AI that makes use of AI and that's basically what I've been doing for the past 3 years and I do that as an AI engineer as well as like at the community and I share my learnings there and we build cool stuff that we can share with people and just learn from one another. >> So we looked through and almost like really when we just started collaborating I think the same problem was true back then it's true now and you heard a lot about context engineering memory engineering I personally like memory engineering very much so the problem is this LLMs are generic without context it's duh and I like to use this analogy that if you hire the most intelligent person the best designer in the world the best consultant in your business, throw money at the problem, you get a person, good luck. But if they are like okay so what we are working on and you say no context go invent me the best business make me millions that just simply doesn't work with humans and that doesn't work with LLMs. So I think that is clear that we have generic solutions if we don't bring context. Now the goal that we've been working on and narrow down is enable people to own and bring personal context to LLMs. So the enable part is exactly what we are going to talk also with Bart is like how do you build communities like you all here are because of communities we met because of the communities and enabling people to own their context own their data. This is a little bit comes from my background working with big data. But like I think the fundamental be belief is that every single person, every employer and a business should have their own kind of system and they own their context and data. And we have community members who are like oh I have all my chats in charge GPT and I got blocked because I tried to prompt hack and that's gone. three years of information gone and I'm not even touching sensitive information, proprietary information and we are going to talk how do we bring personal context to any LLM and this is where yeah so I don't know how many of you know this concepts of second brain any hands yeah familiar okay so Thiago for famously let's say I think even in his book established this framework of capture organized distill Express and it works but now with LLM's in coming into the picture it's like you really need to rethink it from ground up and when we look at this framework we really like if you look from the data perspective so we need to collect data we need to somehow store and process that data and actually turn raw data into context and then enable AI models to use that context just jumping in at any Yeah. No, I think like old method of like the second brain, you would have to collect data and know when to decide when you would actually want to store it and then have a system of labeling it. And I don't know about you guys, but for me that takes way too much effort. Although I do really love the idea of being able to collect all of that information and then having it at my fingertips, useful when I want to use it, but not put in the effort to store everything. And I think that's a pretty common theme for a lot of people. If you look at for example lots of people have building like cool notion templates or like obsidian like complex setups like different ways to store all that information but then it falls apart when you realize oh when I actually want to store something in a useful way where I can later reuse that it takes a ton of effort and that's something where LLMs can come in and AI models and just different techniques can come in to make that significantly easier. >> Yeah. So basically over time we were rethinking like how does AI second brain works and what are the components because we are these type of AI second brain users who are like I set up obsidian I set up notion I'm going to be organized I have all the labels two weeks later and I'm have 30 bookmarks and nothing works and I give up okay every you guys are nodding right >> okay so you know the problem we don't have to drill on that and this is just basically an example the approach and what we try to give every day people who actually want to get into AI who want to use these chat models in a simple way but bring their context. So we have this like funny example for you. So if you go to any of your Chad GPT claude anything what you use if you ask something like what should I gift short as a gift or what should I buy to my partner my dad's birthday is coming and I promise to you the next slide we didn't fabricate that was real answer so just like drum rolls the answer for example with the AI second brain system we get that based on my search through your memory right I found extensive information about short and the number one gift idea that it was suggesting was any 10 pro subscription. >> Very fitting, >> right? So basically in essence we imagine a world where every single person when we use LLMs is able to bring their own context. So everything is manageable. But now there is a lot of challenges with that of course. But before we go into what people want and what we heard from people that we teach automation and community members, let's Oh yeah. So sorry I forgot but if you don't have any context either in 90% of the cases or 99 LLM is going to just give you something. It's the way it's programmed is like to please you. We know all about that. So it will come up with some generic thing or this is in this case it's claude in the best case scenario thanks you for pron you for giving me context so it again we come back that you need that context >> so how it started >> spaghetti automations >> so this is not na then this is >> obviously >> yeah no so this was early 2024 so I think this version so basically you need to capture the data somewhere and Okay, what options do I have to interact with it? I don't really know any code. By now, I do luckily, but back then I had no clue. So, I was just like only using visual builders. I didn't know what chat interface to use. So, like Telegram is accessible. OpenAI has a bunch of models. OpenAI can manage conversation history. So, there's like a bunch of different options there. But the systems like on the standardization really wasn't there at all. Now you have a bunch of layers that make it significantly easier to do this. But back then you had to plug in every single part, manage the conversation history yourself. If you want the model to use tools, then you need to upload these JSON schemas to the model and instead of just copying and pasting an MCP into it. Same with so for example when it calls a tool and you need to provide the response yourself and then you need to pull then you need to keep checking in whether it's actually done whether the model has read it and is starting to like want to give you a response so you need to have all these super complicated steps basically because the APIs and everything wasn't as mature as it is now and then I was just focused on trying to get like a first version to work it operated but I wouldn't really say that this could operate like work properly for anyone like it's more of a tech demo than anything that it's really useful. >> Yeah. And the way it really started because we were like collaborating all the time and it started from because I had the system running and every conversation I have with people. I'm like oh yeah I just press on my phone action button on iPhone Telegram pops in and I have LLM with all my context and it remembers who I am and I can just ask information and store that information. So that's back in the day right 2024 like years ago and people were like oh my god like what is this like I want this I don't want to go into dashboards I just want to communicate so this way we were like okay so how can we teach this to people to do it themselves and enable that capability to build such a solutions if you don't see something in the market that instead of waiting till 2025 late 25 for this that you build it yourself and obviously for us ourselves to And so we come back to this. What do people actually want as like with context in using LLMs? I can give you like how many of Joe Rogan podcast. Nice. Okay. Matthew Mccani was on his podcast and they had I think like 30 minutes conversation about that. They're like, \"Oh, like these chat bots are useless and Makani wants his writing, his context and his but that's not existing.\" And Joe's, yeah, nobody's building that. And I'm like literally listening. I'm like, what are you talking about? So I think it's still niche. How many of you have your personal context system that you bring to any LLM or interface? One person too. Yeah, you got it too. >> But some context is not quite as business. >> Yeah. >> Okay. So again, reference spaghetti automations, right? where people had to go through templates and I think it was pretty popular with make to set it up and we found out that if system doesn't work probably 99% of the time it is human error copying API key wrong putting wrong settings yeah know it was a pain this was an absolute pain like for us I think we spend more time debugging this stuff for other people than it took to build the thing like for myself originally >> so that was a lesson as well >> but of course you'd learn a lot, right? So from the from somebody who goes through that process, we learn and then we are like how can we make it a process that you can have that system super quickly and basically one of the solutions that we ended up is automated setup for workflow automation. I still don't see that much of that circling around but basically you get Do you want to take over? >> Yeah, sure. Yeah. It's basically an automated setup for like a cleaner, more simplified like more mature version of what we just saw where it like runs with just calls API of like the no code tool. In this case, it's make again, but it just like as a user click a few buttons and it guides you through the process and instead of having to map like all kinds of different pieces of information and then having to click on some specific module and then pasting some value, this process is like much much more safe. like it validates certain stuff along the way. So if you click on continue, it checks like, hey, does the API key actually work or not? Do you make any mistakes here or there? And in about 5 to 10 minutes, people have the whole setup done instead of it was first like I think well over an hour for most people >> and probably on a zoom call walking through and teaching at the same time. So this setup is basically the end user like I want you to imagine like from the end user's perspective that we get all the workflows all the automations the database setup the whole like edge function structures in superbase everything is set up through just providing like credentials API just few steps here and we just click next next paste things and everything is running right and then >> we get them that they actually experience it first and then we can the next question is what people want is What now? I can do so much. >> Yeah. Yeah. Just a quick addition. So, this is built in 98% with cloud code and it's also just a little fun fact. When you have these tools to enable you to solve a bunch of issues for you, then like I can build this and it took a bit of time, but like in a weekend project, I've built this and that's really nice thing because then I can share so much more with others and that's something that like is enabled by AI as well. Just a little side load. It's like every time it's like this flywheel of just AI enabling you to do more. >> Yeah. Okay. So then for what people want, obviously people wanted to easy set up. They don't want blueprints. They don't want workflows. They are like just give it to me. It works and then let's personalize it to me. Let's add tools to me. The next thing people we found out that people are like I'm sitting on like years of documentation, files, bookmarks and stuff like that. So how that works because in the AI second brain knowledge like you interact and that everything gets remembered but what if you want to add a lot of information and files right so then of course the knowledge base. >> Yep. Yeah. So I built the knowledge base for the community to use and it's all built on open source platforms. So like anyone especially with like personal context personal data or business data you would want it to be in your own control and you don't just want to send it over to America to OpenAI to any other company and you want to have that control yourself. So I basically build a stack that's built purely on open-source platforms that people can copy and paste and it provides yeah a dashboard where you can just click on open. You can have like folders where you dump in information. You get one remote MCP server. You just paste the remote MCP server into CGBT into cloud into whatever or like your local system if you want to and it works. You can access your data. It can modify it. It can search it. You just have your MCP server that gives access to your personal context. >> Yeah. And I teased some of you about the prompt engineering conference. So we have all this rich context. Maybe you missed some sessions. Of course you can get slides. Of course you can get recording. But what about if you get URL that you go to claude and you just connect that knowledge base of prompt engineering conference and then you can just chat what are the learnings and stuff like that. So that's coming to you guys. Okay. So next thing like the >> question to share that >> if you share on social media that prompt engineering conference was the best thing you attended then I think we can make a deal. >> Okay. The other thing is from the AI second brain the capture like people have and this we know from teaching people automations when they share their screens I promise you it's like around 80 tabs and bookmarks and people really try to organize themselves but what always comes okay I'm just scrolling browsing like instead of me taking a lane going to cloud or telegram sending that I want to remember this what's the easiest way for me to capture so we've been exploring different solutions so you can see for example I built a chrome extension that on any website on a YouTube video and on LinkedIn because save button on LinkedIn is annoying. So I built what that you have like now save button and basically it cleans up extracts all the information and that immediately is in my AI second brain and I can just say what are the last LinkedIn posts that I've been reading about what can I learn from this what are next ideas right so stuff like that we as I said we both build but this is what people also ask like how different elements and just one more thing before we move to what people want is that this code framework work and I see it that working with businesses and startups and especially also now in venture capital if you really need a to gain anything from AI I think there was also presenter saying 9 to5 like AI projects fail and really if you dig deeper in reports about this implementation of AI projects what you're going to find and this phenomena that actually if you take your workflows your processes your tools and you just try to sprinkle air on top this is when you get really bad results but if you take domain expertise person and bring AI engineer and you go okay we know nothing let's how we would build this whole process from ground up and rethink so basically this is what we are trying to achieve with our code framework and AI second brain completely rethinking like the ways you capture yeah so another what people want and I think it's a little bit of a car phenomena because if back in the days when everyone was riding horses you would ask do you want a car? People would say want faster horses. I hear this that with people want visual interfaces of their AI second brain knowledge. Like there I think people are very used to the obsidian or notion interfaces but what I found and like we build it right but what I found that I build it I'm like oh that's cool like I can see what I captured and I never look at it again. Like I literally use that as a context in a workflow on the go. I don't have time if I need to share link that's useful but people want that and we will probably explore ways to deliver that but I think in the future we will have our context we will have that trust that we can trust that it remembers everything and we will just bring it on memory management so this is what any person who works with context and brings their kind of builds knowledge base and as to bring let's say AI I second brain memory management that what happens after 3 months using system like the project that you did a month ago maybe is not relevant what about a duplicate information we don't want to pollute AI systems like these hey test is this working like testing new tools like you actually want to delete that what about creating knowledge capsules what about creating a memo that always references all the factual information about you so we are basically exploring all this archive forgetfulness Right. And the last thing what people wanted is an so we the same AI second brain what we did in make and that's for very beginner the beginner people to get into automation to because make is like been there around it's simple but anybody who really wants to break it and build it and explore goes for NA10 and this is what community been asking and we built exactly the same system in N10. You want to touch on that? >> Yeah for sure. Yeah. So like here we still see it's complicated but that's handling all of the telegram stuff and the fun part is that little part up top there's seven copies of those and those all handle the complexity and that's all the tools that the agent has but that's also if you want to plug it into cloud like those are turned into the MCP server and those like little bits of four modules each are basically where all of the magic happens in this system and yeah like there was very big demand from the community to have this And also it's a really nice addition because this also means like with the MCP server you can connect it to a local LLM but you can also like with NAN since you can run it locally you can run this whole automation on your own system too which is a really nice addition. So if you want to have the 100% local version then with this you can achieve it where you have zero like you could plug out your Ethernet cable turn off your Wi-Fi and still be able to use it. >> Yeah. And by the way, the same AI second brain we explored for individual people but also for companies bringing it to Slack like having access control security and all that. So this I think the concept in itself and fra"
+}</script>
+	
+<meta name="build" content="8fa5744946b5">
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script>_later(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-TJD11HYWN5';document.head.appendChild(s)})</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-TJD11HYWN5');
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', '');
+</script>
+
+<style>
+	.tinted {
+		box-shadow: 0 3000px rgba(30, 30, 90, 0.7) inset;
+	}
+	.retro {
+		font-family: 'Monoton', sans-serif;
+	}
+	.logo {
+		color: white;
+		font-weight: 400;
+	}
+	.logo img {
+		max-width: 400px;
+		height: auto;
+	}
+	.theme-bg-primary {
+		background: #6b40d8;
+	}
+	.hero-block .social-list li, footer .social-list li {
+		font-size: 1.75rem;
+	}
+	.hero-block .social-list li a, footer .social-list li a {
+		color: white;
+		text-decoration: none;
+	}
+	.hero-block .social-list li a:hover, footer .social-list li a:hover {
+		color: white;
+		text-decoration: none;
+	}
+	html {
+		scroll-behavior: smooth;
+	}
+	section[id] {
+		scroll-margin-top: 70px;
+	}
+	#home {
+		scroll-margin-top: 70px;
+	}
+	.hero-cta a, .hero-cta a:hover { text-decoration: none; }
+	:root {
+		--brand: #6b40d8;
+		--brand-light: color-mix(in srgb, #6b40d8 70%, white);
+		--brand-lighter: color-mix(in srgb, #6b40d8 45%, white);
+		--brand-lightest: color-mix(in srgb, #6b40d8 15%, white);
+		--brand-pale: color-mix(in srgb, #6b40d8 10%, white);
+		--brand-dark: color-mix(in srgb, #6b40d8 100%, black 20%);
+		--brand-darker: color-mix(in srgb, #6b40d8 100%, black 35%);
+	}
+	.header {
+		/* a heavier frost (Marek 2026-10-13): at 12px, headings scrolling under the bar showed as a dark smudge */
+		background: rgba(20, 28, 37, 0.62) !important;
+		backdrop-filter: blur(30px) saturate(140%);
+		-webkit-backdrop-filter: blur(30px) saturate(140%);
+		border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+	}
+  /* speaker cards and the talk page's speaker / abstract boxes as frosted grey glass panes over a soft aurora (Marek
+     2026-10-14, option A of Desktop "speaker-glass-shards-2026-10-14"; buttons and icons keep their old design).
+     Opt-in: the section gets .spk-glass and a <div class="spk-aurora">. Phones skip the blur (dozens of blurred cards are
+     heavy there) and use a slightly more opaque grey, which reads the same over the already-blurred aurora. */
+  .spk-glass { position: relative; isolation: isolate; overflow: clip; }
+  .spk-aurora { position: absolute; inset: 0; z-index: -1; pointer-events: none; filter: blur(60px);
+    background: radial-gradient(40% 30% at 10% 12%, color-mix(in srgb, var(--brand) 40%, transparent), transparent 70%),
+      radial-gradient(35% 28% at 88% 10%, rgba(245,158,11,.30), transparent 70%),
+      radial-gradient(40% 30% at 72% 52%, rgba(20,184,166,.20), transparent 70%),
+      radial-gradient(42% 30% at 18% 62%, color-mix(in srgb, color-mix(in srgb, var(--brand) 45%, #ec4899) 30%, transparent), transparent 70%),
+      radial-gradient(40% 28% at 85% 90%, color-mix(in srgb, var(--brand) 30%, transparent), transparent 70%); }
+  .spk-glass .card { background: rgba(226,227,232,.5); border: 1px solid rgba(255,255,255,.72); border-radius: 26px; overflow: hidden;
+    -webkit-backdrop-filter: blur(24px) saturate(160%); backdrop-filter: blur(24px) saturate(160%);
+    box-shadow: 0 18px 44px rgba(30,15,40,.14), inset 0 1px 0 rgba(255,255,255,.9), inset 0 -1px 0 rgba(255,255,255,.3); }
+  .spk-glass .card-img-top { background: transparent; padding: 12px 12px 0; }
+  .spk-glass .card-footer { background: transparent; border-top: 0; }
+  /* readability first (Marek 2026-10-14): long text sits on a near-white pane, like the speaker pop-up's reading area,
+     and the company line goes darker than Bootstrap's muted grey */
+  .spk-glass .talk-content { background: rgba(247,247,250,.86); }
+  .spk-glass .card .meta { color: #3d3a40; }
+  .spk-glass .social-list a { color: #0a66c2; }   /* LinkedIn's own blue: the lighter theme blue is 2.5:1 on the glass */
+  /* LinkedIn as a frosted bubble on the headshot's rim (Marek 2026-10-20), on the event page's speaker cards and on the
+     talk pages. The headshot disks sit low in the square (centre 50% / 60%, radius ~36.5%), so 75% / 88% is the rim at
+     about five o'clock. Two LinkedIns: side by side, both lower right. Frosted white, the "in" in the brand colour. */
+  .spk-pic { position: relative; margin: 12px 12px 0; }
+  .spk-glass .spk-pic .card-img-top { padding: 0; }
+  .spk-li { position: absolute; left: 75%; top: 88%; transform: translate(-50%, -50%); width: 40px; height: 40px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center; color: var(--brand); font-size: 1.05rem; text-decoration: none;
+    background: rgba(255,255,255,.81); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+    border: 2px solid rgba(255,255,255,.95); box-shadow: 0 2px 10px rgba(0,0,0,.08); transition: background .2s; }
+  .spk-li.spk-li-left { left: 25%; }
+  .spk-li:hover, .spk-li:focus { background: rgba(255,255,255,.9); color: var(--brand); }
+  @media (max-width: 767.98px) { .spk-pic { margin: 8px 8px 0; } .spk-li { width: 34px; height: 34px; font-size: .92rem; } }
+  @media (max-width: 767.98px) {
+    .spk-glass .card { -webkit-backdrop-filter: none; backdrop-filter: none; background: rgba(232,233,238,.66); border-radius: 20px;
+      box-shadow: 0 10px 26px rgba(30,15,40,.12), inset 0 1px 0 rgba(255,255,255,.9); }
+    .spk-glass .card-img-top { padding: 8px 8px 0; }
+    .spk-glass .talk-content { background: rgba(248,248,250,.92); }
+  }
+</style>
+
+
+<body>
+	<header id="header" class="header fixed-top">
+		<div class="branding">
+			<div class="container-fluid">
+				<nav class="main-nav navbar navbar-expand-lg">
+					<div class="site-logo"><a href="index.html">
+                        <!-- <img class="logo-icon" src="assets/images/logo-white.svg?v=318fd0dbf1" alt="logo"></a> -->
+                    </div>
+
+					
+
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+
+					<div id="navigation" class="navbar-collapse collapse  justify-content-lg-end me-lg-3">
+						
+						<ul class="nav navbar-nav">
+
+							<li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#schedule">Schedule</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#speakers">Speakers</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#venue">Venue</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#playlist">Playlist</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#sponsors">Sponsors</a></li>
+						</ul><!--//nav-->
+						
+					</div><!--//navabr-collapse-->
+
+				</nav><!--//main-nav-->
+
+			</div><!--//container-->
+		</div><!--//branding-->
+	</header><!--//header-->
+
+	
+	<div id="home" class="hero-block">
+		<div id="hero-carousel" class="hero-carousel carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+			<div class="carousel-inner">
+				
+				<div class="carousel-item tinted active" style="background:url('../photos/pec-2.webp?v=d30e78b4a3') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-3.webp?v=dd1e70bd37') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-4.webp?v=9b68514cfd') no-repeat center; background-size: cover;"></div>
+				
+			</div>
+
+		</div>
+		<div class="container">
+			<div class="hero-text-block text-center" style="max-width: 100%;">
+				<h1 class="logo"><img src="/assets/images/logo-token.webp?v=02456e7de4" alt="Prompt Engineering Conference" style="max-width: 100%; height: auto;"></h1>
+				
+				<h2 class="text-white">Learn how to interact with the most advanced AI on our planet</h2>
+				<h3 class="text-white"><i class="far fa-calendar-alt me-2"></i>October 16, 2025 <i class="fas fa-map-marker-alt mx-2"></i>London, UK</h3>
+				<div class="hero-cta hero-cta-row">
+					
+					<ul class="social-list list-inline" style="margin:0;">
+						<li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+						<li class="list-inline-item me-3"><a href="mailto:hello@promptengineering.rocks"><i class="fas fa-envelope fa-fw"></i></a></li>
+						<li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+					</ul>
+					
+					<a class="btn btn-secondary btn-lg cta-right" href="https://www.youtube.com/playlist?list=PLQEYbmzcCfpdgo4z4htF2elNKqzwEbDIM" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="white" style="vertical-align:middle;margin-right:6px"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1C4.5 20.5 12 20.5 12 20.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>Playlist</a>
+					
+			    </div>
+				
+			</div><!--//hero-text-block-->
+		</div><!--//container-->
+
+	</div><!--//hero-block-->
+	
+
+	<div class="stats-block theme-bg-primary text-white py-4 text-center">
+		<div class="container">
+			<div class="row">
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">1</div>
+						<div class="unit">Day</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						
+						
+						<div class="number">35</div>
+						<div class="unit">Speakers</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">3</div>
+						<div class="unit">Tracks</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">250+</div>
+						<div class="unit">Attendees</div>
+					</div><!--//item-->
+				</div><!--//col-->
+			</div>
+		</div><!--//container-->
+	</div><!--//stats-block-->
+
+
+<!-- CONTENT -->
+
+
+<style>
+  .talk-content .desc p,
+  .talk-content .desc li {
+    text-align: justify;
+    line-height: 1.75;
+    color: #444;
+    font-size: 0.95rem;
+  }
+  .talk-content .desc {
+    padding-bottom: 0.25rem;
+  }
+  /* Phones: speaker card and abstract stack full width; justified text leaves rivers in a narrow column */
+  @media (max-width: 767.98px) {
+    .talk-content .desc p,
+    .talk-content .desc li { text-align: left; }
+    .talk-speaker .spk-pic { max-width: 320px; margin: 8px auto 0; }
+  }
+  /* Keynote / Workshop pill before the title, same as the schedule (index.html) */
+  /* AEO (2026-12-12): who, where and when in one plain line under the title; the video as a plain link under the player */
+  /* 2026-12-14: the line is hidden for people (the speaker card and the header already say it), still in the HTML for bots */
+  .aeo-hidden { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
+  /* Long titles (2026-12-14): lines of even length instead of one full line and a leftover word or two, in a narrower
+     column; a very long title steps down a size, on phones a mid-length one too */
+  .talk-title { max-width: 920px; margin-left: auto; margin-right: auto; text-wrap: balance; line-height: 1.25; }
+  .talk-title.is-long { font-size: 1.9rem; }
+  @media (max-width: 767.98px) { .talk-title.is-mid { font-size: 1.6rem; } .talk-title.is-long { font-size: 1.45rem; } }
+  .talk-yt-link { display: inline-block; margin-top: .6rem; font-size: .85rem; font-weight: 600; color: var(--brand); text-decoration: none; }
+  .talk-yt-link:hover, .talk-yt-link:focus { color: #222; text-decoration: none; }
+  .kn-pill { display: inline-block; background: var(--brand); color: #fff; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: .45em; letter-spacing: .06em; text-transform: uppercase; padding: 3px 10px; border-radius: 999px; margin-right: 10px; vertical-align: middle; line-height: 1.4; }
+</style>
+
+<section id="speakers-section" class="speakers-section section spk-glass">
+  <div class="spk-aurora" aria-hidden="true"></div>
+  <div class="container">
+    <h1 class="section-heading talk-title is-mid text-center mb-4">Lessons learned from teaching & building AI Second Brain</h1>
+    <p class="talk-line aeo-hidden">Talk by Sjoerd Tiemensma & Goda Go (TwoFeetUp & AI Productivity Hub) at Prompt Engineering Conference London 2025 Q4, October 16, 2025, London.</p>
+    <div class="row">
+
+      <div class="col-12 col-md-4 col-lg-3 mb-4" style="align-self:start;">
+        <div class="card talk-speaker">
+          <div class="spk-pic"><img src="../speakers/Sjoerd Tiemensma & Goda Go.webp?v=96ac032458" class="card-img-top rounded-0" alt="Sjoerd Tiemensma & Goda Go"><a class="spk-li spk-li-left" target="_blank" rel="noopener" href="https://www.linkedin.com/in/sjoerd-tiemensma-67aa703a/" aria-label="Sjoerd Tiemensma & Goda Go on LinkedIn"><i class="fab fa-linkedin-in"></i></a><a class="spk-li" target="_blank" rel="noopener" href="https://www.linkedin.com/in/godago/" aria-label="Sjoerd Tiemensma & Goda Go on LinkedIn"><i class="fab fa-linkedin-in"></i></a></div>
+          <div class="card-body">
+            <h5 class="card-title mb-2">Sjoerd Tiemensma & Goda Go</h5>
+            <div class="card-text mb-3">
+              <div class="meta">TwoFeetUp & AI Productivity Hub</div>
+            </div><!--//card-text-->
+          
+<details class="tx-fold" style="margin:.25rem .75rem .5rem;font-size:.75rem;color:#8a919c;"><summary style="cursor:pointer;opacity:.75;">Transcript</summary><div lang="en" style="max-height:20rem;overflow:auto;margin-top:.5rem;font-size:.85rem;line-height:1.55;"><p style="margin:0 0 .6em;"><a href="https://youtu.be/0hW9Hc5SYL0?t=6" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">0:06</a> So the conference you had technical talks, you had insightful talks about mental health. So we really try to cover from different angles. Maybe some of you got a sense that we myself and short actually go way back to the prompt engineering, prompt hacking and we both actually met in a discord community from Sanders. Sanders is not yet here but he's coming. So from learnprompting.org and we were first contributor. So this is how we go way back to that a lot of things changed and we went diff explore different ways with LLMs and now we lead a community which is called AI productivity hub. So basically we will talk more about our goal but I also have a YouTube channel where I cover commentary on AI and also automations and building such things like AI second brain and recently started dabbing into venture capital. So if any of you have any great ideas and building stuff I'm very curious to hear as well. Okay short.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/0hW9Hc5SYL0?t=69" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">1:09</a> &gt;&gt; Yes. Hi, I'm short and three years ago like we met each other and I stumbled into AI when JBT came out and since then I've been just fascinated by it carved my own route in in the world of AI and I've been building stuff with the help of AI that makes use of AI and that's basically what I've been doing for the past 3 years and I do that as an AI engineer as well as like at the community and I share my learnings there and we build cool stuff that we can share with people and just learn from one another. &gt;&gt; So we looked through and almost like really when we just started collaborating I think the same problem was true back then it's true now and you heard a lot about context engineering memory engineering I personally like memory engineering very much so the problem is this LLMs are generic without context it's duh and I like to use this analogy that if you hire the most intelligent person the best designer in the world the best consultant in your business, throw money at the problem, you get a person, good luck. But if they are like okay so what we are working on and you say no context go invent me the best business make me millions that just simply doesn't work with humans and that doesn't work with LLMs.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/0hW9Hc5SYL0?t=145" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">2:25</a> So I think that is clear that we have generic solutions if we don't bring context. Now the goal that we've been working on and narrow down is enable people to own and bring personal context to LLMs. So the enable part is exactly what we are going to talk also with Bart is like how do you build communities like you all here are because of communities we met because of the communities and enabling people to own their context own their data. This is a little bit comes from my background working with big data. But like I think the fundamental be belief is that every single person, every employer and a business should have their own kind of system and they own their context and data. And we have community members who are like oh I have all my chats in charge GPT and I got blocked because I tried to prompt hack and that's gone.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/0hW9Hc5SYL0?t=200" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">3:20</a> three years of information gone and I'm not even touching sensitive information, proprietary information and we are going to talk how do we bring personal context to any LLM and this is where yeah so I don't know how many of you know this concepts of second brain any hands yeah familiar okay so Thiago for famously let's say I think even in his book established this framework of capture organized distill Express and it works but now with LLM's in coming into the picture it's like you really need to rethink it from ground up and when we look at this framework we really like if you look from the data perspective so we need to collect data we need to somehow store and process that data and actually turn raw data into context and then enable AI models to use that context just jumping in at any Yeah. No, I think like old method of like the second brain, you would have to collect data and know when to decide when you would actually want to store it and then have a system of labeling it.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/0hW9Hc5SYL0?t=270" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">4:30</a> And I don't know about you guys, but for me that takes way too much effort. Although I do really love the idea of being able to collect all of that information and then having it at my fingertips, useful when I want to use it, but not put in the effort to store everything. And I think that's a pretty common theme for a lot of people. If you look at for example lots of people have building like cool notion templates or like obsidian like complex setups like different ways to store all that information but then it falls apart when you realize oh when I actually want to store something in a useful way where I can later reuse that it takes a ton of effort and that's something where LLMs can come in and AI models and just different techniques can come in to make that significantly easier.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/0hW9Hc5SYL0?t=313" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">5:13</a> &gt;&gt; Yeah. So basically over time we were rethinking like how does AI second brain works and what are the components because we are these type of AI second brain users who are like I set up obsidian I set up notion I'm going to be organized I have all the labels two weeks later and I'm have 30 bookmarks and nothing works and I give up okay every you guys are nodding right &gt;&gt; okay so you know the problem we don't have to drill on that and this is just basically an example the approach and what we try to give every day people who actually want to get into AI who want to use these chat models in a simple way but bring their context. So we have this like funny example for you. So if you go to any of your Chad GPT claude anything what you use if you ask something like what should I gift short as a gift or what should I buy to my partner my dad's birthday is coming and I promise to you the next slide we didn't fabricate that was real answer so just like drum rolls the answer for example with the AI second brain system we get that based on my search through your memory right I found extensive information about short and the number one gift idea that it was suggesting was any 10 pro subscription.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/0hW9Hc5SYL0?t=390" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">6:30</a> &gt;&gt; Very fitting, &gt;&gt; right? So basically in essence we imagine a world where every single person when we use LLMs is able to bring their own context. So everything is manageable. But now there is a lot of challenges with that of course. But before we go into what people want and what we heard from people that we teach automation and community members, let's Oh yeah. So sorry I forgot but if you don't have any context either in 90% of the cases or 99 LLM is going to just give you something. It's the way it's programmed is like to please you. We know all about that. So it will come up with some generic thing or this is in this case it's claude in the best case scenario thanks you for pron you for giving me context so it again we come back that you need that context &gt;&gt; so how it started &gt;&gt; spaghetti automations &gt;&gt; so this is not na then this is &gt;&gt; obviously &gt;&gt; yeah no so this was early 2024 so I think this version so basically you need to capture the data somewhere and Okay, what options do I have to interact with it? I don't really know any code. By now, I do luckily, but back then I had no clue. So, I was just like only using visual builders. I didn't know what chat interface to use. So, like Telegram is accessible. OpenAI has a bunch of models. OpenAI can manage conversation history. So, there's like a bunch of different options there. But the systems like on the standardization really wasn't there at all. Now you have a</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/0hW9Hc5SYL0?t=483" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">8:03</a> bunch of layers that make it significantly easier to do this. But back then you had to plug in every single part, manage the conversation history yourself. If you want the model to use tools, then you need to upload these JSON schemas to the model and instead of just copying and pasting an MCP into it. Same with so for example when it calls a tool and you need to provide the response yourself and then you need to pull then you need to keep checking in whether it's actually done whether the model has read it and is starting to like want to give you a response so you need to have all these super complicated steps basically because the APIs and everything wasn't as mature as it is now and then I was just focused on trying to get like a first version to work it operated but I wouldn't really say that this could operate like work properly for anyone like it's more of a tech demo than anything that it's really useful.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/0hW9Hc5SYL0?t=536" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">8:56</a> &gt;&gt; Yeah. And the way it really started because we were like collaborating all the time and it started from because I had the system running and every conversation I have with people. I'm like oh yeah I just press on my phone action button on iPhone Telegram pops in and I have LLM with all my context and it remembers who I am and I can just ask information and store that information. So that's back in the day right 2024 like years ago and people were like oh my god like what is this like I want this I don't want to go into dashboards I just want to communicate so this way we were like okay so how can we teach this to people to do it themselves and enable that capability to build such a solutions if you don't see something in the market that instead of waiting till 2025 late 25 for this that you build it yourself and obviously for us ourselves to And so we come back to this. What do people actually want as like with context in using LLMs? I can give you like how many of Joe Rogan podcast.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/0hW9Hc5SYL0?t=599" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">9:59</a> Nice. Okay. Matthew Mccani was on his podcast and they had I think like 30 minutes conversation about that. They're like, "Oh, like these chat bots are useless and Makani wants his writing, his context and his but that's not existing." And Joe's, yeah, nobody's building that. And I'm like literally listening. I'm like, what are you talking about? So I think it's still niche. How many of you have your personal context system that you bring to any LLM or interface? One person too. Yeah, you got it too. &gt;&gt; But some context is not quite as business. &gt;&gt; Yeah. &gt;&gt; Okay. So again, reference spaghetti automations, right? where people had to go through templates and I think it was pretty popular with make to set it up and we found out that if system doesn't work probably 99% of the time it is human error copying API key wrong putting wrong settings yeah know it was a pain this was an absolute pain like for us I think we spend more time debugging this stuff for other people than it took to build the thing like for myself originally &gt;&gt; so that was a lesson as well &gt;&gt; but of course you'd learn a lot, right?</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/0hW9Hc5SYL0?t=671" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">11:11</a> So from the from somebody who goes through that process, we learn and then we are like how can we make it a process that you can have that system super quickly and basically one of the solutions that we ended up is automated setup for workflow automation. I still don't see that much of that circling around but basically you get Do you want to take over? &gt;&gt; Yeah, sure. Yeah. It's basically an automated setup for like a cleaner, more simplified like more mature version of what we just saw where it like runs with just calls API of like the no code tool. In this case, it's make again, but it just like as a user click a few buttons and it guides you through the process and instead of having to map like all kinds of different pieces of information and then having to click on some specific module and then pasting some value, this process is like much much more safe. like it validates certain stuff along the way. So if you click on continue, it checks like, hey, does the API key actually work or not? Do you make any mistakes here or there? And in about 5 to 10 minutes, people have the whole setup done instead of it was first like I think well over an hour for most people &gt;&gt; and probably on a zoom call walking through and teaching at the same time.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/0hW9Hc5SYL0?t=742" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">12:22</a> So this setup is basically the end user like I want you to imagine like from the end user's perspective that we get all the workflows all the automations the database setup the whole like edge function structures in superbase everything is set up through just providing like credentials API just few steps here and we just click next next paste things and everything is running right and then &gt;&gt; we get them that they actually experience it first and then we can the next question is what people want is What now? I can do so much. &gt;&gt; Yeah. Yeah. Just a quick addition. So, this is built in 98% with cloud code and it's also just a little fun fact. When you have these tools to enable you to solve a bunch of issues for you, then like I can build this and it took a bit of time, but like in a weekend project, I've built this and that's really nice thing because then I can share so much more with others and that's something that like is enabled by AI as well. Just a little side load. It's like every time it's like this flywheel of just AI enabling you to do more.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/0hW9Hc5SYL0?t=805" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">13:25</a> &gt;&gt; Yeah. Okay. So then for what people want, obviously people wanted to easy set up. They don't want blueprints. They don't want workflows. They are like just give it to me. It works and then let's personalize it to me. Let's add tools to me. The next thing people we found out that people are like I'm sitting on like years of documentation, files, bookmarks and stuff like that. So how that works because in the AI second brain knowledge like you interact and that everything gets remembered but what if you want to add a lot of information and files right so then of course the knowledge base. &gt;&gt; Yep. Yeah. So I built the knowledge base for the community to use and it's all built on open source platforms. So like anyone especially with like personal context personal data or business data you would want it to be in your own control and you don't just want to send it over to America to OpenAI to any other company and you want to have that control yourself. So I basically build a stack that's built purely on open-source platforms that people can copy and paste and it provides yeah a dashboard where you can just click on open. You can have like folders where you dump in information. You get one remote MCP server. You just paste the remote MCP server into CGBT into cloud into whatever or like your local system if you want to and it works. You can access your data. It can modify it. It can search it. You just have your MCP server that gives access to your personal context.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/0hW9Hc5SYL0?t=895" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">14:55</a> &gt;&gt; Yeah. And I teased some of you about the prompt engineering conference. So we have all this rich context. Maybe you missed some sessions. Of course you can get slides. Of course you can get recording. But what about if you get URL that you go to claude and you just connect that knowledge base of prompt engineering conference and then you can just chat what are the learnings and stuff like that. So that's coming to you guys. Okay. So next thing like the &gt;&gt; question to share that &gt;&gt; if you share on social media that prompt engineering conference was the best thing you attended then I think we can make a deal. &gt;&gt; Okay. The other thing is from the AI second brain the capture like people have and this we know from teaching people automations when they share their screens I promise you it's like around 80 tabs and bookmarks and people really try to organize themselves but what always comes okay I'm just scrolling browsing like instead of me taking a lane going to cloud or telegram sending that I want to remember this what's the easiest way for me to capture so we've been exploring different solutions so you can see for example I built a chrome extension that on any website on a YouTube video and on LinkedIn because save button on LinkedIn is annoying. So I built what that you have like now save button and basically it cleans up extracts all the information and that immediately is in my AI second brain and I can just say what are the last LinkedIn posts that I've been reading about what can I learn from this what are next ideas right so stuff like that we as I said we both build but this is what people also ask</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/0hW9Hc5SYL0?t=988" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">16:28</a> like how different elements and just one more thing before we move to what people want is that this code framework work and I see it that working with businesses and startups and especially also now in venture capital if you really need a to gain anything from AI I think there was also presenter saying 9 to5 like AI projects fail and really if you dig deeper in reports about this implementation of AI projects what you're going to find and this phenomena that actually if you take your workflows your processes your tools and you just try to sprinkle air on top this is when you get really bad results but if you take domain expertise person and bring AI engineer and you go okay we know nothing let's how we would build this whole process from ground up and rethink so basically this is what we are trying to achieve with our code framework and AI second brain completely rethinking like the ways you capture yeah so another what people want and I think it's a little bit of a car phenomena because if back in the days when everyone was riding horses you would ask do you want a car? People would say want faster horses. I hear this that with people want visual interfaces of their AI second brain knowledge. Like there I think people are very used to the obsidian or notion interfaces but what I found and like we build it right but what I found that I build it I'm like oh that's cool like I can see what I captured and I never look at it again.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/0hW9Hc5SYL0?t=1079" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">17:59</a> Like I literally use that as a context in a workflow on the go. I don't have time if I need to share link that's useful but people want that and we will probably explore ways to deliver that but I think in the future we will have our context we will have that trust that we can trust that it remembers everything and we will just bring it on memory management so this is what any person who works with context and brings their kind of builds knowledge base and as to bring let's say AI I second brain memory management that what happens after 3 months using system like the project that you did a month ago maybe is not relevant what about a duplicate information we don't want to pollute AI systems like these hey test is this working like testing new tools like you actually want to delete that what about creating knowledge capsules what about creating a memo that always references all the factual information about you so we are basically exploring all this archive forgetfulness Right. And the last thing what people wanted is an so we the same AI second brain what we did in make and that's for very beginner the beginner people to get into automation to because make is like been there around it's simple but anybody who really wants to break it and build it and explore goes for NA10 and this is what community been asking and we built exactly the same system in N10. You want to touch on that?</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/0hW9Hc5SYL0?t=1169" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">19:29</a> &gt;&gt; Yeah for sure. Yeah. So like here we still see it's complicated but that's handling all of the telegram stuff and the fun part is that little part up top there's seven copies of those and those all handle the complexity and that's all the tools that the agent has but that's also if you want to plug it into cloud like those are turned into the MCP server and those like little bits of four modules each are basically where all of the magic happens in this system and yeah like there was very big demand from the community to have this And also it's a really nice addition because this also means like with the MCP server you can connect it to a local LLM but you can also like with NAN since you can run it locally you can run this whole automation on your own system too which is a really nice addition. So if you want to have the 100% local version then with this you can achieve it where you have zero like you could plug out your Ethernet cable turn off your Wi-Fi and still be able to use it.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/0hW9Hc5SYL0?t=1226" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">20:26</a> &gt;&gt; Yeah. And by the way, the same AI second brain we explored for individual people but also for companies bringing it to Slack like having access control security and all that. So this I think the concept in itself and framework is there we just need to like constantly rethinking and getting feedback for what people want. And with that Bart I want to ask you come here. So everyone Bart please. So Bart with any especially the community. So you grew it's in absolutely incredible job. So simple question you hear a lot from all the community members. What do people want the ones who built and the ones who use AI? &gt;&gt; So to take one step back what people want right now we are pushing very hard on the education side. So just last night we had a workshop here in London.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/0hW9Hc5SYL0?t=1275" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">21:15</a> 100 people showed up and we taught them the basics and that ended with building a simple AI agent as well. So after four hours they were able to build their first agent that you could talk to that could manage your calendar that could send out emails on your behalf etc. So yeah people are hungry to learn how to work with this technology and how to build it and we are able to provide very simple building blocks for them to do. People who are working with AI we get continuous requests for adding like the latest models for adding like new features. We're always keeping track of that. So, usually if a new model is released, we should be able to offer it within a few days. That's very quick. We have a usual release cycle is every week. That's the benefit of being an open platform, right? And you can even access it before it's being released. We have a test version that you can access a week before it's being deployed to the rest of the world. So, we have that. On the new features side, we just released a text to workflow builder. A lot of people were experimenting with that already in the community and you must have seen it. people building this on claw and on open AI selling it even as add-ons as it's great right we look to see what people are making and we don't replicate stuff just to put them out of business but obviously this was something that we were planning to do for a long time but we learned that text to workflow is not a simple problem and especially not if you build a feature that is aimed for 80% at new or like young users if you generate a workflow that has issues it's going to leave them more confused than if you don't build a workflow for them. So we took a lot of time to be very like careful and mindful like how do people build workflows,</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/0hW9Hc5SYL0?t=1368" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">22:48</a> visualize the process as it goes, very carefully plug in the right variables and I think now we reached the point where we're very happy to release it and I think just yesterday morning we released it to 100% of the cloud users. So if you're on cloud you can now go and try it out and it's pretty cool. It's not a fast thing but it it works really well and it's impressively good. Was it on the wish list? It's a subscription. Yeah. Yeah. I have it. Yeah. So yeah, those are the things that that we see. &gt;&gt; I had a pleasure and thank you Bart for inviting me to Berlin Builder event. So if you liked this event, these guys do really awesome events as well and we had this conversation about this dilemma that we would shortface in the communities and I bet many of you when you learn things here you want to share you want to talk with people or maybe you even educating your teams or I don't know staff at your work. There is this problem that you want to share the like the latest the complexity right technical stuff but then 90% usually of the audience is more like a beginner. So how from everything what you do and learn how do you find a balance between super technical we could have showed back end of edge functions and how the database works and like metadata embeddings and stuff like that but like how do you balance between beginners that it's not too overwhelming and also advanced.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/0hW9Hc5SYL0?t=1452" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">24:12</a> &gt;&gt; You gave away the answer by mentioning builders billin the event that we just did. So that was the first time we had a multi-track event where we had a track for new users, for advanced users, and for enterprise users as well because yeah, we did learn with all our meetups that we're getting more and more a mix of people and you cannot just start with a super technical story and we are aiming more to provide inspirational talks, platform overviews to explain how the stuff works on a high level. A workflow like this, we would break that down into a more you you could create architecture around this too, right? And you did this to a degree by using subworkflows, but you can break this down even further and make the highlevel functionality obvious. And then you can dive in deeper and deeper as as long as the audience follows you. So that's a good trick to to do. So yeah, the way to educate them is by having separate tracks for different audiences. But also one thing that we really like to do is live builds. So instead of showing the final version of what you built and obviously this took you a very long time, we like to show people like to do it step by step and explain how we do it and just take your time to to talk them through it.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/0hW9Hc5SYL0?t=1520" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">25:20</a> &gt;&gt; Do you do any live workshops? &gt;&gt; Last night we had one. Yeah, that was a beginner workshop and we are now developing intermediate and advanced workshops as well. So the idea is you could step in at any of the levels that works for you and the first one was based like it's very basic like how does stuff work? what's the canvas, how do nodes work, etc. The next workshop will focus more on AI agents. So, it will teach you how to build an agent using tools and memory and sub workflows and all that using agent tools as well. So, now agents can call other agents and create way more complex scenarios. Obviously, I don't need to explain you, right? But you do not want one agent to handle every issue in your in your scenario, but you want to have dedicated processes for that. So, that's what the intermediate workshop will do. And then later next year we'll work on a more advanced one which will also includes like high performance computing. How do you set up efficient workflows? What kind of tools do you need for that?</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/0hW9Hc5SYL0?t=1575" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">26:15</a> &gt;&gt; Okay. So one last question from my side and this is being maybe selfish. So you know with short we get such a huge pleasure from teaching people for seeing how giving them really like independence and we have couple of our community members. So you just had David presenting on stage is incredible. Vicki has launched her own startup with a little bit help from two little helpers. But seeing the impact and all this knowledge what you guys have today, you can empower somebody to inspire to get into AI to get to this wave and demystify it a bit. But there is this question like how do you build successful community momentum like that &gt;&gt; especially at NA10. Now by the way unicorn status congratulations. Did you guys know that this is German unicorn?</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/0hW9Hc5SYL0?t=1624" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">27:04</a> So yeah, so how do you build successful communities? What can we also do better at prompt engineering conference? &gt;&gt; So to begin with, I only just arrived so I can't really judge anything you you conference. &gt;&gt; Excellent. &gt;&gt; I think the &gt;&gt; you missed out. &gt;&gt; Sorry, this is my third event in three days. So I'm like so I think two key ingredients of what we do is one we build culture not numbers. So my team is very aware of what we want to do is build a place that people can relate to. We want to be visible. We want to have give people the opportunity to connect with us both online and in person. So I think that's like secret number one. Make don't be like an anonymous company like all the big ones out there. Secret number two I think would be and I know I lost my train of thoughts. Yeah, we're looking more and more. We are not trying to decide where the community should go, but we're watching the community like what is happening there. And a really good example is that of that is our new ambassador in Amsterdam, Maralisa. She suggest suggested hosting co-working sessions where we just rent space and provide drinks and snacks and bring people together. And that way they can have an efficient time, but also they can show each other what they're working on and answer questions. And we did this twice now. And the last one was in Berlin the day after the Build Berlin events and it was brilliant like this.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/0hW9Hc5SYL0?t=1707" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">28:27</a> You've been to meetups, right? And you're not going to be walking around with your laptop open because that's just awkward. But at a co-working session, you by nature you have your stuff with you and people were having a great time. They were just like sharing information and they were like copying workflows and giving them to each other. And I think we are going to expand on that. So now that we've seen that this works, it's easy for us to amplify this and ask our ambassadors to to roll this out. and we're watching for other activities like that. So just don't try to set the rules but just follow what your community wants to do. &gt;&gt; Okay, Bart, thank you so much. Do you have any questions for us? This is last session, your last chance else we meet at the bar. No questions. &gt;&gt; I don't know. I have lots of question. &gt;&gt; Hi. So I really like the idea of the ambassadors and the working session. So, as you spoke, things come to my head and I'm thinking, I hope they do it in the weekend because I'm working during the week and I'm in Swindon. You probably never heard of that town, so they'll never come to us. Do I need to travel to to to London? And then I said, maybe I should become an ambassador and do it in Swindon because otherwise nobody's ever going to come there. So, I have all of these things. What's what can you expand a little bit more on your ambassador?</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/0hW9Hc5SYL0?t=1780" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">29:40</a> &gt;&gt; Sure. Yeah. So, right now the ambassador program is still pretty modest. We have 35 people on the team. For end of next year, we have a goal of expanding that to 1,000 ambassadors worldwide. And so we're looking at doing 10 meetups a day by that time. So yeah, we will have more locations, but obviously we will need to focus on like the larger like the concentrations of users. So like a place like London makes sense, Madrid and Europe and North America we're looking at. And anyone who's interested can take a look on our website. Just Google NAN Ambassador Program. you'll find an outline of the program and how to apply. But yeah, be aware that for now we are very strategically choosing the locations where we want our ambassadors to be. So first we're filling all the capitals in Europe, all like the state capitals in the United States. Next quarter we're moving to Asia and after that I think we're going to expand to Eastern Europe and South and Africa as well. Yeah. Another it doesn't need to be in person, right? There's also ambassadors who organize online hangouts. So there's been for example like the German community hangouts which is not limited to Germany but just German speakers anywhere. So you can do that kind of thing as well. Maybe this is again me encouraging you to think outside the box because everyone is doing meetups doesn't mean that's the best thing for you to do or for this community to keep doing either.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/0hW9Hc5SYL0?t=1859" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">30:59</a> &gt;&gt; But you came here now you have bunch of new friends. So here you go. &gt;&gt; I like it. &gt;&gt; I saw question. Okay. I'm now back to MC stuff. By the way, somebody was like, "Oh, good luck going doing MCPing." &gt;&gt; Yeah. So, I've noticed Olama is moving like towards the clouds and on the homepage use the cloud and they're bugging me to use their clouds and they want to make money somehow. So, is that going to happen to N8? Are you going to push the users to use more enterprise or something like that or are it going to be open source? Wait, this is the time to think, right? &gt;&gt; No. So, yeah, we have this conversation a lot and especially after closing the this our series C, people are concerned about the free self-hosted version going away. It's not going away. It's the cornerstone of our entire marketing cycle. We are very aware that this helps product adoption and word of mouth. And actually, most of our enterprise users start as individual enthusiasts doing self-hosted. And no, it will not go anywhere.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/0hW9Hc5SYL0?t=1924" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">32:04</a> &gt;&gt; Okay, I think with that happy note, give a little bit of applause to us. Thank you. Thank you, sir. Thank you, Bart, for coming. Okay, so this is the end, but there are some beers. So, basically, who runs first gets it. So, there are some drinks. We want to hang out, get some food. It's dinner time. We are going to network talk. We are not going away. For those who are like strong and standing, we have location where we gather for like after after drinks. So you're going to see that in a discord. So you should have QR code, but I don't have it. So you are on a discord group. Okay. So we will make Maxim shout the location and then you guys join. Okay.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/0hW9Hc5SYL0?t=1968" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">32:48</a> But we are here so just grab us. Okay. So I hope that you enjoyed. We tried this first time. So, thank you. Thank you. Thank you all so much for taking your time.</p></div></details>
+</div><!--//card-->
+          
+        </div><!--//card-->
+      </div><!--//col-->
+
+      <div class="col-12 col-md-8 col-lg-9 mb-4">
+        <div class="card talk-content">
+          <div class="card-body">
+
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Abstract</h5>
+                <p><p><strong>Over 18 months</strong>, JarvisJr evolved from a naive <em>“search everything”</em> chatbot into an intelligent memory agent that <strong>decides when to search</strong>.</p>
+<p>Built around the <strong>CODE framework</strong> (Capture, Organize, Distill, Express), it transformed from technically impressive but contextually inefficient into genuinely useful.</p>
+<p><strong>Results:</strong></p>
+<ul>
+<li>3× faster responses  </li>
+<li>80% cost reduction  </li>
+<li>Actual context understanding</li>
+</ul>
+<p><strong>Goda Go</strong> and <strong>Sjoerd Tiemensma</strong> share hard-won lessons from building an AI Second Brain and onboarding 200+ community members along the way:</p>
+<ul>
+<li>Why <em>“smart context”</em> beats traditional RAG—AI that thinks before it searches  </li>
+<li>The breakthrough that cut setup time from <strong>60 minutes to under 10</strong>  </li>
+<li>Scaling &amp; modular system design that adapts from one user to supporting teams with privacy and access controls  </li>
+<li>How <strong>MCP</strong> and <strong>Supabase Edge Functions</strong> transformed the architecture  </li>
+<li>The hardest problem: teaching AI <strong>when to forget</strong>, not just remember  </li>
+<li>What users actually requested: <strong>control over magic</strong>, not more magic
+```</li>
+</ul></p>
+              </div>
+              
+              
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Bio</h5>
+                <p><p><strong>Sjoerd Tiemensma</strong> is an AI engineer and automation specialist based in Arnhem, Netherlands. Without any coding background initially, Sjoerd built a career creating practical AI solutions for businesses, specializing in automations and agent systems that deliver real value. He builds custom AI tools, including a multi-agent marketing platform featured on Dutch television. Sjoerd runs the "Use AI" newsletter with over 2,000 readers, writes for AI Report (the largest Dutch AI publication), and co-runs the AI Productivity Hub community with Goda, where they teach practical automation and help people implement AI tools that actually save time.</p>
+<p><strong>Goda Go</strong> is a YouTube creator (100K+ subscribers), TEDx speaker, and co-organizer of the Prompt Engineering Conference. Based in Berlin, she co-founded the AI Productivity Hub with Sjoerd Tiemensma to help non-technical business owners and professionals implement AI without coding. Goda trives to transform how solopreneurs use AI for productivity by creating scalable &amp; secure modular memory systems. Her background spans architecture, product marketing, and entrepreneurship, bringing a unique perspective to making AI practical and accessible. She specializes in AI automation, memory systems, and teaching business owners to move from overwhelmed by AI tools to confidently implementing them.</p></p>
+              </div>
+              
+
+              
+              
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Video</h5>
+                
+                <div class="" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
+                  
+                  <button type="button" aria-label="Play video"
+                    data-src="https://www.youtube-nocookie.com/embed/0hW9Hc5SYL0?autoplay=1"
+                    onclick="var f=document.createElement('iframe');f.src=this.dataset.src;f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;f.style.cssText='position:absolute;top:0;left:0;width:100%;height:100%;border:0;';this.replaceWith(f);"
+                    style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;padding:0;cursor:pointer;background:#000 url('https://i.ytimg.com/vi/0hW9Hc5SYL0/hqdefault.jpg') center/cover;">
+                    <svg width="68" height="48" viewBox="0 0 68 48" aria-hidden="true"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.2.3 34 .3 34 .3s-21.2 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.3 13 .3 24 .3 24s0 11 1.2 16.3a8.5 8.5 0 0 0 6 6C12.8 47.7 34 47.7 34 47.7s21.2 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.7 35 67.7 24 67.7 24s0-11-1.2-16.3z" fill="#f00"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
+                  </button>
+                </div>
+                <a class="talk-yt-link" href="https://youtu.be/0hW9Hc5SYL0" target="_blank" rel="noopener">Watch on YouTube</a>
+              </div>
+              
+
+          </div><!--//card-->
+          <div class="card-footer text-muted">
+          </div>
+        </div><!--//card-->
+      </div><!--//col--> 
+
+    </div><!--//row-->
+  <div class="text-center mt-4 mb-2">
+    <a class="btn btn-secondary btn-lg" href="./">Full lineup and tickets</a>
+  </div>
+  </div><!--//container-->
+
+</section><!--//speakers-section-->
+
+
+
+<section id="sponsors-section" class="sponsors-section section">
+  <div class="container">
+    <h3 class="section-heading text-center mb-3">Sponsors &amp; Partners</h3>
+    <div class="section-intro text-center single-col-max mx-auto mb-5">Want to become a sponsor? Get in touch!</div>
+    <div class="row logos justify-content-center">
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://arato.ai/" target="_blank"><img src="../sponsors/arato.png?v=a165f9e9a7" style="--trim:33%" alt="Arato"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.comet.com/" target="_blank"><img src="../sponsors/comet.webp?v=ca18182f9a" style="--trim:31%" alt="Comet"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.skool.com/ai-productivity-hub/about" target="_blank"><img src="../sponsors/aiproductivityhub.png?v=69cbce8aae" style="--trim:27%" alt="AI Productivity Hub"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.prompthub.us/" target="_blank"><img src="../sponsors/prompt-hub.webp?v=ce2ba9b74c" style="--trim:39%" alt="PromptHub"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://packtpub.com/" target="_blank"><img src="../sponsors/packt.webp?v=db391e501b" style="--trim:38%" alt="Packt"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/promptengineering-community/" target="_blank"><img src="../sponsors/pe-norway-full.webp?v=837fa85d00" style="--trim:16%" alt="Prompt Engineering Norway"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/gdglondon/" target="_blank"><img src="../sponsors/gdg_london.webp?v=47aa138e0f" style="--trim:17%" alt="GDG London"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/london-agentic-ai/" target="_blank"><img src="../sponsors/london-agentic-ai-meetup.webp?v=4d0827135f" style="--trim:16%" alt="London Agentic AI Meetup"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.it-schulungen.com/" target="_blank"><img src="../sponsors/it-schulungen.webp?v=2f92e8e346" style="--trim:34%" alt="IT-Schulungen.com"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.pec.asia/2025/conference" target="_blank"><img src="../sponsors/pec.webp?v=468a092bea" style="--trim:28%" alt="Prompt Engineering Conference"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://cubixai.com/" target="_blank"><img src="../sponsors/cubixai.webp?v=d18f591e44" style="--trim:34%" alt="CubixAI"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/angular-london/" target="_blank"><img src="../sponsors/angular-london.webp?v=63f750d1c5" style="--trim:17%" alt="Angular London"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/freecodecamp-london/" target="_blank"><img src="../sponsors/freecodecamp-london.webp?v=b0eca0099d" style="--trim:41%" alt="freeCodeCamp London"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/london-pytorch-meetup/" target="_blank"><img src="../sponsors/london-pytorch.webp?v=a926953dd9" style="--trim:26%" alt="London PyTorch Meetup"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://techleadconf.com/" target="_blank"><img src="../sponsors/techleadconf.webp?v=32adf62f3e" style="--trim:16%" alt="TechLead Conf"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://gitnation.com/" target="_blank"><img src="../sponsors/gitnation.webp?v=81332a80f8" style="--trim:32%" alt="GitNation"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://cityjsconf.org/" target="_blank"><img src="../sponsors/city-js.webp?v=7861011575" style="--trim:35%" alt="CityJS"></a></div>
+      
+    </div><!--//row-->
+    <div class="sponsors-cta text-center pt-5">
+<div class="lead-scope">
+<div class="text-center">
+  <button class="btn-lead" id="lead-toggle" type="button" onclick="leadToggle()" aria-expanded="false" aria-controls="lead-panel">
+    Become A Sponsor
+    <span class="btn-lead-icon" aria-hidden="true">
+      <svg class="btn-lead-chevron" width="17" height="10" viewBox="0 0 14 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1,1 7,7 13,1"/></svg>
+    </span>
+  </button>
+</div>
+<div class="lead-panel" id="lead-panel">
+  <div class="lead-inner">
+    <form id="lead-form" novalidate>
+      <div class="lead-title">Let's talk!</div>
+      <div class="lead-sub">We'll email you and share prospectuses for relevant events.</div>
+      <div class="lead-grid">
+        <label class="lead-field"><span>Name</span><input type="text" name="name" autocomplete="name" required maxlength="80"></label>
+        <label class="lead-field"><span>Company</span><input type="text" name="company" autocomplete="organization" required maxlength="120"></label>
+        <label class="lead-field lead-field-wide"><span>Work email</span><input type="email" name="email" autocomplete="email" required maxlength="254"></label>
+      </div>
+      <div class="lead-group" data-group="interests">
+        <div class="lead-group-label">We'd like to <em>(one or more)</em></div>
+        <div class="lead-chips">
+          
+          <label class="lead-chip"><input type="checkbox" name="interests" value="Sponsor"><span>Sponsor</span></label>
+          
+          <label class="lead-chip"><input type="checkbox" name="interests" value="Host"><span>Host</span></label>
+          
+          <label class="lead-chip"><input type="checkbox" name="interests" value="Partner"><span>Partner</span></label>
+          
+        </div>
+        <div class="lead-group-hint">Pick at least one</div>
+      </div>
+      <div class="lead-group" data-group="budget">
+        <div class="lead-group-label">Budget</div>
+        <div class="lead-chips">
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="No budget"><span>No budget</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="Under $1K"><span>Under $1K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$1K-5K"><span>$1K-5K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$5K-10K"><span>$5K-10K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$10K-25K"><span>$10K-25K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$25K+"><span>$25K+</span></label>
+          
+        </div>
+        <div class="lead-group-hint">Pick one</div>
+      </div>
+      <div class="lead-group lead-consent" data-group="consent">
+        <label class="lead-consent-label"><input type="checkbox" name="consent" value="yes" required><span>I agree to share all the information above with the organizer</span></label>
+        <div class="lead-group-hint">Required</div>
+      </div>
+      
+      <div class="lead-hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div class="lead-actions">
+        <button type="submit" class="btn btn-lead-send btn-lg" id="lead-submit">Send</button>
+        <a href="mailto:hello@promptengineering.rocks?subject=We%27d%20like%20to%20sponsor" class="lead-mailto-link" id="lead-mailto">use mailto instead</a>
+        <div class="lead-error" id="lead-error" hidden></div>
+      </div>
+    </form>
+    <div class="lead-done" id="lead-done" hidden></div>
+  </div>
+</div>
+</div>
+<style>
+.lead-scope { --lead-accent: #6b40d8; --lead-accent-hover: #5a32b3; --lead-accent-rgb: 107,64,216; --lead-pill-text: #6b40d8; }
+.btn-lead {
+  display: inline-flex; align-items: center; gap: 12px;
+  background: #EC645E; color: #fff; border: none; border-radius: 999px;
+  padding: 13px 34px; font-family: 'Montserrat', sans-serif; font-size: 1.14rem; font-weight: 600;
+  letter-spacing: .01em; cursor: pointer; box-shadow: 0 4px 20px rgba(0,0,0,.07);
+  transition: background .2s, transform .1s, box-shadow .2s;
+}
+.btn-lead:hover  { background: #e73830; box-shadow: 0 4px 18px rgba(236,100,94,.35); }
+.btn-lead:active { transform: scale(.97); }
+.btn-lead-icon { display: flex; align-items: center; flex-shrink: 0; }
+.btn-lead-chevron { transition: transform .3s ease; }
+.btn-lead.open .btn-lead-chevron { transform: rotate(180deg); }
+.lead-panel { overflow: hidden; max-height: 0; transition: max-height .585s cubic-bezier(.4,0,.2,1); }
+.lead-inner {
+  background: #fff; color: #111; border: 1px solid #eee; border-radius: 16px; margin: 20px auto 0; padding: 36px 40px;
+  max-width: 700px; text-align: left; box-shadow: 0 4px 20px rgba(0,0,0,.07);
+}
+.lead-title { font-family: 'Montserrat', sans-serif; font-size: 1.1rem; font-weight: 700; color: #111; margin-bottom: 2px; }
+.lead-sub { font-size: .9rem; color: #555; margin-bottom: 22px; }
+.lead-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 16px; margin-bottom: 20px; }
+.lead-field { display: block; margin: 0; }
+.lead-field-wide { grid-column: 1 / -1; }
+.lead-field > span { display: block; font-size: .8rem; font-weight: 600; color: #333; margin-bottom: 5px; letter-spacing: .02em; }
+.lead-field input {
+  width: 100%; border: 1px solid #ddd; border-radius: 10px; padding: 11px 14px; font-size: 1rem; color: #111;
+  background: #fff; outline: none; transition: border-color .2s, box-shadow .2s;
+}
+.lead-field input:focus { border-color: var(--lead-accent); box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.15); }
+.lead-field input.is-invalid { border-color: #EC645E; }
+.lead-group { margin-bottom: 18px; }
+.lead-group-label { font-size: .8rem; font-weight: 600; color: #333; margin-bottom: 8px; letter-spacing: .02em; }
+.lead-group-label em { display: none; font-style: normal; font-weight: 400; color: #888; }
+.lead-group.is-invalid .lead-group-label em { display: inline; }
+.lead-group-hint { display: block; visibility: hidden; font-size: .8rem; line-height: 1.2; min-height: 1.2em; color: #c0392b; margin-top: 6px; }
+.lead-group.is-invalid .lead-group-hint { visibility: visible; }
+.lead-group.is-invalid .lead-chip span { border-color: #EC645E; }
+.lead-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.lead-chip { position: relative; margin: 0; cursor: pointer; }
+.lead-chip input { position: absolute; opacity: 0; width: 0; height: 0; }
+.lead-chip span {
+  display: inline-block; padding: 8px 16px; border-radius: 999px; border: 1px solid #ddd;
+  background: #f0f0f0; color: #555; font-size: .9rem; font-weight: 600; user-select: none;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.lead-chip:hover span { border-color: var(--lead-accent); }
+.lead-chip input:checked + span { background: var(--lead-accent); border-color: var(--lead-accent); color: #fff; }
+.lead-chip input:focus-visible + span { box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.3); }
+.lead-consent-label { display: flex; align-items: flex-start; gap: 10px; margin: 0; cursor: pointer; font-size: .9rem; color: #333; }
+.lead-consent-label input { appearance: none; -webkit-appearance: none; width: 18px; height: 18px; margin-top: 2px; flex-shrink: 0; border: 2px solid #bbb; border-radius: 4px; background: #fff; cursor: pointer; }
+.lead-consent-label input:checked { background: var(--lead-accent) url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' d='M2 6.5l2.5 2.5L10 3.5'/%3E%3C/svg%3E") center / 12px 12px no-repeat; border-color: var(--lead-accent); }
+.lead-consent-label input:focus-visible { outline: none; box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.3); }
+.lead-group.is-invalid .lead-consent-label { color: #c0392b; }
+.lead-hp { position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+.lead-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 6px; }
+.btn-lead-send { min-width: 140px; background: var(--lead-accent); color: #fff; border: none; }
+.btn-lead-send:hover, .btn-lead-send:focus { background: var(--lead-accent-hover); color: #fff; }
+.btn-lead-send[disabled] { opacity: .65; cursor: default; }
+.lead-mailto-link { font-size: .9rem; color: #888; text-decoration: none; }
+.lead-mailto-link:hover, .lead-mailto-link:focus { color: #555; text-decoration: underline; }
+.lead-error { font-size: .9rem; color: #c0392b; }
+.lead-error a { color: var(--lead-accent); font-weight: 600; }
+.lead-done { font-size: 1rem; color: #111; line-height: 1.6; }
+.lead-done strong { font-family: 'Montserrat', sans-serif; }
+@media (max-width: 575.98px) {
+  .lead-inner { padding: 26px 20px; }
+  .lead-grid { grid-template-columns: 1fr; }
+}
+/* ── dark variant for event pages (white page background) ── */
+.lead-inner { background: #1a1a1a; color: #f2f2f2; border: 1px solid #2a2a2a; box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+.lead-title { color: #fff; }
+.lead-sub { color: #cfcfcf; }
+.lead-field > span, .lead-group-label { color: #e6e6e6; }
+.lead-group-label em { color: #b5b5b5; }
+.lead-field input { background: #e9e9e9; border-color: #e9e9e9; color: #111; }
+.lead-field input:focus { border-color: var(--lead-accent); box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.3); }
+.lead-field input.is-invalid { border-color: #EC645E; box-shadow: 0 0 0 2px rgba(236,100,94,.35); }
+.lead-chip span { background: #3a3a3a; border-color: #4d4d4d; color: #f2f2f2; }
+.lead-chip:hover span { border-color: var(--lead-accent); }
+.lead-chip input:checked + span { background: var(--lead-accent); border-color: var(--lead-accent); color: #fff; }
+.lead-chip input:focus-visible + span { box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.4); }
+.lead-group.is-invalid .lead-chip span { border-color: #ff8a80; }
+.lead-group-hint, .lead-error { color: #ffb3ad; }
+.lead-error a { color: #f0b95a; }
+.lead-consent-label { color: #f2f2f2; }
+.lead-consent-label input { border-color: #777; background: #e9e9e9; }
+.lead-consent-label input:checked { background: var(--lead-accent) url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' d='M2 6.5l2.5 2.5L10 3.5'/%3E%3C/svg%3E") center / 12px 12px no-repeat; border-color: var(--lead-accent); }
+.lead-group.is-invalid .lead-consent-label { color: #ffb3ad; }
+.lead-mailto-link { color: #cfcfcf; }
+.lead-mailto-link:hover, .lead-mailto-link:focus { color: #fff; }
+.lead-done { color: #f2f2f2; }
+/* "No budget" switches the Sponsor chip off (hint on hover) */
+.lead-chips .lead-chip.is-off { cursor: not-allowed; }
+.lead-chips .lead-chip.is-off span { opacity: .4; border-style: dashed; }
+.lead-chips .lead-chip.is-off span, .lead-chips .lead-chip.is-off:hover span { border-color: #999; }
+.lead-chip.is-off::after {
+  content: attr(data-hint); position: absolute; left: 0; bottom: calc(100% + 6px); z-index: 5;
+  background: var(--lead-accent); color: #fff; font-size: .78rem; font-weight: 600; white-space: nowrap;
+  padding: 5px 10px; border-radius: 6px; box-shadow: 0 4px 14px rgba(0,0,0,.18);
+  opacity: 0; pointer-events: none; transition: opacity .15s;
+}
+.lead-chip.is-off:hover::after { opacity: 1; }
+</style>
+<script>
+var LEAD_FORM_URL = "https://script.google.com/macros/s/AKfycbxq_ZaBpS3C0vp9OIGZz3VboGh83sgfW9D-nTF3s_8HSmdWICh268bXqmTpsgOV8CslDw/exec";
+var LEAD_BRAND    = "pec";
+var LEAD_MAILTO   = "mailto:hello@promptengineering.rocks";
+
+function leadFit() {
+  var btn = document.getElementById('lead-toggle'), panel = document.getElementById('lead-panel');
+  if (btn.classList.contains('open')) panel.style.maxHeight = panel.scrollHeight + 'px';
+}
+function leadToggle() {
+  var btn = document.getElementById('lead-toggle'), panel = document.getElementById('lead-panel');
+  var open = btn.classList.toggle('open');
+  panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0';
+  btn.setAttribute('aria-expanded', String(open));
+  if (open) setTimeout(function() {
+    var first = panel.querySelector('input[name="name"]');
+    if (first && !first.disabled) first.focus({ preventScroll: true });
+  }, 600);
+}
+window.addEventListener('resize', leadFit);
+// Open (never close) the panel - used when the visitor arrives via the navbar "Sponsor" link or #sponsor
+function leadOpen() {
+  if (!document.getElementById('lead-toggle').classList.contains('open')) leadToggle();
+}
+if (location.hash === '#sponsors') document.addEventListener('DOMContentLoaded', leadOpen);
+window.addEventListener('hashchange', function() { if (location.hash === '#sponsors') leadOpen(); });
+document.querySelectorAll('a[href="#sponsors"]').forEach(function(a) {
+  a.addEventListener('click', function() { setTimeout(leadOpen, 0); });
+});
+
+function leadCollect(form) {
+  var fd = new FormData(form);
+  return {
+    name:      (fd.get('name') || '').trim(),
+    email:     (fd.get('email') || '').trim(),
+    company:   (fd.get('company') || '').trim(),
+    interests: fd.getAll('interests'),
+    brands:    ['Prompt Engineering Conference'],   // PEC: single brand, no conference picker
+    regions:   [],   // PEC: no region picker
+    budget:    fd.get('budget') || '',
+    consent:   fd.get('consent') === 'yes',
+    website:   fd.get('website') || '',
+    brand:     LEAD_BRAND,
+    page:      location.href
+  };
+}
+function leadInterestPhrase(d) {
+  var map = { Sponsor: 'Sponsoring', Host: 'Hosting', Partner: 'Partnering' };
+  var parts = d.interests.map(function(i) { return map[i] || i; });
+  return parts.length ? parts.join(' and ') : 'Sponsoring';
+}
+function leadMailto(d) {
+  var subject = (d.company || 'Sponsorship inquiry') + (d.brands.length ? ' <> ' + d.brands.join(', ') : '');
+  var body = 'Hi Mark,\n\n' + d.name + ' from ' + d.company + ' would like to learn more about ' + leadInterestPhrase(d) + ':\n\n' +
+             '- Name: ' + d.name + '\n- Email: ' + d.email + '\n- Company: ' + d.company + '\n' +
+             '- Conferences: ' + d.brands.join(', ') + '\n- Budget: ' + d.budget + '\n\nThanks!';
+  return LEAD_MAILTO + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+}
+function leadValidate(form, d) {
+  var firstBad = null;
+  ['name', 'email', 'company'].forEach(function(k) {
+    var el = form.elements[k];
+    var bad = !d[k] || (k === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d[k]));
+    el.classList.toggle('is-invalid', bad);
+    if (bad && !firstBad) firstBad = el;
+  });
+  ['interests', 'budget', 'consent'].forEach(function(k) {
+    var group = form.querySelector('.lead-group[data-group="' + k + '"]');
+    var bad = Array.isArray(d[k]) ? d[k].length === 0 : !d[k];
+    group.classList.toggle('is-invalid', bad);
+    if (bad && !firstBad) firstBad = group.querySelector('input');
+  });
+  if (firstBad) firstBad.focus({ preventScroll: true });   // mark + focus, but never scroll the page
+  leadFit();
+  return !firstBad;
+}
+function leadShowError(msg, d) {
+  var err = document.getElementById('lead-error');
+  err.innerHTML = msg + ' <a href="' + leadMailto(d) + '">Email us directly</a> instead.';
+  err.hidden = false;
+  leadFit();
+}
+// "No budget" = no sponsorship: untick + switch off the Sponsor chip, back on for any real budget
+function leadBudgetGate(form) {
+  var b = form.querySelector('input[name="budget"]:checked');
+  var none = !!b && b.value === 'No budget';
+  var sp = form.querySelector('input[name="interests"][value="Sponsor"]');
+  if (!sp) return;
+  if (none) sp.checked = false;
+  sp.disabled = none;
+  var chip = sp.closest('.lead-chip');
+  chip.classList.toggle('is-off', none);
+  if (none) chip.setAttribute('data-hint', 'no budget = no sponsorship'); else chip.removeAttribute('data-hint');
+}
+// Clear a group's "pick at least one" marker as soon as something is picked
+document.getElementById('lead-form').addEventListener('change', function(ev) {
+  var group = ev.target.closest('.lead-group');
+  if (group) group.classList.remove('is-invalid');
+  if (ev.target.classList) ev.target.classList.remove('is-invalid');
+  if (ev.target.name === 'budget') leadBudgetGate(this);
+  leadFit();
+});
+document.getElementById('lead-form').addEventListener('submit', function(ev) {
+  ev.preventDefault();
+  var form = this, d = leadCollect(form);
+  var err = document.getElementById('lead-error'); err.hidden = true;
+  if (!leadValidate(form, d)) return;
+  if (!LEAD_FORM_URL) { location.href = leadMailto(d); return; }   // endpoint not configured yet
+  var btn = document.getElementById('lead-submit');
+  btn.disabled = true; btn.textContent = 'Sending...';
+  var ctrl = ('AbortController' in window) ? new AbortController() : null;
+  var timer = ctrl ? setTimeout(function() { ctrl.abort(); }, 12000) : null;
+  fetch(LEAD_FORM_URL, { method: 'POST', body: JSON.stringify(d), signal: ctrl ? ctrl.signal : undefined })
+    .then(function(r) { return r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status)); })
+    .then(function(res) {
+      if (!res || !res.ok) throw new Error((res && res.error) || 'rejected');
+      var first = d.name.split(/\s+/)[0].replace(/[<>&"]/g, '');
+      var done = document.getElementById('lead-done');
+      done.innerHTML = "<strong>Thanks " + first + "!</strong> Check your inbox and spam, we'll be in touch soon.";
+      form.hidden = true; done.hidden = false;
+      if (typeof gtag === 'function') gtag('event', 'lead_form_submit', { brand: LEAD_BRAND });
+      leadFit();
+    })
+    .catch(function() {
+      btn.disabled = false; btn.textContent = 'Send';
+      leadShowError("Hmm, that didn't go through.", d);
+    })
+    .then(function() { if (timer) clearTimeout(timer); });
+});
+</script></div>
+  </div><!--//container-->
+</section><!--//sponsors-section-->
+
+
+
+
+
+
+
+<footer class="footer py-5 theme-bg-primary">
+    <div class="container text-center">
+
+        <ul class="social-list list-inline mb-4">
+            <li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+            <li class="list-inline-item me-3"><a href="mailto:hello@promptengineering.rocks"><i class="fas fa-envelope fa-fw"></i></a></li>
+            <li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+        </ul>
+        
+        <style>.footer-family { color: rgba(255,255,255,.85); font-size: .85rem; } .footer-family a { color: #fff; font-weight: 700; text-decoration: none; }
+          .footer-family a:hover, .footer-family a:focus { color: #FFEFC7; opacity: 1; text-decoration: none; }</style>
+        
+        <p class="footer-family mb-2">Our other brands: <a href="https://llmday.com/">LLMday</a>, <a href="https://www.conf42.com/">Conf42</a></p>
+        <p class="footer-family mb-4"><a href="/assets/tnc.pdf" target="_blank">Terms &amp; conditions</a> &middot; <a href="/assets/privacy.pdf" target="_blank">Privacy Policy</a> &middot; <a href="/llms.txt">llms.txt</a></p>
+
+    </div><!--//container-->
+</footer>
+
+
+<!-- Javascript -->
+<script defer src="/assets/plugins/bootstrap/js/bootstrap.bundle.min.js?v=d722fa9982"></script>
+<script defer src="/assets/plugins/smoothscroll.min.js?v=5d08587d4d"></script>
+<script defer src="/assets/plugins/gumshoe/gumshoe.polyfills.min.js?v=c16ae2d7c9"></script>
+<script defer src="/assets/js/main.js?v=66c966f305"></script>
+
+<script>
+/* Speaker shards lean up to 1 degree towards the cursor - desktop mouse only, off for reduced motion */
+(function shardTilt() {
+  if (!matchMedia('(hover: hover) and (pointer: fine)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var SEL = '.spk-glass .card:not(.talk-speaker):not(.talk-content)', MAX = 1;   /* talk pages hold still: easier to read (Marek 2026-10-31) */
+  var active = null, st = null, raf = 0;
+  function frame() {
+    raf = 0;
+    if (!st) return;
+    st.rx += (st.tx - st.rx) * .14; st.ry += (st.ty - st.ry) * .14;
+    st.card.style.transform = 'perspective(900px) rotateX(' + st.rx.toFixed(3) + 'deg) rotateY(' + st.ry.toFixed(3) + 'deg)';
+    if (Math.abs(st.tx - st.rx) + Math.abs(st.ty - st.ry) > .005) raf = requestAnimationFrame(frame);
+    else if (!st.on) { st.card.style.transform = ''; st = null; }
+  }
+  function kick() { if (!raf) raf = requestAnimationFrame(frame); }
+  function release() { if (st) { st.on = false; st.tx = st.ty = 0; kick(); } active = null; }
+  document.addEventListener('pointermove', function (e) {
+    if (e.pointerType !== 'mouse') return;
+    var card = e.target.closest ? e.target.closest(SEL) : null;
+    if (card !== active) {
+      release();
+      active = card;
+      if (card) st = { card: card, rx: 0, ry: 0, tx: 0, ty: 0, on: true };
+    }
+    if (!st || !active) return;
+    var r = active.getBoundingClientRect();
+    var m = Math.min(3, MAX * Math.max(1, 600 / r.width));   /* narrow cards lean further, so every card reads like a 1 degree event card */
+    st.tx = -((e.clientY - r.top) / r.height - .5) * m * 2;
+    st.ty = ((e.clientX - r.left) / r.width - .5) * m * 2;
+    kick();
+  }, { passive: true });
+  document.documentElement.addEventListener('pointerleave', release);
+})();
+</script>
+
+<script>/* rewrite_assets.py: reload when a newer copy of this page is out */(function(){var m=document.querySelector('meta[name="build"]');if(!m||!window.fetch)return;var mine=m.getAttribute('content'),busy=0,bar=null,seg=location.pathname.split('/')[1]||'',base=/^20\d\d-/.test(seg)?'/'+seg+'/':'/',key='';try{key=decodeURIComponent(location.pathname.slice(base.length))}catch(e){return}function live(j){var p=j&&j.pages;if(!p)return null;return p[key]||p[key+'index.html']||p[key+'.html']||p[key+'/index.html']||null}function engaged(){var a=document.activeElement;if(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))return true;var f=document.querySelectorAll('input,textarea');for(var i=0;i<f.length;i++){var e=f[i];if(/^(checkbox|radio)$/.test(e.type)?e.checked!==e.defaultChecked:(e.type!=='hidden'&&e.value!==e.defaultValue))return true}return !!document.querySelector('.modal.show')}function offer(){if(bar||!document.body)return;bar=document.createElement('div');bar.setAttribute('role','status');bar.style.cssText='position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:2000;display:flex;gap:12px;align-items:center;max-width:calc(100% - 32px);background:#111;color:#fff;padding:10px 12px 10px 18px;border-radius:999px;font:600 14px/1.3 Montserrat,sans-serif;box-shadow:0 4px 18px rgba(0,0,0,.3)';var t=document.createElement('span');t.textContent='This page was just updated (schedule, speakers or sponsors)';bar.appendChild(t);var b=document.createElement('button');b.type='button';b.textContent='Refresh';b.style.cssText='border:0;border-radius:999px;padding:6px 14px;font:inherit;cursor:pointer;background:#fff;color:#111';b.onclick=function(){location.reload()};bar.appendChild(b);document.body.appendChild(bar)}function check(auto){if(busy||document.visibilityState==='hidden')return;busy=1;fetch(base+'build.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(j){busy=0;var now=live(j);if(!now||now===mine)return;var again=false,k='fresh-reload:'+location.pathname;try{again=sessionStorage.getItem(k)===now;sessionStorage.setItem(k,now)}catch(e){}if(auto&&!again&&!engaged())location.reload();else offer()})['catch'](function(){busy=0})}check(true);document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')check(true)});addEventListener('pageshow',function(e){if(e.persisted)check(true)});setInterval(function(){check(false)},300000)})()</script>
+</body>
+</html>

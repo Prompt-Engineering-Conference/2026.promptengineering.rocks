@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Prompt Engineering Conference - Online, October 16, 2023</title>
+	<link rel="canonical" href="https://promptengineering.rocks/2023-online/Peter_Charquero_Kestenholz_Context_Prompting_your_next_company_strategy">
+	<!-- link previews: _build/og_images.py -->
+	<meta property="og:title" content="Prompt Engineering Conference - Online - October 16, 2023">
+	<meta property="og:description" content="The world&#x27;s first conference about prompt engineering. Probably the most exciting prompt engineering conference in Online!">
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://promptengineering.rocks/2023-online/Peter_Charquero_Kestenholz_Context_Prompting_your_next_company_strategy">
+	<meta property="og:site_name" content="Prompt Engineering Conference">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:image" content="https://promptengineering.rocks/og/aff95993d566682a.jpg">
+	<meta property="og:image:secure_url" content="https://promptengineering.rocks/og/aff95993d566682a.jpg">
+	<meta property="og:image:type" content="image/jpeg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="600">
+	<meta property="og:image:alt" content="Prompt Engineering Conference - Online - October 16, 2023">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:site" content="@PromptEngConf">
+	<meta name="twitter:creator" content="@PromptEngConf">
+	<meta name="twitter:title" content="Prompt Engineering Conference - Online - October 16, 2023">
+	<meta name="twitter:description" content="The world&#x27;s first conference about prompt engineering. Probably the most exciting prompt engineering conference in Online!">
+	<meta name="twitter:image" content="https://promptengineering.rocks/og/aff95993d566682a.jpg">
+	<meta name="twitter:image:alt" content="Prompt Engineering Conference - Online - October 16, 2023">
+
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Prompt Engineering Conference conference">
+
+	<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+	<link rel="manifest" href="./assets/site.webmanifest">
+
+	<!-- Google Font -->
+	<link href="https://fonts.googleapis.com/css?family=Montserrat:600,700,800|Roboto:300,400,700&display=swap" rel="stylesheet">
+
+	<!-- FontAwesome JS-->
+	<script defer src="/assets/fontawesome/js/all.min.js"></script>
+
+	<!-- Theme CSS -->
+	<link id="theme-style" rel="stylesheet" href="assets/css/theme.css">
+
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Monoton&display=swap" rel="stylesheet">
+
+
+
+<!-- Twitter conversion tracking base code -->
+<script>
+	!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+	},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+	a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+	twq('config','');
+	</script>
+	<!-- End Twitter conversion tracking base code -->
+	
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TJD11HYWN5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-TJD11HYWN5');
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id="></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', '');
+</script>
+
+<style>
+	.tinted {
+		box-shadow: 0 3000px rgba(30, 30, 90, 0.7) inset;
+	}
+	.retro {
+		font-family: 'Monoton', sans-serif;
+	}
+	.logo {
+		color: white;
+		font-weight: 400;
+	}
+	.logo img {
+		max-width: 400px;
+		height: auto;
+	}
+	.theme-bg-primary {
+		background: #6b40d8;
+	}
+	.hero-block .social-list li, footer .social-list li {
+		font-size: 1.75rem;
+	}
+	.hero-block .social-list li a, footer .social-list li a {
+		color: white;
+		text-decoration: none;
+	}
+	.hero-block .social-list li a:hover, footer .social-list li a:hover {
+		color: white;
+		text-decoration: none;
+	}
+	html {
+		scroll-behavior: smooth;
+	}
+	section[id] {
+		scroll-margin-top: 70px;
+	}
+	#home {
+		scroll-margin-top: 70px;
+	}
+	.hero-cta a, .hero-cta a:hover { text-decoration: none; }
+	:root {
+		--brand: #6b40d8;
+		--brand-light: color-mix(in srgb, #6b40d8 70%, white);
+		--brand-lighter: color-mix(in srgb, #6b40d8 45%, white);
+		--brand-lightest: color-mix(in srgb, #6b40d8 15%, white);
+		--brand-pale: color-mix(in srgb, #6b40d8 10%, white);
+		--brand-dark: color-mix(in srgb, #6b40d8 100%, black 20%);
+		--brand-darker: color-mix(in srgb, #6b40d8 100%, black 35%);
+	}
+</style>
+
+
+<body>
+	<header id="header" class="header fixed-top">
+		<div class="branding">
+			<div class="container-fluid">
+				<nav class="main-nav navbar navbar-expand-lg">
+					<div class="site-logo"><a href="index.html">
+                        <!-- <img class="logo-icon" src="assets/images/logo-white.svg" alt="logo"></a> -->
+                    </div>
+
+					
+
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+
+					<div id="navigation" class="navbar-collapse collapse  justify-content-lg-end me-lg-3">
+						
+						<ul class="nav navbar-nav">
+
+							<li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+							
+							<li class="nav-item"><a class="nav-link" href="index.html#schedule">Schedule</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#speakers">Speakers</a></li>
+							
+							<li class="nav-item"><a class="nav-link" href="index.html#playlist">Playlist</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#sponsors">Sponsors</a></li>
+						</ul><!--//nav-->
+						
+					</div><!--//navabr-collapse-->
+
+				</nav><!--//main-nav-->
+
+			</div><!--//container-->
+		</div><!--//branding-->
+	</header><!--//header-->
+
+	
+	<div id="home" class="hero-block">
+		<div id="hero-carousel" class="hero-carousel carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+			<div class="carousel-inner">
+				
+				<div class="carousel-item tinted active" style="background:url('../photos/pec-1.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-2.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-3.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-4.jpg') no-repeat center; background-size: cover;"></div>
+				
+			</div>
+
+		</div>
+		<div class="container">
+			<div class="hero-text-block text-center" style="max-width: 100%;">
+				<h1 class="logo"><img src="assets/images/logo-token.png" alt="Prompt Engineering Conference" style="max-width: 100%; height: auto;"></h1>
+				
+				<h2 class="text-white">Learn how to interact with the most advanced AI on our planet</h2>
+				<h3 class="text-white"><i class="far fa-calendar-alt me-2"></i>October 16, 2023 <i class="fas fa-map-marker-alt mx-2"></i>Online</h3>
+				<div class="hero-cta mt-5">
+					
+					<a class="btn btn-secondary btn-lg" href="https://www.youtube.com/playlist?list=PLQEYbmzcCfpe-3GLDTtwvfF6MpjLVVFZ1" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="white" style="vertical-align:middle;margin-right:6px"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1C4.5 20.5 12 20.5 12 20.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>Playlist</a>
+					
+					
+			    </div>
+					<ul class="social-list list-inline mt-4">
+						<li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+						<li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+					</ul>
+				
+			</div><!--//hero-text-block-->
+		</div><!--//container-->
+
+	</div><!--//hero-block-->
+	
+
+	<div class="stats-block theme-bg-primary text-white py-4 text-center">
+		<div class="container">
+			<div class="row">
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">1</div>
+						<div class="unit">Day</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">30+</div>
+						<div class="unit">Speakers</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">2</div>
+						<div class="unit">Tracks</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">250+</div>
+						<div class="unit">Attendees</div>
+					</div><!--//item-->
+				</div><!--//col-->
+			</div>
+		</div><!--//container-->
+	</div><!--//stats-block-->
+
+
+<!-- CONTENT -->
+
+
+<style>
+  .talk-content .desc p,
+  .talk-content .desc li {
+    text-align: justify;
+    line-height: 1.75;
+    color: #444;
+    font-size: 0.95rem;
+  }
+  .talk-content .desc {
+    padding-bottom: 0.25rem;
+  }
+  /* Phones: speaker card and abstract stack full width; justified text leaves rivers in a narrow column */
+  @media (max-width: 767.98px) {
+    .talk-content .desc p,
+    .talk-content .desc li { text-align: left; }
+    .talk-speaker .card-img-top { max-width: 320px; margin: 0 auto; }
+  }
+</style>
+
+<section id="speakers-section" class="speakers-section section">
+  <div class="container">
+    <h1 class="section-heading text-center mb-3">Prompting your next company strategy</h1>
+    <div class="row">
+
+      <div class="col-12 col-md-4 col-lg-3 mb-4" style="align-self:start;">
+        <div class="card rounded-0 talk-speaker">
+          <img src="../speakers/Peter Charquero Kestenholz.png" class="card-img-top rounded-0" alt="">
+          <div class="card-body">
+            <h5 class="card-title mb-2">Peter Charquero Kestenholz</h5>
+            <div class="card-text mb-3">
+              <div class="meta">Context&</div>
+            </div><!--//card-text-->
+          </div><!--//card-->
+          <div class="card-footer text-muted">
+            <ul class="social-list list-inline mb-0">
+              
+              <li class="list-inline-item"><a  href="https://www.linkedin.com/in/peterkestenholz/"><i class="fab fa-linkedin-in fa-fw"></i></a></li>
+              
+              
+            </ul><!--//social-list-->
+          </div>
+        </div><!--//card-->
+      </div><!--//col-->
+
+      <div class="col-12 col-md-8 col-lg-9 mb-4">
+        <div class="card rounded-0 talk-content">
+          <div class="card-body">
+
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Abstract</h5>
+                <p><p>Experience how natural language can assist you and your management team in developing comprehensive strategies based on OKR (Objectives and Key Results) principles, as well as setting up supporting initiatives and projects.</p>
+<p>The live demonstration will utilize Azure OpenAI, ChatGPT, and the Microsoft Copilot ecosystem.</p>
+<p>The speaker possesses more than 20 years of experience in project portfolio management and has been a Microsoft MVP for 12 years.</p></p>
+              </div>
+              <div class="desc p-2 p-lg-3">
+                <p></p>
+              </div>
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Bio</h5>
+                <p><p>Peter Charquero Kestenholz is Founder and Head of Innovation at Context&amp; and a Microsoft MVP. With over 20 years of experience, he leads AI-driven transformation initiatives and helps organizations navigate the shift to agentic AI.</p></p>
+              </div>
+
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Video</h5>
+                <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
+                  <iframe src="https://www.youtube.com/embed/lj2QzFgP3pw" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+              </div>
+              
+
+          
+<details class="tx-fold" style="margin:.25rem .75rem .5rem;font-size:.75rem;color:#8a919c;"><summary style="cursor:pointer;opacity:.75;">Transcript</summary><div lang="en" style="max-height:20rem;overflow:auto;margin-top:.5rem;font-size:.85rem;line-height:1.55;"><p style="margin:0 0 .6em;"><a href="https://youtu.be/lj2QzFgP3pw?t=0" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">0:00</a> hello my name is Peter and I'm the founder of proom a Microsoft partner for the past 20 years doing project portfolio management and strategy execution I'm here today because I'm a Microsoft MVP head of our Innovation team and also very focused on how AI has enabled our customers to get more creative in today's example I'm going to present how we can use chat gbt also made available through Microsoft to help our strategy officers create new strategic plans and ideas for initiatives so let's get started um when I open up my browser here uh we can go of course into open AI from cat GPT we can use 3.5 or four let's just start with 3.5 and paste in one prompt which I've seen for quite a few times is quite useful um act as a strategy officer so that's the context um in a large global farma company or something else uh use the okr framework to break down strategy and supporting initiatives or ideas I've also been given the task of helping the organization grow online sales in the ape region by 20% from 2024 to 2025 I also want to create a hierarchy of okr so objectives and key results uh so one objective three key results and ideally also for each key result two initiatives or proposed initiatives we could do and for each of these initiatives I then want to have it also estimate the man hours it would take to do the work and the primary role that would be needed to complete the work and</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/lj2QzFgP3pw?t=93" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">1:33</a> finally just for the fun add a relevant emoji and also if possible a link to where the project managers who will take over the initiatives work can learn more about the type of initiatives we're about to do so lots of things happening but let's just try and hit the push button and because this is of course gbt 3.5 it's pretty fast but also not necessarily up to speed um but at least it's trying now as you can see to create the key results that supports the overall Ambitions for growth in APAC so let's see up here increase online sales in APAC yes key Result One improve the website conversion rate that makes sense by 15% here's one initiative that could help you do this and the effort it might take and the primary role you should find in that team who is going to execute the work also you could add a link directly through to some website article uh or case materials where the users can or the project managers can learn more about it now now to take this to the next level of course if we go into my power app so I have a power app CU I'm a Microsoft partner in here as well I have access of course to chat GPT um and there are two ways I can sort of manage my my work here and get some answers to some questions one is that I can use sort of a chatbot that we have created where I can say hi and then I can sort of control using power virtual agents uh what the user should be able to do for instance creating some data or projects ideas and so forth learn something or maybe just chat with chat GPT so again I could use this and just quickly paste in the same thing you saw</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/lj2QzFgP3pw?t=187" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">3:07</a> before hit enter give it a few seconds and it's going to use the asure open AI GPT endpoint so same thing as open AI except it's inside your company's own aset tenant so let's see here we go same thing happens it tries to create the key results the initiatives the the you know effort it takes and also there some links to where you can learn more so it actually works quite well also in sort of a chatbot context within my little power app here now moving away from this some users also want even more Rich experience uh ideally using of course gbt 4 and for those of course you also have the Bing option where you've probably seen this before but where you can also go in and essentially paste the same thing as I just did in this window um but this will use chat gbt 4 uh out of the box also secure It also says that because it stays again inside your uh company account company tenant so here you can add I would say more confidential content obviously than what you could on on the open AI website let's see if it's done soon this is gbt 4 uh so probably it will take more time than you saw with gbt 3.5 and here we go so it starts again with some more Rich text because it's a better gbt model uh but again it's essentially the same thing trying to estimate what it takes to do this adding some links to where you can learn more you can also by the way go full screen by clicking here and then you will see it from this view same thing as you saw</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/lj2QzFgP3pw?t=282" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">4:42</a> before which is pretty cool just give it a few seconds here we go and then you could sort of continue the chat here if you wanted to so same thing as before now the thing that I want to show which is probably uh next tble to some it's not so much about the prompting but where we can use the prompting um so let's move away from chat GPT and also Bing and back to the power app so if you had an application where for instance you had your objectives in the tool let's open this one up and you wanted to also use promting and gbt directly inside the application you could for instance click new here and here in power PPM I have preloaded My Views here so that the first thing I need to do is simply give it a name and then could be the same as before grow the APAC online sales by 20% let's say in 2024 and a description as well could be the same thing as this essentially or maybe this is just grow online sales and then down here you have some more details grow the online Apex sales by 20% in 2024 and that's it then I could just say well this is going to start from now until end of 2024 but this is just power apps data verse Microsoft just doing its thing but what I then can do is use cat GPT as a button or as a tockle so that if I click here and click yes it triggers the creation of some supporting text or ideation so</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/lj2QzFgP3pw?t=377" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">6:17</a> that by only having these two inputs and if I click refresh here we go where I can see increase Apex sales ideas to do this is first of all do this then uh we need to do this this is the duration this is the effort it takes skills and so forth more or less the same as before now one thing is doing it as text input and you could then delete it or use it or not but the other aspect is maybe you want this text to be created or injected directly into the application so down here you also see the same key results that me just refresh it probably wasn't done like this and now you have increase let's just zoom out online sales by 20% and 24 by 50,000 units by 2 Millions so different examples of okas it's not pretty smart right now because it doesn't have enough context I think over here we should have added more but the point is by having this input I can get both text and also an output so essentially create directly inside the application and then the key result officer or strategy officer can take it from here and build on top the essence of this is that it all goes down inside power automate in Microsoft this means that if I click edit on my flow cuz this is the flow that runs behind the scenes if I click edit here you can see how I'm actually building or constructing the automation so that users will end up having just one button and here for instance you can see that every time someone modifies the what is called the Strategic objectives in data verse or power apps if the person says yes to</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/lj2QzFgP3pw?t=472" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">7:52</a> generate something with AI so that's a true if that's the case then I want to create something with gbt and then here you can see what I've done I have primed The Prompt so to speak by adding some text here which is essentially The Prompt so that the only thing the users have to do is provide a name of the strategy and a description and obviously we could have added any field we have in the application right here by simply going down and finding all the information available who's the owner start dates end dates whatever custom Fields we've added to the to the data we could have pulled in once this is done it should then also Json format and wrap the output uh in a certain way with an array and some data buckets which means essentially that I want to pull out what are the key results and that is essentially what happens below here that I take uh the Json that is given from the chat gbt function and from here creating two buckets so objectives and key results so that I can pull out my key results down here and for each of these create sort of a strategy output down here there we go so key results so first I need to figure out what is the Strategic objective where we are creating these things and then we take the text that was given so let's go back here to this view from this text we then take the key results so that's the name here and we use this to create all the</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/lj2QzFgP3pw?t=566" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">9:26</a> rows so three in our case because we asked for three up here just a second here we go we ask for three key results so three that's why we get three if I wanted four I would have written four so this was the example of how I can with just one button have users provide simple input have the system automate both the gbt text creation like this but also converting it into data and in real time injecting it into your systems if this is something you are up for of course a lot more can be done with what is called the this one the chat GPT to text or text to chat gbt function uh so this is just one example and I would expect a lot of more examples to come in the near future thank you for watching this was just 10 minutes if you want to know more you can follow me on LinkedIn my name is Peter Ken hols have a great conference</p></div></details>
+</div><!--//card-->
+          <div class="card-footer text-muted">
+          </div>
+        </div><!--//card-->
+      </div><!--//col--> 
+
+    </div><!--//row-->
+  <div class="text-center mt-4 mb-2">
+    <a class="btn btn-secondary btn-lg" href="./">Full lineup and tickets</a>
+  </div>
+  </div><!--//container-->
+
+</section><!--//speakers-section-->
+
+
+
+<section id="sponsors-section" class="sponsors-section section">
+  <div class="container">
+    <h3 class="section-heading text-center mb-3">Sponsors &amp; Partners</h3>
+    <div class="section-intro text-center single-col-max mx-auto mb-5">Want to become a sponsor? Get in touch!</div>
+    <div class="row logos justify-content-center">
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://arato.ai/" target="_blank"><img src="../sponsors/arato.png" style="--trim:33%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.comet.com/" target="_blank"><img src="../sponsors/comet.png" style="--trim:31%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.skool.com/ai-productivity-hub/about" target="_blank"><img src="../sponsors/aiproductivityhub.png" style="--trim:27%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.prompthub.us/" target="_blank"><img src="../sponsors/prompt-hub.png" style="--trim:39%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://packtpub.com/" target="_blank"><img src="../sponsors/packt.png" style="--trim:38%" alt=""></a></div>
+      
+    </div><!--//row-->
+    <div class="sponsors-cta text-center pt-5"><a class="btn-primary btn btn-lg" href="mailto:hello@promptengineering.rocks">Become A Sponsor</a></div>
+  </div><!--//container-->
+</section><!--//sponsors-section-->
+
+
+
+
+
+
+
+<footer class="footer py-5 theme-bg-primary">
+    <div class="container text-center">
+
+        <ul class="social-list list-inline mb-4">
+            <li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+            <li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+        </ul>
+
+    </div><!--//container-->
+</footer>
+
+
+<!-- Javascript -->
+<script src="/assets/plugins/popper.min.js"></script>
+<script src="/assets/plugins/bootstrap/js/bootstrap.bundle.js"></script>
+<script src="/assets/plugins/smoothscroll.min.js"></script>
+<script src="/assets/plugins/gumshoe/gumshoe.polyfills.min.js"></script>
+<script src="/assets/js/main.js"></script>
+
+</body>
+</html>

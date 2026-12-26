@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Prompt Engineering Conference - Online, October 16, 2023</title>
+	<link rel="canonical" href="https://promptengineering.rocks/2023-online/Daniel_Kocot_adorsys_Leveraging_Prompt_Engineering_for_Effective_OpenAPI_Descriptions_of_APIs">
+	<!-- link previews: _build/og_images.py -->
+	<meta property="og:title" content="Prompt Engineering Conference - Online - October 16, 2023">
+	<meta property="og:description" content="The world&#x27;s first conference about prompt engineering. Probably the most exciting prompt engineering conference in Online!">
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://promptengineering.rocks/2023-online/Daniel_Kocot_adorsys_Leveraging_Prompt_Engineering_for_Effective_OpenAPI_Descriptions_of_APIs">
+	<meta property="og:site_name" content="Prompt Engineering Conference">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:image" content="https://promptengineering.rocks/og/aff95993d566682a.jpg">
+	<meta property="og:image:secure_url" content="https://promptengineering.rocks/og/aff95993d566682a.jpg">
+	<meta property="og:image:type" content="image/jpeg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="600">
+	<meta property="og:image:alt" content="Prompt Engineering Conference - Online - October 16, 2023">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:site" content="@PromptEngConf">
+	<meta name="twitter:creator" content="@PromptEngConf">
+	<meta name="twitter:title" content="Prompt Engineering Conference - Online - October 16, 2023">
+	<meta name="twitter:description" content="The world&#x27;s first conference about prompt engineering. Probably the most exciting prompt engineering conference in Online!">
+	<meta name="twitter:image" content="https://promptengineering.rocks/og/aff95993d566682a.jpg">
+	<meta name="twitter:image:alt" content="Prompt Engineering Conference - Online - October 16, 2023">
+
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Prompt Engineering Conference conference">
+
+	<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+	<link rel="manifest" href="./assets/site.webmanifest">
+
+	<!-- Google Font -->
+	<link href="https://fonts.googleapis.com/css?family=Montserrat:600,700,800|Roboto:300,400,700&display=swap" rel="stylesheet">
+
+	<!-- FontAwesome JS-->
+	<script defer src="/assets/fontawesome/js/all.min.js"></script>
+
+	<!-- Theme CSS -->
+	<link id="theme-style" rel="stylesheet" href="assets/css/theme.css">
+
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Monoton&display=swap" rel="stylesheet">
+
+
+
+<!-- Twitter conversion tracking base code -->
+<script>
+	!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+	},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+	a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+	twq('config','');
+	</script>
+	<!-- End Twitter conversion tracking base code -->
+	
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TJD11HYWN5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-TJD11HYWN5');
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id="></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', '');
+</script>
+
+<style>
+	.tinted {
+		box-shadow: 0 3000px rgba(30, 30, 90, 0.7) inset;
+	}
+	.retro {
+		font-family: 'Monoton', sans-serif;
+	}
+	.logo {
+		color: white;
+		font-weight: 400;
+	}
+	.logo img {
+		max-width: 400px;
+		height: auto;
+	}
+	.theme-bg-primary {
+		background: #6b40d8;
+	}
+	.hero-block .social-list li, footer .social-list li {
+		font-size: 1.75rem;
+	}
+	.hero-block .social-list li a, footer .social-list li a {
+		color: white;
+		text-decoration: none;
+	}
+	.hero-block .social-list li a:hover, footer .social-list li a:hover {
+		color: white;
+		text-decoration: none;
+	}
+	html {
+		scroll-behavior: smooth;
+	}
+	section[id] {
+		scroll-margin-top: 70px;
+	}
+	#home {
+		scroll-margin-top: 70px;
+	}
+	.hero-cta a, .hero-cta a:hover { text-decoration: none; }
+	:root {
+		--brand: #6b40d8;
+		--brand-light: color-mix(in srgb, #6b40d8 70%, white);
+		--brand-lighter: color-mix(in srgb, #6b40d8 45%, white);
+		--brand-lightest: color-mix(in srgb, #6b40d8 15%, white);
+		--brand-pale: color-mix(in srgb, #6b40d8 10%, white);
+		--brand-dark: color-mix(in srgb, #6b40d8 100%, black 20%);
+		--brand-darker: color-mix(in srgb, #6b40d8 100%, black 35%);
+	}
+</style>
+
+
+<body>
+	<header id="header" class="header fixed-top">
+		<div class="branding">
+			<div class="container-fluid">
+				<nav class="main-nav navbar navbar-expand-lg">
+					<div class="site-logo"><a href="index.html">
+                        <!-- <img class="logo-icon" src="assets/images/logo-white.svg" alt="logo"></a> -->
+                    </div>
+
+					
+
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+
+					<div id="navigation" class="navbar-collapse collapse  justify-content-lg-end me-lg-3">
+						
+						<ul class="nav navbar-nav">
+
+							<li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+							
+							<li class="nav-item"><a class="nav-link" href="index.html#schedule">Schedule</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#speakers">Speakers</a></li>
+							
+							<li class="nav-item"><a class="nav-link" href="index.html#playlist">Playlist</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#sponsors">Sponsors</a></li>
+						</ul><!--//nav-->
+						
+					</div><!--//navabr-collapse-->
+
+				</nav><!--//main-nav-->
+
+			</div><!--//container-->
+		</div><!--//branding-->
+	</header><!--//header-->
+
+	
+	<div id="home" class="hero-block">
+		<div id="hero-carousel" class="hero-carousel carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+			<div class="carousel-inner">
+				
+				<div class="carousel-item tinted active" style="background:url('../photos/pec-1.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-2.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-3.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-4.jpg') no-repeat center; background-size: cover;"></div>
+				
+			</div>
+
+		</div>
+		<div class="container">
+			<div class="hero-text-block text-center" style="max-width: 100%;">
+				<h1 class="logo"><img src="assets/images/logo-token.png" alt="Prompt Engineering Conference" style="max-width: 100%; height: auto;"></h1>
+				
+				<h2 class="text-white">Learn how to interact with the most advanced AI on our planet</h2>
+				<h3 class="text-white"><i class="far fa-calendar-alt me-2"></i>October 16, 2023 <i class="fas fa-map-marker-alt mx-2"></i>Online</h3>
+				<div class="hero-cta mt-5">
+					
+					<a class="btn btn-secondary btn-lg" href="https://www.youtube.com/playlist?list=PLQEYbmzcCfpe-3GLDTtwvfF6MpjLVVFZ1" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="white" style="vertical-align:middle;margin-right:6px"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1C4.5 20.5 12 20.5 12 20.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>Playlist</a>
+					
+					
+			    </div>
+					<ul class="social-list list-inline mt-4">
+						<li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+						<li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+					</ul>
+				
+			</div><!--//hero-text-block-->
+		</div><!--//container-->
+
+	</div><!--//hero-block-->
+	
+
+	<div class="stats-block theme-bg-primary text-white py-4 text-center">
+		<div class="container">
+			<div class="row">
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">1</div>
+						<div class="unit">Day</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">30+</div>
+						<div class="unit">Speakers</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">2</div>
+						<div class="unit">Tracks</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">250+</div>
+						<div class="unit">Attendees</div>
+					</div><!--//item-->
+				</div><!--//col-->
+			</div>
+		</div><!--//container-->
+	</div><!--//stats-block-->
+
+
+<!-- CONTENT -->
+
+
+<style>
+  .talk-content .desc p,
+  .talk-content .desc li {
+    text-align: justify;
+    line-height: 1.75;
+    color: #444;
+    font-size: 0.95rem;
+  }
+  .talk-content .desc {
+    padding-bottom: 0.25rem;
+  }
+  /* Phones: speaker card and abstract stack full width; justified text leaves rivers in a narrow column */
+  @media (max-width: 767.98px) {
+    .talk-content .desc p,
+    .talk-content .desc li { text-align: left; }
+    .talk-speaker .card-img-top { max-width: 320px; margin: 0 auto; }
+  }
+</style>
+
+<section id="speakers-section" class="speakers-section section">
+  <div class="container">
+    <h1 class="section-heading text-center mb-3">Leveraging Prompt Engineering for Effective OpenAPI Descriptions of APIs</h1>
+    <div class="row">
+
+      <div class="col-12 col-md-4 col-lg-3 mb-4" style="align-self:start;">
+        <div class="card rounded-0 talk-speaker">
+          <img src="../speakers/Daniel Kocot.png" class="card-img-top rounded-0" alt="">
+          <div class="card-body">
+            <h5 class="card-title mb-2">Daniel Kocot</h5>
+            <div class="card-text mb-3">
+              <div class="meta">adorsys</div>
+            </div><!--//card-text-->
+          </div><!--//card-->
+          <div class="card-footer text-muted">
+            <ul class="social-list list-inline mb-0">
+              
+              <li class="list-inline-item"><a  href="https://www.linkedin.com/in/danielkocot/"><i class="fab fa-linkedin-in fa-fw"></i></a></li>
+              
+              
+            </ul><!--//social-list-->
+          </div>
+        </div><!--//card-->
+      </div><!--//col-->
+
+      <div class="col-12 col-md-8 col-lg-9 mb-4">
+        <div class="card rounded-0 talk-content">
+          <div class="card-body">
+
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Abstract</h5>
+                <p><p>In this session, we will delve into the practical and effective use of Prompt Engineering in designing detailed, accurate, and user-friendly OpenAPI descriptions for APIs. OpenAPI, a widely accepted standard for describing RESTful APIs, plays a critical role in API design, development, and usage. It allows both humans and machines to understand and interact with the capabilities of a service without direct access to the source code.</p>
+<p>However, creating accurate and comprehensive OpenAPI descriptions can be a daunting task. This is where Prompt Engineering, a cutting-edge technique, can significantly enhance the process. It enables AI models to understand and generate more accurate, contextually relevant responses, hence perfect for crafting intricate API descriptions.</p>
+<p>In this session, we will explore strategies for translating API operations into natural language prompts, effective ways of refining API models based on generated prompts, and practical demonstrations of how these techniques can improve the API development workflow. Attendees will gain a deeper understanding of how to leverage AI and Prompt Engineering in producing high-quality OpenAPI descriptions, leading to better-designed, more robust, and easily understandable APIs.</p></p>
+              </div>
+              <div class="desc p-2 p-lg-3">
+                <p></p>
+              </div>
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Bio</h5>
+                <p><p>Daniel Kocot is a Principal Integration Architect at adorsys, specializing in API strategy and scalable architectures. He helps organizations design API ecosystems as strategic assets for AI and digital transformation.</p></p>
+              </div>
+
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Video</h5>
+                <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
+                  <iframe src="https://www.youtube.com/embed/Ndn5UiyMgQM" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+              </div>
+              
+
+          
+<details class="tx-fold" style="margin:.25rem .75rem .5rem;font-size:.75rem;color:#8a919c;"><summary style="cursor:pointer;opacity:.75;">Transcript</summary><div lang="en" style="max-height:20rem;overflow:auto;margin-top:.5rem;font-size:.85rem;line-height:1.55;"><p style="margin:0 0 .6em;"><a href="https://youtu.be/Ndn5UiyMgQM?t=2" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">0:02</a> hi welcome to my talk about leveraging prompt engineering for Effective open API descriptions of apis so very long title actually just talking about what you can do by using prompt engineering to yeah create effective open API descriptions whatever that means actually so we will have a look at it in I think nearly 30 minutes to go or 25 minutes to go so really have a look at the stuff you would like to see so my name is in C I'm working for COD Centric in Germany and I'm the head of API experience in operations so we're doing a lot of consultancy work with our customers and I'm also voluntary and Asing API Ambassador so I'm focusing on really bringing up this aing API definition to another level and talking about it also when I'm not talking about open API stuff and other stuff actually so going into the work our daily work actually when we really think with customers about apis we really think about them actually to be honest and we always talk about life cycles all the time so we really focusing on doing things automatically programmatically so we really want to spend not so much time in doing things in the field maybe at the beginning we start to think about ah yeah we have to do this we have to do that but then in the next step really focus on Automation in that field so really our point of view is</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Ndn5UiyMgQM?t=95" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">1:35</a> really to look at the stuff thinking about that and yeah really think about how can we optimize this stuff or how can we bring maybe AI into the field actually to really think about stuff from a different direction and maybe focus on other things then and and doing the ground work with Automation and AI in the context actually so and when we have life cycles like the it's always about that we have a consumer need at first so really somebody is looking for something is doing Discovery within the organization hopefully the organization has an portal a Marketplace or whatever to really make sure that consumers can discover things and maybe the discovery is not successful then we really have to yeah understand the needs of the customers we Define requirements then we go over to the design draft drafting the first design have a review on that then do doing the implementation with some help and move on with testing but to be honest testing is always starting with the with the first draft of an API but for for the normal purpose it's easier to have this life cycle like having a separate test stage or something like that and do the deployment of the API and service then having some kind of monitoring seeing what is happening with the API is it used or is not used and then maybe we have to think</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Ndn5UiyMgQM?t=187" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">3:07</a> about to of retirement or we have to think about maintain the API to to really make sure that it fits to Consumer needs again and again but this is a very complex one so it's even condensed but it's really a complex workflow complex life cycle so let's just focus on specific steps so really understanding the needs bringing up the stuff thinking about the first draft of the API go into the review stage think about implementation and then really looking at a test side so this is really something what we learned in the last month actually with talking by talking with customers actually about the principles of bringing in something like AI by using chat GPT maybe using GitHub co-pilot or other co-pilots that are available right now so really thinking about what what is what is actually possible and what is meant to be obtained or maintained by another party by using a specific kind of tool so when we look at the needs the API providers should be supported by enablement teams to to really think about this design thinking mythologies to to bring up apis actually and what you need to really understand need is to have personas</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Ndn5UiyMgQM?t=281" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">4:41</a> available a good thing actually but also a very tricky one to be honest and for this personas you might need empathy Maps you might want to use really sharpen the results something like what how why actually to to really make sure you have all the mythology available that are implemented by by using some kind of design thinking and maybe you bring up somehow cat GPT into that context definitely in the end where you really summarize stuff so when we go further by just looking at prompting it's getting interesting so normally it's quite hard to talk about personas so you really have to focus on it but when you're working with more technical guys it's it's really hard to to make them think in Persona so maybe it's a good start to just ask chap GPT for a Persona in that cont in that context saying okay we want to create a developer Persona with a main technical skills of java and open API that's actually quite easy you just have to put in the prompt and say okay that's what we need and you see on the right side actually a result so this is something we can rely on in the normal concept you really would focus with somebody who's sufficient in this to really create personas all the way but what we do now for this talk is to really use chat for that actually will you go further having these somehow created Persona and move</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Ndn5UiyMgQM?t=379" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">6:19</a> on looking at to create an empathy map yeah what what is he really thinking what what feels the person what what is the person saying in that cont it's actually quite hard to create some some some EMP map but I did it already with using just jpt by just using the Persona up front to really make sure that it's possible for prompting when you have all the information available to really create an empathy map and not to spend time on that on creating something it's actually not a good description because um when you use something like diagrams in the context of jgpt is always using mermaid and mermaid is not so far in in really presenting ideas of designed thinking principles and mythologies actually so it's something you you just have to to put on The Leverage and say okay this is what chap GPT put out of the all written in Persona description and and then creates actually an empathy map but even in that case jbd could be helpful if you would create the Plugin or something like that to really create this amplify map we know from the books in regards of design thinking and so on so it's really about something to to make it it shouldn't be visible but but it could be made visible actually so far and we can move further thinking about H the what Hawaii mythology actually we again use the Persona of</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Ndn5UiyMgQM?t=473" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">7:53</a> Alex Alex Morgan who has been created by chat jpt so far so really thinking about about the What the how and the why and it creates actually another mind map for us to really make sure that that we have this Persona available so if you have created a Persona on your own you could even with prompting bring it up to other visualization because this is something which normally takes time in that case you just put in the data saying okay this is what we already have and make it visualize in another way and and to make things more obvious for others to read about this Persona actually and we can move further and thinking about yeah we can do something like a customer Journey map yeah what what is uh what is the the the personal really thinking of and what are the considerations what decisions to take and actually what actions what advocacy and and really make sure that we are always on this yeah nearly customer Journey or consumer Journey so that we really think more in the way the customer is thinking not really saying ah yeah it's it's a consumer because even in the context of an API it's even more complex because we just focused on the directly involved consumer but we also have in this context users available which could be</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Ndn5UiyMgQM?t=568" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">9:28</a> more complicated even to yeah to follow actually so we we have the possibilities there with some prompting to to make more informations available about these specific users of applications that are using apis actually then that's really one good perspective to really move to move on to really play with the information available not really create information on your own just we it just for for the example here to have a Persona available but really to think about to to collect data about users of applications to create personas in regards of users of applications that are using apis and also really think about who is using these apis to create create new applications to really make sure that you have all the information gathered in one place so we we are in a large language model actually again covering all the data covering all the data sets and then make it possible for others to create this yeah subset informations actually to really bring up informations from the already available informations and and reather them and and make make them more compromised or another way visualized or anything like that to really make sure everybody understands the need of the specific personas using apis in</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Ndn5UiyMgQM?t=663" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">11:03</a> their context actually and that's a really thing to to move forward not to really think about I have to interview this one this person I have to interview this person again and again again in this in this context of an Enterprise it's quite hard actually to gather all the informations but to to really make sure that you that you're collecting informations all over and all over again actually it's it's really good to make this available for prompting to get to get information more consistent actually it's it's quite quite important then but to really make sure that others can use these informations so now we know who might be using the apis we creating and when we think further in this in this in this life cycle actually we have to think about yeah we have to build a first draft so we really think should think about oh what is what are the consumers needing and we should write down this into a description normally the people now because they learned they have to design first apis they're always going on with using stuff like open API but that might not be a good choice actually it might be better but we do it here with open API not to make it more comp complicated but to really think about it it might be better to have a DSL available so domain specific language so that we really can</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Ndn5UiyMgQM?t=758" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">12:38</a> think more in a language that is more accomplished to our situation where we are in so maybe more natural language based having specific paradex and and Concepts actually programming language to make sure that it's easy for all training large language model in the end to fully support the process because having an OP API description will see this fervor actually it's not that easy so really think about the steps to take actually ah it's it's it's not so natural talking about in an open API description but really think about oh what what is to take to really make it more domain specific so more organization specific so that we have a specific language for the organization available but when we look at the things we could do with prompting actually we could use co-pilot for visual studio for that or Visual Studio code actually and we can describe an API by using the chat or as a comment in the code actually saying something like create a new product open API definition using problem plus Json for errors and H plus Jason for the data oh very technical everybody would say so it's it's it's not the kind of thing you would you would expect actually when you when you are thinking</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Ndn5UiyMgQM?t=852" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">14:12</a> about you have business people available so this so-called citizen developers by literature actually and there are really a lot people in Enterprise companies who are citizen developers they can't get a thing out of this because they might understand that we need a definition of a new product open of a new product API actually that's the that's the point but then using problem plus Json for errors and help plus Json for data they're lost and then if you create would create something in the chat or in the comment of in the code actually in a file it will create an API disc description out of the blue so with maybe no context really when you just use co-pilot as it is open is it open to all available actually so that you get you you will not get the right data set actually so it's really something you need to to explain then by others actually that are more technical to really make sure that there is the right data at the right time and this is really something that is quite difficult so in the end when we are working Enterprise contexts you need this fully closed co-pilot type of thing that you really are able to create large</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Ndn5UiyMgQM?t=946" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">15:46</a> language models offic systems API definitions on your own because you really want that there is something created that's always relying on standards and so on because you have process CES underneath that really need to be maintained by using some kind of specific governance methods or anything like that so that you're really aware that this open API definition is right that's why I was talking about this specific um domain specific language actually having something like Microsoft types spec available where you're focusing coming from the data model just to create interfaces based on that data model not really bringing up something oh yeah I will do an open API definition no don't talk about that just say oh yeah we will create interfaces because this is more programmatically at the moment this is not working actually with calet quite well because co-pilot isn't understanding directly what you want to achieve because co-pilot isn't knowing anything about Microsoft typect so really so far so it's bringing up typescript things so it's not something you will achieve by just having co-pilot running somewhere you really need to think about to create large language models based on something like M the Microsoft typ spec specification which is growing in the background actually by getting new versions every month available so there is a lot of movement actually in that field but it will help</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Ndn5UiyMgQM?t=1039" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">17:19</a> us to create in the end good API definitions for people coming more from the business side so that they don't have to think about the problem plus Jon the hell plus Jon stuff of representation they just can create and say can come up and create something like a new product API a new order API or something like that what you actually need and then copil is bring up the power actually towards the stuff and saying oh yeah you're just a business user you don't have any ideas about what is technical has technical to be done I just create this interface and I just put up a specific specific data models backed by data products and data contracts actually to really obtain the things but this is a lot to do in the backend actually to really make sure that the large language model is available by so for so many people actually to bring up the value for the whole organization in that case so when we have created this first draft let's let's call it actually draft so we get this definition back we get into a first step of review actually so we really have to review things there was some kind of an idea from the API handman on on on the internet so it's it's on his on his blog actually to be honest and it was to to record the results of a validation as a basis of possible review in an axle sheet actually in an axel table and it's really something to to to think about</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Ndn5UiyMgQM?t=1132" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">18:52</a> and and think about it more deeply it's really not really some something you would like to do automatically or anything like that so you really have to think about oh yeah what what do we have to think about so we have to draw con conclusions and uh how we would like to have API designs within the organization so and and then we have evaluations we are just collecting data and seeing what what is happening actually by just charging rule sets or something like that to to to really come up to really back the quality of of the design of an API and and really make sure that that people understand what we are doing in a blackbox so nobody needs to have a real idea what we are testing or what we are um having rule sets for actually to to obtain an API to be good for the organization good designed actually for the organization and that's that's one of the of the of the key key things to really think about about so when we go further in prompting the stuff it would be good and it's actually possible but it's uh it has to be it has to be adapted actually for for the organization but in the end we are able to review API definitions already with chat GPT saying okay go go through it and and think about it but be careful then because you receive a protocol of General</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Ndn5UiyMgQM?t=1225" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">20:25</a> observations end point specific OB observations and recommendations but be careful with them because they're not totally relying 100% in regards of the large language model of your organization so far when you just are using the the basic set by open API open AI or some somebody else who's bringing up the stuff so it's not related to your own so you really have to maintain an large language model with inside the organization to really have these possibilities available so saying that that something about the open API versions so in that case using free. oo is good yeah it's widely adopted maybe you should uh use but this is something maybe obtained in the in uh in the organization to use something like free3 to be more on the on on a higher adopted version or something like that yeah that you need an info block so that that are the basics actually so talking about content types you have to choose hell plus Json for data problem plus Json for errors there's a good choice especially saying that by by aiming for hyper media driven apis and standard error handling or something like that and you then go can go really further saying okay go deeply into the methods and make sure that that there is something available because in the end we want to implement a service in regards of the</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Ndn5UiyMgQM?t=1318" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">21:58</a> API so really because we starting with the design of an API we choose that way actually when you when you would think about starting by by by code first which is also a a good a good way to start it really depends on your organization so far not to start by Design first thinking about code first in that context it would be actually the same you would create an API programmatically not creating this open API description it would be it would be actually same so you need in all the cases this large language model to really have a good value for the organization as a whole in the end so really thinking about is it worth to to to do the revenue steps by asking yeah some kind of large language model is this a good API definition in the context of the organization but this we we see there here actually can really help us not to have somebody there available thinking about oh yeah I have to look at the API because it's the revenue step it's actually part of the pipeline then to really automate the things and and give feedback and then you maybe have some things if the AI is saying oh yeah that's not actually a good a good definition we see their blockers that you just stop the process then so it's it's actually a good thing a good way to go and to really obtain a good API in that case so and we are now actually moving from</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Ndn5UiyMgQM?t=1411" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">23:31</a> this first draft review to the implementation of the API so really think about oh yeah we need a portal Marketplace or have a portal of marketplace and and really bring up this API with a back end available to really yeah suit the the use cases based on the description and so far so and we could think about having an AI really think yeah really talking about how yeah how can I do the implementation so far because sometimes developers might be not sufficient in the Technologies used in the company so they need some kind of guidance and that's the the way to really bring up then co-pilot into the process saying okay what is needed actually so we do some prompting there and we just chat with co-pilot with within the um Visual Studio code actually saying okay we want to create the spring boot back end for our project so we have this API available and they're saying oh please use open API generator and generate the whole back end to be honest coming from deel from a development side actually that's not the best approach but it's a good starting point so maybe you need then another large language model getting the information back how your organization is creating Services based on an open API it's actually the same by by just starting with with code first actually really bring up the stuff you want to have there and bring up all the</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Ndn5UiyMgQM?t=1506" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">25:06</a> data saying this is what you need and make sure that the AI is is able to re to really bring up the stuff and make people productive in the end because this is what we want we want to have productive developers and how they achieve it it really depends on the organization so if the organization is is need into having something like having a chatboard available and saying okay this these are the steps to go because we are covering our organization documentation data and and this is the way to go and you don't have to search for tutorials or something like that that's a really good place to go so it's all about yeah really Gathering the data and put it onto onto a large language model and really let the people play with the large language model for testing it's actually the same we can use AI there to to Really test an API to really test the service actually to create in the end test cases because it's always the same what we are doing out there so we think about stuff we really move things up and we we create test cases all the time and and bring up stuff actually and and sometimes re repeat things so a good way to bring in something and say the chpt create test cases for this API definition I provide to you and there we have test</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Ndn5UiyMgQM?t=1600" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">26:40</a> cases even and that's a good thing also negative ones so we don't only test the happy path in that case there is something coming up saying oh yeah you could also think about testing the negative ative or the unhappy path actually to really to really bring up value again to make sure that things are also not working if there is something HP something negative actually happening so far and the good thing is so we created test cases maybe you use something like griin yeah let's create specifications in griin so we just say okay create gkin specifications from the test cases above and it's all written down so we can put on the things saying okay this is the API we have created test cases we we can document the test cases we can then go over moving up further saying okay we have ging specifications available for the test cases so we just need somebody to write the real tests for the for the apis that are available and the more you you you really think about this you really can underline the process use so earlier actually so you really think can think about what are the possibilities and in the future to be honest there will be even more you can use other testing per</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Ndn5UiyMgQM?t=1695" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">28:15</a> testing testing Frameworks maybe something like play play right which is coming right up but because a lot of people are using it to really make sure that again developer Pro Rises and it has to rise to really bring up good software and the more help we give to the de to the developers actually the more they have time to focus on on on the real things meant to be for creating good software actually so it's it's really up to us all here at this conference to to really show what is possible what are the possibilities to to really bring a lot of value to organizations to to Really rise up the things and and be there and just shine not just talking about tools and other stuff really really bring up existing things like like life cycles and so on what is needed to really obtain them for for a better future in regards of developer productivity and in the end about success because this is what we want to have with our customer at Centric actually we want to have successful projects with successful customers and this is what you really need in the case of really leveraging prompt engineering to to to another dimension so that was my talk about all the things in regards of prompt engineering and open API stuff so I hope you enjoyed what I really talked about</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/Ndn5UiyMgQM?t=1790" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">29:50</a> and have some other time at the conference and maybe see you in the real world goodbye</p></div></details>
+</div><!--//card-->
+          <div class="card-footer text-muted">
+          </div>
+        </div><!--//card-->
+      </div><!--//col--> 
+
+    </div><!--//row-->
+  <div class="text-center mt-4 mb-2">
+    <a class="btn btn-secondary btn-lg" href="./">Full lineup and tickets</a>
+  </div>
+  </div><!--//container-->
+
+</section><!--//speakers-section-->
+
+
+
+<section id="sponsors-section" class="sponsors-section section">
+  <div class="container">
+    <h3 class="section-heading text-center mb-3">Sponsors &amp; Partners</h3>
+    <div class="section-intro text-center single-col-max mx-auto mb-5">Want to become a sponsor? Get in touch!</div>
+    <div class="row logos justify-content-center">
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://arato.ai/" target="_blank"><img src="../sponsors/arato.png" style="--trim:33%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.comet.com/" target="_blank"><img src="../sponsors/comet.png" style="--trim:31%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.skool.com/ai-productivity-hub/about" target="_blank"><img src="../sponsors/aiproductivityhub.png" style="--trim:27%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.prompthub.us/" target="_blank"><img src="../sponsors/prompt-hub.png" style="--trim:39%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://packtpub.com/" target="_blank"><img src="../sponsors/packt.png" style="--trim:38%" alt=""></a></div>
+      
+    </div><!--//row-->
+    <div class="sponsors-cta text-center pt-5"><a class="btn-primary btn btn-lg" href="mailto:hello@promptengineering.rocks">Become A Sponsor</a></div>
+  </div><!--//container-->
+</section><!--//sponsors-section-->
+
+
+
+
+
+
+
+<footer class="footer py-5 theme-bg-primary">
+    <div class="container text-center">
+
+        <ul class="social-list list-inline mb-4">
+            <li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+            <li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+        </ul>
+
+    </div><!--//container-->
+</footer>
+
+
+<!-- Javascript -->
+<script src="/assets/plugins/popper.min.js"></script>
+<script src="/assets/plugins/bootstrap/js/bootstrap.bundle.js"></script>
+<script src="/assets/plugins/smoothscroll.min.js"></script>
+<script src="/assets/plugins/gumshoe/gumshoe.polyfills.min.js"></script>
+<script src="/assets/js/main.js"></script>
+
+</body>
+</html>

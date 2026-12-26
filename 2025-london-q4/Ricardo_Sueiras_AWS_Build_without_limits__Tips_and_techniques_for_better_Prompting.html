@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Ricardo Sueiras: Build without limits - Tips and techniques for better Prompting | Prompt Engineering Conference London 2025 Q4</title>
+	<link rel="canonical" href="https://promptengineering.rocks/2025-london-q4/Ricardo_Sueiras_AWS_Build_without_limits__Tips_and_techniques_for_better_Prompting">
+	<!-- link previews: _build/og_images.py -->
+	<meta property="og:title" content="Ricardo Sueiras: Build without limits - Tips and techniques for better Prompting | Prompt Engineering Conference London">
+	<meta property="og:description" content="AI Coding Assistants promise to revolutionise developer productivity, yet many engineers struggle to achieve consistent results. Drawing from my twelve month journey with these tools, this talk...">
+	<meta property="og:type" content="article">
+	<meta property="og:url" content="https://promptengineering.rocks/2025-london-q4/Ricardo_Sueiras_AWS_Build_without_limits__Tips_and_techniques_for_better_Prompting">
+	<meta property="og:site_name" content="Prompt Engineering Conference">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:image" content="https://promptengineering.rocks/og/5037673f89449bf7.jpg">
+	<meta property="og:image:secure_url" content="https://promptengineering.rocks/og/5037673f89449bf7.jpg">
+	<meta property="og:image:type" content="image/jpeg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="675">
+	<meta property="og:image:alt" content="Ricardo Sueiras: Build without limits - Tips and techniques for better Prompting | Prompt Engineering Conference London">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:site" content="@PromptEngConf">
+	<meta name="twitter:creator" content="@PromptEngConf">
+	<meta name="twitter:title" content="Ricardo Sueiras: Build without limits - Tips and techniques for better Prompting | Prompt Engineering Conference London">
+	<meta name="twitter:description" content="AI Coding Assistants promise to revolutionise developer productivity, yet many engineers struggle to achieve consistent results. Drawing from my twelve month journey with these tools, this talk...">
+	<meta name="twitter:image" content="https://promptengineering.rocks/og/5037673f89449bf7.jpg">
+	<meta name="twitter:image:alt" content="Ricardo Sueiras: Build without limits - Tips and techniques for better Prompting | Prompt Engineering Conference London">
+
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="AI Coding Assistants promise to revolutionise developer productivity, yet many engineers struggle to achieve consistent results. Drawing from my twelve month journey with these tools, this talk...">
+
+	<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=6c076a468c">
+	<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png?v=6cfbabe03d">
+	<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=e531c130f6">
+	<link rel="manifest" href="./assets/site.webmanifest?v=7dcecc9c23">
+
+	<!-- Google Font -->
+	<link rel="stylesheet" href="/assets/css/fonts.css?v=ac4f21e544">
+
+	<!-- FontAwesome JS-->
+	<link rel="stylesheet" href="/assets/css/icons.css?v=25ca3d318d">
+
+	<!-- Theme CSS -->
+	<link id="theme-style" rel="stylesheet" href="/assets/css/theme.css?v=fe79d8a2eb">
+
+
+
+
+
+<script>/* analytics load after the page is shown (venue wifi) */function _later(f){addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(f)})}</script>
+<!-- Twitter conversion tracking base code -->
+<script>
+	!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+	},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+	a=t.getElementsByTagName(n)[0],_later(function(){a.parentNode.insertBefore(u,a)}))}(window,document,'script');
+	twq('config','');
+	</script>
+	<!-- End Twitter conversion tracking base code -->
+	<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "VideoObject",
+ "name": "Build without limits - Tips and techniques for better Prompting",
+ "description": "AI Coding Assistants promise to revolutionise developer productivity, yet many engineers struggle to achieve consistent results. Drawing from my twelve month journey with these tools, this talk reveals practical strategies for transforming frustrating experiences into reliable outcomes. I'll share specific techniques that have consistently produced good quality code, concrete examples of successful prompting patterns, and resources that developers can use. Whether you're new to AI assistants or looking to refine your approach, you'll leave with a better understanding of the potential of these tools' to improve your development efficiency.",
+ "thumbnailUrl": [
+  "https://promptengineering.rocks/2025-london-q4/teasers/Ricardo%20Sueiras.png",
+  "https://i.ytimg.com/vi/RS16ie_Bjco/hqdefault.jpg"
+ ],
+ "embedUrl": "https://www.youtube.com/embed/RS16ie_Bjco",
+ "url": "https://promptengineering.rocks/2025-london-q4/Ricardo_Sueiras_AWS_Build_without_limits__Tips_and_techniques_for_better_Prompting.html",
+ "inLanguage": "en",
+ "publisher": {
+  "@type": "Organization",
+  "name": "Prompt Engineering Conference",
+  "url": "https://promptengineering.rocks/"
+ },
+ "uploadDate": "2025-11-20T09:00:00+01:00",
+ "recordedAt": {
+  "@type": "Event",
+  "@id": "https://promptengineering.rocks/2025-london-q4/#event",
+  "name": "Prompt Engineering Conference London 2025 Q4",
+  "url": "https://promptengineering.rocks/2025-london-q4/",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Everyman Canary Wharf",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "London",
+    "streetAddress": "Crossrail Place, Canary Wharf, Level -2, E14 5AR, London, UK",
+    "addressCountry": "UK"
+   }
+  },
+  "startDate": "2025-10-16T09:00:00+01:00",
+  "endDate": "2025-10-16"
+ },
+ "author": [
+  {
+   "@type": "Person",
+   "name": "Ricardo Sueiras",
+   "worksFor": {
+    "@type": "Organization",
+    "name": "AWS"
+   },
+   "sameAs": "https://www.linkedin.com/in/ricardosueiras/"
+  }
+ ],
+ "keywords": [
+  "Prompt Engineering Conference",
+  "Prompt Engineering Conference London 2025 Q4"
+ ],
+ "transcript": "I've spent the last two years exclusively working with AI coding tools. During that time, what I've noticed is that whilst the tools have got better, the standout thing is actually developers have started to learn how to use them. And so what's happened is that we've learned new techniques, developers have shared those techniques, I'm using them on a daily basis. And so this talk really is a collection of all the things that currently seem to work well but this is changing so quickly that I've done this talk before and if I look at the talk 3 months 6 months ago it's just completely different. So anyway but first of all what is an AI coding assistant just to level set everyone an AI coding assistant is a UI either guey or text that provides a very developer centric focus over an LLM. They come in lots of different flavors. Plugins for your favorite IDE, new forks of IDE, cool new IDs, any Zed users here. Yay, good. And some cool called command line ones, but they all do the same thing. Okay, so I'm going to share these tips and tricks and then I've grouped them into three areas. The first one is around how as a developer and following on from the previous session you can use or how you can approach breaking down larger problems into smaller ones. Second one is really around actually how you craft better prompts and then the third one really probably the most important one is this evolving world of context engineering. So let's start off with breaking down complexity. The first thing that we're seeing and this is like a kind of a new movement is really before developers use AI coding systems before you actually create your first prompt is to actually think about actually what you're doing. There's this new movement called calm coding which effectively asks developers to shift left and spend more time. So, and I want more time, not 5 minutes, we're talking 1 hour, 2 hour to actually really think hard about the problem that they are working on. And this helps because what it allows them to do is actually break down big problems into smaller chunks. Again, this was echoed in the previous session. Okay, LM are really good. They're almost magical, but the mistake I see a lot of developers doing is they try and use it to do two big problems. They work really good in smaller problems. you have to help it find what those problems are by helping to break down and we're seeing emerging open source tools that help developers do this right so you can actually this is just one I've been using it does a pretty good job again previous in the previous session they talked about building incrementally and this is very true when using AI coding assistance okay don't try and do everything in one go it's best to break a large problem into smaller tasks maybe using the previous tool and then iterate and build slowly from a core and then building features on top of that. I think I've got my slides mixed out because this is the calm coding philosophy. Okay, it's a GitHub repo. It's definitely worth checking out if you want to find out more about actually how you can be more intentional before you start prompting. A new emerging pattern that's I guess happened probably since May this year is the use of a prompt to generate a plan. Okay. So you use a prompt, generate a plan and from that plan sorry generate tasks. I think the previous session also talked about this from a more broader perspective. But the tools are catching up. The tools now are providing opinionated perspectives on how you can do that. So how you can break down your problem into specific discrete tasks and then work from that. Actually I what I will say is that the tips I'm sharing today will work across any good AI coding assistant. Okay? whichever is your preferred whether you're using Zed, Copilot, Amazon Q or something else. Okay, they will they should work. I use several and they work across across all of them. So that's the first category. Okay, so the first category really is all about taking a breath, catching a breath and being more intentional. The second set are really around actually a few ideas around how you can craft better prompts. Again, focuses only on software developers, software development, not anything broader than that because that's my only experience. The first one which was definitely dealt in with a lot of detail is making sure that you don't go in for ambiguous prompts. It's the biggest mistake I see developers do and what you want to avoid is prompts like that on the left, right, which I still see, right? You want to try and pad as much detail as possible. But there is a counterpoint to this, okay? and that is that you need to make sure that you don't put any fluff in your prompts either. LLM, if you use a meta prompting to create prompts, okay, LLMs love to talk, they overengineer, they put too many words, they put emojis, hyphens, all that kind of stuff, right? So, edit ruthlessly. You can also, for example, because when these tools are being used, they generate tokens, you want to optimize how much tokens you use. So making sure that you're you get them to produce tur output. As a developer, I want you to I want the AI coding tool just to show me the code. I don't want the explanation. Sometimes I might, but not always because that's going to save me maybe 50% of the tokens I'm going to use and therefore it's going to be cheaper for me to to use. When providing prompts again for coding, probably the most impactful way you can get good outputs is pro by providing good examples. What you want to avoid really is generic examples. You have to be specific. You have to provide both inputs and outputs. And because LMS are good pattern matches, if you provide, for example, a sample function or class that you want as a template, the LMS will be really good at reproducing that over and over again. For example, I sometimes include things like this. If I'm creating JSON output, this is what I want it to look like. If I want error messages, what the or request packets, how do I how do these look and various other bits and pieces, right? If I put this in my example prompt, the LLM is going to use that when it's actually writing the code with the output and my application is going to behave how I want it to behave. Again, a more recent uh kind of like thing that we've seen is prompt prompts being written in ears format. is format actually came out of Rolls-Royce, the engineering teams that there and it was designed to make writing specifications really clear and condense. And so this is really useful. We basically rewrite our prompts in this if then when approach kind of goes back to when I first started working in tech 30 years ago when we used to write specs this way. But LLM's actually really like when you write prompts in this way. So ear is format or RFC 2119 which is like another version of this but an RFC doc. Um those are going to be stuff that you should look into to help you craft more succinct prompts that LLMs actually and again pre the previous speaker mentioned about developing a workflow of actually starting with a prompt testing it refining it and improving it. That's absolutely critical when you're doing this with AI coding assistant. Your first prompt is unlikely to be the prompt you finish with. Meta prompting is where you use the LLM to actually refine improve the prompt you started with and it's a very useful technique. But when you use it, so this for example is a prompt I started with. Again, it's not it's detailed enough, but I can then ask the LM to be a critic, which they're very good at. And then it will provide me some output, which I then again will have to refine and edit because they're very verbose. They like to talk and I don't want them to talk too much. And there's some really good posts. I' do have a QR code at the end of this presentation where I'm sharing all these things. Have your cameras ready at the end if you want to get all these links. A more recent kind of thing that I've seen a lot of developers do is shift from prompts which are ephemeral. They live in the IDE in a moment and when and whilst AI coding tools do allow you to like capture histories, it's not really the greatest place to keep them. So what developers are doing is they're shifting and moving the prompts into markdown documents and then creating simple prompts to say read the markdown document and start working from there. Now, as you start creating prompts within an organization, one of the things that separates good organizations from those organizations that are struggling is their ability to as a group to understand, learn, and share prompts that are working for their developers. No two developers are the same. They all work differently. We are very strongly opinionated people. Tabs versus spaces, Java versus Python, all that kind of thing, right? And so the same thing will happen with at least when I'm working with company customers and their engineering communities, they have these strong opinions and they like to share their prompts. And so you need to develop mechanisms that allow you to do that. And you then need to figure out how you make and automate that because the first level is actually just getting them to capture it. to put them in GitHub repos with a project or maybe even centralized but then actually making them easily discover discoverable so anyone can actually use prompts other people have created and we're already seeing people so this is from an AWS community hero who created this tool for his company Dazzen but now is being used by thousands of people to share prompts so that you don't have to start from the beginning we see we the early precursor to this was the cursor directory right which had literally hundreds of different cursor rules But these ones are specific for actually the prompts you actually use to actually start your process. And again, you need to make sure that the AI coding assistant you use actually supports you being able to reuse a prompts. So the tools I use, they actually have the ability for you to point somewhere to a shared repository and so actually like this. So they tend to use QCLI which is a command line AI coding tool. I can do slashprompts and it'll tell me the kind of prompts that I have got available to me that are copied down from my machine. And I've already mentioned this is just a you can't see it but this is at Amazon we have two and a half thousand shared prompts in in various git repos rep repositories. We have a 25k slack channel where people are talking about and sharing and improving prompts. So again, as you start as an organization using AI coding tools, start trying to create those communities to help your developers understand, make aware of the prompts, but also to help improve them as well because this is changing so quickly. The prompts in in in this repo that kind of started maybe a year ago and now probably very ineffective. And don't forget MCP. So actually, I've got my I've got my run MCP t-shirt. MCP doesn't just support tools and resources, right? It supports prompts. Very few MCP servers out there actually provide prompts. There are some cool projects that typically allow you to generate prompts and then regen. So, every time you effectively create new prompts that make it available, but it's something you should look at as a way of making prompts available to your developer communities. And the next one, really important if there's anything you take away from this is that LLMs are love to spend your tokens, right? It's our job to make sure we optimize for that, right? So, be frugal, right? Don't overpop populate your prompts. One of the biggest mistakes I see, and I'm going to talk about this in a future slide, is that everyone initially just puts everything in, and that's not about not a good idea, as we'll see in a second. Right? So next one, the third last one and the most important one is content engineering. All right, context engineering is the most outsized way for getting good output from AI coding assistants. In fact, context plus your prompt is the output you get. The prompt is important, but prompt without context will give you junk, right? And I can't underestimate that. If there's one another thing you take away from this is start thinking about how you're going to learn and get good at context engineering which is the hot topic. But what actually is context engineering? So models have this thing called a context window. And the context window is it's kind of like breathing space and allows it allows you to or it's what you put in it from the point of view of your prompt. The output of your prompt from the LLM additional files you might have as context. This all gets put into this kind of like context use part of it. And so understanding how that works is really important. I'm going to come later on to some of the issues that we see we're seeing in this space. And as as I mentioned before, don't put everything in. Even if you've got a really fancy model that's got a million tokens or 2 million tokens as they're coming out now, Stanford have said that after 20k that it's doesn't do any any better, right? So there's no point having a fancy million token context window because actually that's not going to give you better output, right? What will give you better output is being absolutely ruthless in your editing and your frugality. I mentioned that this is applies to any AI AI coding tool you're using. I use about four or five and they all manage context differently. Different capabilities, different levels of granularity, different visibility. And so what you need to do for the AI coding tools you're using, understand the different layers, okay, of how you can provide context and how you can provide and influence each of the steps because the AI coding tools, they prioritize certain layers, right? So if I want to make sure that I always influence it in one way, I need to understand where in that stack it it lives. And all the AI coding tools do this slightly differently. So the question I get asked is, \"Okay, Rick, what makes good context?\" There's no good answers, but here are some. Okay, data models are outsized in their ability to generate good context and guide AIs in a very specific path. If you're working with AI p AI, sorry, APIs, swagger files will are essential, right? And they make generating stub code simple, right? We can use other things as well. We can use architecture diagrams. You got an I was doing a live demo coding demo yesterday. I got an erd diagram and I generated a data model from a from a diagram. If you're doing any front end work, screen mockups can work. Although beware of the capabilities that some of the vendors out there are saying you can do with it. Now something that most people don't realize. I love MCP, but MCP stuffs your context window with junk, right? So what you got to do is you got to be very careful. What I actually now do is depending on what activity I'm doing, I will create a subtask, use MCP with a prompt to generate text and ask it to put it in a markdown document and put that as context as opposed to using the MCP tool itself. I will typically save significant amount of time and tokens in my context window. Right? So this is a really good tip because I can I can then disable those MCP servers because they can be chatty and they can use and go through your your tokens. So using these to kind of like help you optimize is like really important. And this is this is kind of like one of the one of the examples of how I do this. AI coding tools now pretty much all support agents.mmd. This is like a kind of a standard file that you put stuff that you care about which actually from the previous talk there's the this is the I was asked yesterday I was there's AI for the rest of us conference going on at the barbcin and I was asked in a live stream last weekend what's the number one tip you'd give developers and the number one tip is generate personas right custom agents we call them in Amazon QA but the idea is that you don't you don't want to create you when you're using an AI the AI I is like a stateless machine. It knows nothing. So what you want to do is create a bunch of personas based on the activity you're doing. So if you're doing database work, if you're doing software architecture, if you're doing testing, create your role and then switch to that when you're doing the prompt and then the LLM will actually have a completely different output. You can use AI these AI coding tools now in swarm mode which means you can delegate. So I can have a prompt that says I want you to start off as a product manager, generate use use user stories. Then I want you to switch to a data analyst and start building out some requirements, a data architect to bring the data model and then a software architect to then start building the component model. And what will happen is these AI tools now will actually spin up these different personas, start doing the work, create the documents, and you're orchestrating that all through the AI coding tool. So start thinking about what personas you need for the work you're doing. And there are different like context engineering strategies that are evolving or emerging rather. We have first one which is the traditional one which is okay I've got some context in some markdown files. I'm going to include that within my prompt. The next one is checkpointing where what we do is we get to a point within our conversation plus chats and we say I want you to dump everything into a file and I'm going to refer to that later on. Isolation is where you effectively decide to go down a rabbit hole. You don't want to pollute the current conversation and context. So you open up a new context window, do stuff, maybe summarize it using the another technique which is not in here and then you bring that back into your main thread. And then the compressing is where now increasingly our coding tools allowing you to compress context to save context window. Right? And what they'll typically do is use a number of different strategies to summarize the current window. And that's important because if you're coming close to your context limit, if you go over that, you'll start basically hitting what's called context rot where you'll start getting degraded output from your LLMs. And so these are the kind of the three categories of approach, summarizing, selective, and trim. I'm not going to I've just talked about them so I just won't repeat those. I've already mentioned that MCP tools are cool but they're dangerous unless you know how they affect your context window. So if you are using them today, use them and use your AI coding tools monitoring capabilities to see what your context window usage is. You your tool should allow you to do that. If not, switch to a different tool and then see the impact, right? and then optimize using the previous tip which again frugal with what you add. What we're seeing I mentioned context rot there are these are the four principle failure modes when people get frustrated with when they're trying to generate output and they think they're kind of like getting really good at context engineering. So the first one, context poisoning, is where you're doing stuff and LM we know to hallucinate. The hallucination enters the conversation and starts basically poisoning the rest of the output that comes through. We've all seen that, right? Context distraction is where we put too much stuff. We put everything in the kitchen sink and it just can't handle it and just goes and does its own thing. The confusion is where you like potentially put something in the context that actually is not relevant and it decides that's important because LMS will decide not you unless you maybe guide it which is again another reason why you want to only put in the context what you're currently doing. Don't just the tempt"
+}</script>
+	
+<meta name="build" content="bf6e670868a3">
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script>_later(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-TJD11HYWN5';document.head.appendChild(s)})</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-TJD11HYWN5');
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', '');
+</script>
+
+<style>
+	.tinted {
+		box-shadow: 0 3000px rgba(30, 30, 90, 0.7) inset;
+	}
+	.retro {
+		font-family: 'Monoton', sans-serif;
+	}
+	.logo {
+		color: white;
+		font-weight: 400;
+	}
+	.logo img {
+		max-width: 400px;
+		height: auto;
+	}
+	.theme-bg-primary {
+		background: #6b40d8;
+	}
+	.hero-block .social-list li, footer .social-list li {
+		font-size: 1.75rem;
+	}
+	.hero-block .social-list li a, footer .social-list li a {
+		color: white;
+		text-decoration: none;
+	}
+	.hero-block .social-list li a:hover, footer .social-list li a:hover {
+		color: white;
+		text-decoration: none;
+	}
+	html {
+		scroll-behavior: smooth;
+	}
+	section[id] {
+		scroll-margin-top: 70px;
+	}
+	#home {
+		scroll-margin-top: 70px;
+	}
+	.hero-cta a, .hero-cta a:hover { text-decoration: none; }
+	:root {
+		--brand: #6b40d8;
+		--brand-light: color-mix(in srgb, #6b40d8 70%, white);
+		--brand-lighter: color-mix(in srgb, #6b40d8 45%, white);
+		--brand-lightest: color-mix(in srgb, #6b40d8 15%, white);
+		--brand-pale: color-mix(in srgb, #6b40d8 10%, white);
+		--brand-dark: color-mix(in srgb, #6b40d8 100%, black 20%);
+		--brand-darker: color-mix(in srgb, #6b40d8 100%, black 35%);
+	}
+	.header {
+		/* a heavier frost (Marek 2026-10-13): at 12px, headings scrolling under the bar showed as a dark smudge */
+		background: rgba(20, 28, 37, 0.62) !important;
+		backdrop-filter: blur(30px) saturate(140%);
+		-webkit-backdrop-filter: blur(30px) saturate(140%);
+		border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+	}
+  /* speaker cards and the talk page's speaker / abstract boxes as frosted grey glass panes over a soft aurora (Marek
+     2026-10-14, option A of Desktop "speaker-glass-shards-2026-10-14"; buttons and icons keep their old design).
+     Opt-in: the section gets .spk-glass and a <div class="spk-aurora">. Phones skip the blur (dozens of blurred cards are
+     heavy there) and use a slightly more opaque grey, which reads the same over the already-blurred aurora. */
+  .spk-glass { position: relative; isolation: isolate; overflow: clip; }
+  .spk-aurora { position: absolute; inset: 0; z-index: -1; pointer-events: none; filter: blur(60px);
+    background: radial-gradient(40% 30% at 10% 12%, color-mix(in srgb, var(--brand) 40%, transparent), transparent 70%),
+      radial-gradient(35% 28% at 88% 10%, rgba(245,158,11,.30), transparent 70%),
+      radial-gradient(40% 30% at 72% 52%, rgba(20,184,166,.20), transparent 70%),
+      radial-gradient(42% 30% at 18% 62%, color-mix(in srgb, color-mix(in srgb, var(--brand) 45%, #ec4899) 30%, transparent), transparent 70%),
+      radial-gradient(40% 28% at 85% 90%, color-mix(in srgb, var(--brand) 30%, transparent), transparent 70%); }
+  .spk-glass .card { background: rgba(226,227,232,.5); border: 1px solid rgba(255,255,255,.72); border-radius: 26px; overflow: hidden;
+    -webkit-backdrop-filter: blur(24px) saturate(160%); backdrop-filter: blur(24px) saturate(160%);
+    box-shadow: 0 18px 44px rgba(30,15,40,.14), inset 0 1px 0 rgba(255,255,255,.9), inset 0 -1px 0 rgba(255,255,255,.3); }
+  .spk-glass .card-img-top { background: transparent; padding: 12px 12px 0; }
+  .spk-glass .card-footer { background: transparent; border-top: 0; }
+  /* readability first (Marek 2026-10-14): long text sits on a near-white pane, like the speaker pop-up's reading area,
+     and the company line goes darker than Bootstrap's muted grey */
+  .spk-glass .talk-content { background: rgba(247,247,250,.86); }
+  .spk-glass .card .meta { color: #3d3a40; }
+  .spk-glass .social-list a { color: #0a66c2; }   /* LinkedIn's own blue: the lighter theme blue is 2.5:1 on the glass */
+  /* LinkedIn as a frosted bubble on the headshot's rim (Marek 2026-10-20), on the event page's speaker cards and on the
+     talk pages. The headshot disks sit low in the square (centre 50% / 60%, radius ~36.5%), so 75% / 88% is the rim at
+     about five o'clock. Two LinkedIns: side by side, both lower right. Frosted white, the "in" in the brand colour. */
+  .spk-pic { position: relative; margin: 12px 12px 0; }
+  .spk-glass .spk-pic .card-img-top { padding: 0; }
+  .spk-li { position: absolute; left: 75%; top: 88%; transform: translate(-50%, -50%); width: 40px; height: 40px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center; color: var(--brand); font-size: 1.05rem; text-decoration: none;
+    background: rgba(255,255,255,.81); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+    border: 2px solid rgba(255,255,255,.95); box-shadow: 0 2px 10px rgba(0,0,0,.08); transition: background .2s; }
+  .spk-li.spk-li-left { left: 25%; }
+  .spk-li:hover, .spk-li:focus { background: rgba(255,255,255,.9); color: var(--brand); }
+  @media (max-width: 767.98px) { .spk-pic { margin: 8px 8px 0; } .spk-li { width: 34px; height: 34px; font-size: .92rem; } }
+  @media (max-width: 767.98px) {
+    .spk-glass .card { -webkit-backdrop-filter: none; backdrop-filter: none; background: rgba(232,233,238,.66); border-radius: 20px;
+      box-shadow: 0 10px 26px rgba(30,15,40,.12), inset 0 1px 0 rgba(255,255,255,.9); }
+    .spk-glass .card-img-top { padding: 8px 8px 0; }
+    .spk-glass .talk-content { background: rgba(248,248,250,.92); }
+  }
+</style>
+
+
+<body>
+	<header id="header" class="header fixed-top">
+		<div class="branding">
+			<div class="container-fluid">
+				<nav class="main-nav navbar navbar-expand-lg">
+					<div class="site-logo"><a href="index.html">
+                        <!-- <img class="logo-icon" src="assets/images/logo-white.svg?v=318fd0dbf1" alt="logo"></a> -->
+                    </div>
+
+					
+
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+
+					<div id="navigation" class="navbar-collapse collapse  justify-content-lg-end me-lg-3">
+						
+						<ul class="nav navbar-nav">
+
+							<li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#schedule">Schedule</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#speakers">Speakers</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#venue">Venue</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#playlist">Playlist</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#sponsors">Sponsors</a></li>
+						</ul><!--//nav-->
+						
+					</div><!--//navabr-collapse-->
+
+				</nav><!--//main-nav-->
+
+			</div><!--//container-->
+		</div><!--//branding-->
+	</header><!--//header-->
+
+	
+	<div id="home" class="hero-block">
+		<div id="hero-carousel" class="hero-carousel carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+			<div class="carousel-inner">
+				
+				<div class="carousel-item tinted active" style="background:url('../photos/pec-2.webp?v=d30e78b4a3') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-3.webp?v=dd1e70bd37') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-4.webp?v=9b68514cfd') no-repeat center; background-size: cover;"></div>
+				
+			</div>
+
+		</div>
+		<div class="container">
+			<div class="hero-text-block text-center" style="max-width: 100%;">
+				<h1 class="logo"><img src="/assets/images/logo-token.webp?v=02456e7de4" alt="Prompt Engineering Conference" style="max-width: 100%; height: auto;"></h1>
+				
+				<h2 class="text-white">Learn how to interact with the most advanced AI on our planet</h2>
+				<h3 class="text-white"><i class="far fa-calendar-alt me-2"></i>October 16, 2025 <i class="fas fa-map-marker-alt mx-2"></i>London, UK</h3>
+				<div class="hero-cta hero-cta-row">
+					
+					<ul class="social-list list-inline" style="margin:0;">
+						<li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+						<li class="list-inline-item me-3"><a href="mailto:hello@promptengineering.rocks"><i class="fas fa-envelope fa-fw"></i></a></li>
+						<li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+					</ul>
+					
+					<a class="btn btn-secondary btn-lg cta-right" href="https://www.youtube.com/playlist?list=PLQEYbmzcCfpdgo4z4htF2elNKqzwEbDIM" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="white" style="vertical-align:middle;margin-right:6px"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1C4.5 20.5 12 20.5 12 20.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>Playlist</a>
+					
+			    </div>
+				
+			</div><!--//hero-text-block-->
+		</div><!--//container-->
+
+	</div><!--//hero-block-->
+	
+
+	<div class="stats-block theme-bg-primary text-white py-4 text-center">
+		<div class="container">
+			<div class="row">
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">1</div>
+						<div class="unit">Day</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						
+						
+						<div class="number">35</div>
+						<div class="unit">Speakers</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">3</div>
+						<div class="unit">Tracks</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">250+</div>
+						<div class="unit">Attendees</div>
+					</div><!--//item-->
+				</div><!--//col-->
+			</div>
+		</div><!--//container-->
+	</div><!--//stats-block-->
+
+
+<!-- CONTENT -->
+
+
+<style>
+  .talk-content .desc p,
+  .talk-content .desc li {
+    text-align: justify;
+    line-height: 1.75;
+    color: #444;
+    font-size: 0.95rem;
+  }
+  .talk-content .desc {
+    padding-bottom: 0.25rem;
+  }
+  /* Phones: speaker card and abstract stack full width; justified text leaves rivers in a narrow column */
+  @media (max-width: 767.98px) {
+    .talk-content .desc p,
+    .talk-content .desc li { text-align: left; }
+    .talk-speaker .spk-pic { max-width: 320px; margin: 8px auto 0; }
+  }
+  /* Keynote / Workshop pill before the title, same as the schedule (index.html) */
+  /* AEO (2026-12-12): who, where and when in one plain line under the title; the video as a plain link under the player */
+  /* 2026-12-14: the line is hidden for people (the speaker card and the header already say it), still in the HTML for bots */
+  .aeo-hidden { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
+  /* Long titles (2026-12-14): lines of even length instead of one full line and a leftover word or two, in a narrower
+     column; a very long title steps down a size, on phones a mid-length one too */
+  .talk-title { max-width: 920px; margin-left: auto; margin-right: auto; text-wrap: balance; line-height: 1.25; }
+  .talk-title.is-long { font-size: 1.9rem; }
+  @media (max-width: 767.98px) { .talk-title.is-mid { font-size: 1.6rem; } .talk-title.is-long { font-size: 1.45rem; } }
+  .talk-yt-link { display: inline-block; margin-top: .6rem; font-size: .85rem; font-weight: 600; color: var(--brand); text-decoration: none; }
+  .talk-yt-link:hover, .talk-yt-link:focus { color: #222; text-decoration: none; }
+  .kn-pill { display: inline-block; background: var(--brand); color: #fff; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: .45em; letter-spacing: .06em; text-transform: uppercase; padding: 3px 10px; border-radius: 999px; margin-right: 10px; vertical-align: middle; line-height: 1.4; }
+</style>
+
+<section id="speakers-section" class="speakers-section section spk-glass">
+  <div class="spk-aurora" aria-hidden="true"></div>
+  <div class="container">
+    <h1 class="section-heading talk-title is-mid text-center mb-4">Build without limits - Tips and techniques for better Prompting</h1>
+    <p class="talk-line aeo-hidden">Talk by Ricardo Sueiras (AWS) at Prompt Engineering Conference London 2025 Q4, October 16, 2025, London.</p>
+    <div class="row">
+
+      <div class="col-12 col-md-4 col-lg-3 mb-4" style="align-self:start;">
+        <div class="card talk-speaker">
+          <div class="spk-pic"><img src="../speakers/Ricardo Sueiras.webp?v=57183996f9" class="card-img-top rounded-0" alt="Ricardo Sueiras"><a class="spk-li" target="_blank" rel="noopener" href="https://www.linkedin.com/in/ricardosueiras/" aria-label="Ricardo Sueiras on LinkedIn"><i class="fab fa-linkedin-in"></i></a></div>
+          <div class="card-body">
+            <h5 class="card-title mb-2">Ricardo Sueiras</h5>
+            <div class="card-text mb-3">
+              <div class="meta">AWS</div>
+            </div><!--//card-text-->
+          
+<details class="tx-fold" style="margin:.25rem .75rem .5rem;font-size:.75rem;color:#8a919c;"><summary style="cursor:pointer;opacity:.75;">Transcript</summary><div lang="en" style="max-height:20rem;overflow:auto;margin-top:.5rem;font-size:.85rem;line-height:1.55;"><p style="margin:0 0 .6em;"><a href="https://youtu.be/RS16ie_Bjco?t=5" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">0:05</a> I've spent the last two years exclusively working with AI coding tools. During that time, what I've noticed is that whilst the tools have got better, the standout thing is actually developers have started to learn how to use them. And so what's happened is that we've learned new techniques, developers have shared those techniques, I'm using them on a daily basis. And so this talk really is a collection of all the things that currently seem to work well but this is changing so quickly that I've done this talk before and if I look at the talk 3 months 6 months ago it's just completely different. So anyway but first of all what is an AI coding assistant just to level set everyone an AI coding assistant is a UI either guey or text that provides a very developer centric focus over an LLM. They come in lots of different flavors. Plugins for your favorite IDE, new forks of IDE, cool new IDs, any Zed users here. Yay, good. And some cool called command line ones, but they all do the same thing.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/RS16ie_Bjco?t=68" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">1:08</a> Okay, so I'm going to share these tips and tricks and then I've grouped them into three areas. The first one is around how as a developer and following on from the previous session you can use or how you can approach breaking down larger problems into smaller ones. Second one is really around actually how you craft better prompts and then the third one really probably the most important one is this evolving world of context engineering. So let's start off with breaking down complexity. The first thing that we're seeing and this is like a kind of a new movement is really before developers use AI coding systems before you actually create your first prompt is to actually think about actually what you're doing. There's this new movement called calm coding which effectively asks developers to shift left and spend more time. So, and I want more time, not 5 minutes, we're talking 1 hour, 2 hour to actually really think hard about the problem that they are working on. And this helps because what it allows them to do is actually break down big problems into smaller chunks.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/RS16ie_Bjco?t=130" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">2:10</a> Again, this was echoed in the previous session. Okay, LM are really good. They're almost magical, but the mistake I see a lot of developers doing is they try and use it to do two big problems. They work really good in smaller problems. you have to help it find what those problems are by helping to break down and we're seeing emerging open source tools that help developers do this right so you can actually this is just one I've been using it does a pretty good job again previous in the previous session they talked about building incrementally and this is very true when using AI coding assistance okay don't try and do everything in one go it's best to break a large problem into smaller tasks maybe using the previous tool and then iterate and build slowly from a core and then building features on top of that. I think I've got my slides mixed out because this is the calm coding philosophy. Okay, it's a GitHub repo. It's definitely worth checking out if you want to find out more about actually how you can be more intentional before you start prompting.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/RS16ie_Bjco?t=191" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">3:11</a> A new emerging pattern that's I guess happened probably since May this year is the use of a prompt to generate a plan. Okay. So you use a prompt, generate a plan and from that plan sorry generate tasks. I think the previous session also talked about this from a more broader perspective. But the tools are catching up. The tools now are providing opinionated perspectives on how you can do that. So how you can break down your problem into specific discrete tasks and then work from that. Actually I what I will say is that the tips I'm sharing today will work across any good AI coding assistant. Okay? whichever is your preferred whether you're using Zed, Copilot, Amazon Q or something else. Okay, they will they should work. I use several and they work across across all of them. So that's the first category.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/RS16ie_Bjco?t=238" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">3:58</a> Okay, so the first category really is all about taking a breath, catching a breath and being more intentional. The second set are really around actually a few ideas around how you can craft better prompts. Again, focuses only on software developers, software development, not anything broader than that because that's my only experience. The first one which was definitely dealt in with a lot of detail is making sure that you don't go in for ambiguous prompts. It's the biggest mistake I see developers do and what you want to avoid is prompts like that on the left, right, which I still see, right? You want to try and pad as much detail as possible. But there is a counterpoint to this, okay? and that is that you need to make sure that you don't put any fluff in your prompts either. LLM, if you use a meta prompting to create prompts, okay, LLMs love to talk, they overengineer, they put too many words, they put emojis, hyphens, all that kind of stuff, right? So, edit ruthlessly. You can also, for example, because when these tools are being used, they generate tokens, you want to optimize how much tokens you use. So making sure that you're you get them to produce tur output. As a developer, I want you to I want the AI coding tool just to show me the code. I don't want the explanation.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/RS16ie_Bjco?t=321" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">5:21</a> Sometimes I might, but not always because that's going to save me maybe 50% of the tokens I'm going to use and therefore it's going to be cheaper for me to to use. When providing prompts again for coding, probably the most impactful way you can get good outputs is pro by providing good examples. What you want to avoid really is generic examples. You have to be specific. You have to provide both inputs and outputs. And because LMS are good pattern matches, if you provide, for example, a sample function or class that you want as a template, the LMS will be really good at reproducing that over and over again. For example, I sometimes include things like this. If I'm creating JSON output, this is what I want it to look like. If I want error messages, what the or request packets, how do I how do these look and various other bits and pieces, right? If I put this in my example prompt, the LLM is going to use that when it's actually writing the code with the output and my application is going to behave how I want it to behave.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/RS16ie_Bjco?t=384" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">6:24</a> Again, a more recent uh kind of like thing that we've seen is prompt prompts being written in ears format. is format actually came out of Rolls-Royce, the engineering teams that there and it was designed to make writing specifications really clear and condense. And so this is really useful. We basically rewrite our prompts in this if then when approach kind of goes back to when I first started working in tech 30 years ago when we used to write specs this way. But LLM's actually really like when you write prompts in this way. So ear is format or RFC 2119 which is like another version of this but an RFC doc. Um those are going to be stuff that you should look into to help you craft more succinct prompts that LLMs actually and again pre the previous speaker mentioned about developing a workflow of actually starting with a prompt testing it refining it and improving it. That's absolutely critical when you're doing this with AI coding assistant. Your first prompt is unlikely to be the prompt you finish with. Meta prompting is where you use the LLM to actually refine improve the prompt you started with and it's a very useful technique.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/RS16ie_Bjco?t=460" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">7:40</a> But when you use it, so this for example is a prompt I started with. Again, it's not it's detailed enough, but I can then ask the LM to be a critic, which they're very good at. And then it will provide me some output, which I then again will have to refine and edit because they're very verbose. They like to talk and I don't want them to talk too much. And there's some really good posts. I' do have a QR code at the end of this presentation where I'm sharing all these things. Have your cameras ready at the end if you want to get all these links. A more recent kind of thing that I've seen a lot of developers do is shift from prompts which are ephemeral. They live in the IDE in a moment and when and whilst AI coding tools do allow you to like capture histories, it's not really the greatest place to keep them. So what developers are doing is they're shifting and moving the prompts into markdown documents and then creating simple prompts to say read the markdown document and start working from there.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/RS16ie_Bjco?t=520" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">8:40</a> Now, as you start creating prompts within an organization, one of the things that separates good organizations from those organizations that are struggling is their ability to as a group to understand, learn, and share prompts that are working for their developers. No two developers are the same. They all work differently. We are very strongly opinionated people. Tabs versus spaces, Java versus Python, all that kind of thing, right? And so the same thing will happen with at least when I'm working with company customers and their engineering communities, they have these strong opinions and they like to share their prompts. And so you need to develop mechanisms that allow you to do that. And you then need to figure out how you make and automate that because the first level is actually just getting them to capture it. to put them in GitHub repos with a project or maybe even centralized but then actually making them easily discover discoverable so anyone can actually use prompts other people have created and we're already seeing people so this is from an AWS community hero who created this tool for his company Dazzen but now is being used by thousands of people to share prompts so that you don't have to start from the beginning we see we the early precursor to this was the cursor directory right which had literally hundreds of different cursor rules But these ones are specific for actually the prompts you actually use to actually start your process. And again, you need to make sure that the AI coding assistant you use actually supports you being able to reuse a prompts. So the tools I use, they actually have the ability for you</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/RS16ie_Bjco?t=612" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">10:12</a> to point somewhere to a shared repository and so actually like this. So they tend to use QCLI which is a command line AI coding tool. I can do slashprompts and it'll tell me the kind of prompts that I have got available to me that are copied down from my machine. And I've already mentioned this is just a you can't see it but this is at Amazon we have two and a half thousand shared prompts in in various git repos rep repositories. We have a 25k slack channel where people are talking about and sharing and improving prompts. So again, as you start as an organization using AI coding tools, start trying to create those communities to help your developers understand, make aware of the prompts, but also to help improve them as well because this is changing so quickly. The prompts in in in this repo that kind of started maybe a year ago and now probably very ineffective. And don't forget MCP. So actually, I've got my I've got my run MCP t-shirt. MCP doesn't just support tools and resources, right? It supports prompts.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/RS16ie_Bjco?t=672" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">11:12</a> Very few MCP servers out there actually provide prompts. There are some cool projects that typically allow you to generate prompts and then regen. So, every time you effectively create new prompts that make it available, but it's something you should look at as a way of making prompts available to your developer communities. And the next one, really important if there's anything you take away from this is that LLMs are love to spend your tokens, right? It's our job to make sure we optimize for that, right? So, be frugal, right? Don't overpop populate your prompts. One of the biggest mistakes I see, and I'm going to talk about this in a future slide, is that everyone initially just puts everything in, and that's not about not a good idea, as we'll see in a second. Right? So next one, the third last one and the most important one is content engineering. All right, context engineering is the most outsized way for getting good output from AI coding assistants. In fact, context plus your prompt is the output you get. The prompt is important, but prompt without context will give you junk, right? And I can't underestimate that. If there's one another thing you take away from this is start thinking about how you're going to learn and get good at context engineering which is the hot topic. But what actually is context engineering? So models have this thing called a context window. And the context window is it's kind of like breathing space and allows it allows you to or it's what you put in it from the point of view of your prompt. The output of your prompt from</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/RS16ie_Bjco?t=764" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">12:44</a> the LLM additional files you might have as context. This all gets put into this kind of like context use part of it. And so understanding how that works is really important. I'm going to come later on to some of the issues that we see we're seeing in this space. And as as I mentioned before, don't put everything in. Even if you've got a really fancy model that's got a million tokens or 2 million tokens as they're coming out now, Stanford have said that after 20k that it's doesn't do any any better, right? So there's no point having a fancy million token context window because actually that's not going to give you better output, right? What will give you better output is being absolutely ruthless in your editing and your frugality. I mentioned that this is applies to any AI AI coding tool you're using. I use about four or five and they all manage context differently.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/RS16ie_Bjco?t=820" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">13:40</a> Different capabilities, different levels of granularity, different visibility. And so what you need to do for the AI coding tools you're using, understand the different layers, okay, of how you can provide context and how you can provide and influence each of the steps because the AI coding tools, they prioritize certain layers, right? So if I want to make sure that I always influence it in one way, I need to understand where in that stack it it lives. And all the AI coding tools do this slightly differently. So the question I get asked is, "Okay, Rick, what makes good context?" There's no good answers, but here are some. Okay, data models are outsized in their ability to generate good context and guide AIs in a very specific path. If you're working with AI p AI, sorry, APIs, swagger files will are essential, right? And they make generating stub code simple, right? We can use other things as well. We can use architecture diagrams. You got an I was doing a live demo coding demo yesterday. I got an erd diagram and I generated a data model from a from a diagram. If you're doing any front end work, screen mockups can work. Although beware of the capabilities that some of the vendors out there are saying you can do with it.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/RS16ie_Bjco?t=894" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">14:54</a> Now something that most people don't realize. I love MCP, but MCP stuffs your context window with junk, right? So what you got to do is you got to be very careful. What I actually now do is depending on what activity I'm doing, I will create a subtask, use MCP with a prompt to generate text and ask it to put it in a markdown document and put that as context as opposed to using the MCP tool itself. I will typically save significant amount of time and tokens in my context window. Right? So this is a really good tip because I can I can then disable those MCP servers because they can be chatty and they can use and go through your your tokens. So using these to kind of like help you optimize is like really important. And this is this is kind of like one of the one of the examples of how I do this. AI coding tools now pretty much all support agents.mmd. This is like a kind of a standard file that you put stuff that you care about which actually from the previous talk there's the this is the I was asked yesterday I was there's AI for the rest of us conference going on at the barbcin and I was asked in a live stream last weekend what's the number one tip you'd give developers and the number one tip is generate personas right custom agents we call them in Amazon QA but the idea is that you don't you don't want to create you when you're using an AI the AI I is like a stateless machine. It knows nothing. So what you want to do is</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/RS16ie_Bjco?t=987" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">16:27</a> create a bunch of personas based on the activity you're doing. So if you're doing database work, if you're doing software architecture, if you're doing testing, create your role and then switch to that when you're doing the prompt and then the LLM will actually have a completely different output. You can use AI these AI coding tools now in swarm mode which means you can delegate. So I can have a prompt that says I want you to start off as a product manager, generate use use user stories. Then I want you to switch to a data analyst and start building out some requirements, a data architect to bring the data model and then a software architect to then start building the component model. And what will happen is these AI tools now will actually spin up these different personas, start doing the work, create the documents, and you're orchestrating that all through the AI coding tool. So start thinking about what personas you need for the work you're doing. And there are different like context engineering strategies that are evolving or emerging rather. We have first one which is the traditional one which is okay I've got some context in some markdown files. I'm going to include that within my prompt. The next one is checkpointing where what we do is we get to a point within our conversation plus chats and we say I want you to dump everything into a file and I'm going to refer to that later on. Isolation is where you effectively decide to go down a rabbit hole. You don't want to pollute the current conversation and context. So you open up a new context window, do stuff, maybe summarize it using the another technique which is not in here</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/RS16ie_Bjco?t=1079" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">17:59</a> and then you bring that back into your main thread. And then the compressing is where now increasingly our coding tools allowing you to compress context to save context window. Right? And what they'll typically do is use a number of different strategies to summarize the current window. And that's important because if you're coming close to your context limit, if you go over that, you'll start basically hitting what's called context rot where you'll start getting degraded output from your LLMs. And so these are the kind of the three categories of approach, summarizing, selective, and trim. I'm not going to I've just talked about them so I just won't repeat those. I've already mentioned that MCP tools are cool but they're dangerous unless you know how they affect your context window. So if you are using them today, use them and use your AI coding tools monitoring capabilities to see what your context window usage is. You your tool should allow you to do that. If not, switch to a different tool and then see the impact, right? and then optimize using the previous tip which again frugal with what you add. What we're seeing I mentioned context rot there are these are the four principle failure modes when people get frustrated with when they're trying to generate output and they think they're kind of like getting really good at context engineering. So the first one, context poisoning, is where you're doing stuff and LM we know to hallucinate. The hallucination enters the conversation and starts basically poisoning the rest of the output that comes through. We've all seen that, right? Context distraction is where we put too much stuff. We put everything in the kitchen sink and it just can't</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/RS16ie_Bjco?t=1172" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">19:32</a> handle it and just goes and does its own thing. The confusion is where you like potentially put something in the context that actually is not relevant and it decides that's important because LMS will decide not you unless you maybe guide it which is again another reason why you want to only put in the context what you're currently doing. Don't just the temptation I've seen this in tech over the last 35 years not necessarily developers but people above developers they say put everything in there just in case. Just in case. No. With LMS, you cannot do just in case anymore. You have to know exactly what you're doing and be ruthless, okay, and optimize for the task. Dead important. And then context clash really is where we you have contradictions which can happen. For example, if I'm working with two two different versions of library, they might have different API calls and one is going to clash against the other.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/RS16ie_Bjco?t=1226" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">20:26</a> Okay? So you have to watch out for that. So just to finish, okay, we've learned a lot over the last two years. Okay, I've really rushed through a lot of that stuff. Okay, but what's coming next? Okay, how are we going to make AI coding tools better for developers and actually solve a lot of these problems so that you don't have to do as much work? The reality is a lot of the stuff we're doing today is actually writing markdown documents, okay? and prompts are not really a great way of interacting or using AI coding tools to generate output code we care about traditionally whether it's initially waterfall or agile or whatever methodologies that have come after we have traditionally spent a lot of time reluctantly of writing docs to help us steer the code that gets created manually but the fact is that written specifications are a really good way of aligning the developer and the customer. Okay. And whilst we've started and loved the world of Vibe coding, we are moving now into a new era. Okay. the specificationdriven era where we're moving away from this ephemeral nature of prompts and moving into concrete specifications that are markdown documents that allow us to have lineage so traceability from our intent again to calm coding to the code that's produced right because vibe is great it's got great use cases and I recommend people still do that for doing things</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/RS16ie_Bjco?t=1319" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">21:59</a> like prototyping learning and that kind of stuff automation but for production code it just is no no good right we need something that you can actually depend upon you understand where it's come from and interestingly a side product of folks that now have started going deep into specd driven development is it builds a better relationship from the developer to the code that's produced right a common issue with vibe coding is the developers don't really know or understand the code with spec you have that lineage and you have better relationship because you understand where that code's come from. You see the tests, you see the requirements, you see the design, you see why it's been created, right? And that's been an interesting observation of when we work with customers that is a surprise to us.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/RS16ie_Bjco?t=1366" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">22:46</a> And there are a number of tools now that provide. So Kira is one we launched in July but there are others right you've got spec kit which is from Microsoft copilot and there's Tesla have got their own which is still in private beta I think so this is a hot emerging space at the moment but if you want to try curo actually it's no longer on a wait list actually today it's generally available which you can try for free and so with that I've got I think three minutes left maybe not but thank you for your time if you want the slides there's a short survey and that will give you all the slides. But with that, do I have time for questions? &gt;&gt; I think we can take a couple of questions. &gt;&gt; Okay. Anyone got any burning questions? &gt;&gt; Yes. Only in burning ones.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/RS16ie_Bjco?t=1410" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">23:30</a> &gt;&gt; Yeah. I will be around though. So you can come and grab me if you want to chat about this stuff. &gt;&gt; Yeah. In case of API, we have to call APIs, right? In current market, the most of the models are stateless. then we have to send the data with persona every time to the models. So it increases the input and output token. So what is the best tip to reduce both? &gt;&gt; Yeah, that's a really good question actually. So the the question there is if as you start using personas and you have a prompt effectively for the persona, you're setting that every single time, right? There's no real good question, no good I've not seen any good answer to this other than the fact that if you don't have the persona in the first place, you get more. So the research I've done anyway, you get more output not less because you can influence the persona to for example only do certain things. So my experience has been that adding personas whilst it does provide does require you to to use some tokens because you reduce the tokens coming back you still get a token saving. Whether that there's going to be like persona caching or LM side, I don't know. Right. At the moment, these LMs are stateless and it's only what we put on the client side on the AI on the dev tool side that allows us to influence that. I I unless I use I use star coder and quen locally and so you can see a lot of this behavior. The problem is that the lo when you're running localms on your laptop, the problem is the context window is even smaller. It's four or 8k, right? It's so tiny and then they just blow up, right? So I don't really have a good answer for that unfortunately but it's like I said maybe</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/RS16ie_Bjco?t=1502" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">25:02</a> in 3 months 6 months things will change. &gt;&gt; Can there be a you can say initial prompt or default prompt and what is the response framework for same? &gt;&gt; So the problem is the problem if you do that okay is then you're relying on the LLM to keep that in its context window &gt;&gt; and it may then decide that something else is more important. So that's that. So what I've my experience is that can work but you get variable results and as a developer I don't want variable results I want consistent results &gt;&gt; and space for one more question stupid question but what's your day job? &gt;&gt; My day job is I spend my time on effectively creating content on AI coding tools. So I work for sorry I work AWS. So yeah, so I work for AWS and I'm a developer advocate and my job is to help effectively developers understand how to use AI coding tools more effectively. Okay.</p></div></details>
+</div><!--//card-->
+          
+        </div><!--//card-->
+      </div><!--//col-->
+
+      <div class="col-12 col-md-8 col-lg-9 mb-4">
+        <div class="card talk-content">
+          <div class="card-body">
+
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Abstract</h5>
+                <p><p>AI Coding Assistants promise to revolutionise developer productivity, yet many engineers struggle to achieve consistent results. Drawing from my twelve month journey with these tools, this talk reveals practical strategies for transforming frustrating experiences into reliable outcomes. I'll share specific techniques that have consistently produced good quality code, concrete examples of successful prompting patterns, and resources that developers can use. Whether you're new to AI assistants or looking to refine your approach, you'll leave with a better understanding of the potential of these tools' to improve your development efficiency.</p></p>
+              </div>
+              
+              
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Bio</h5>
+                <p><p>I am a developer advocate for open source, currently working at AWS. I am passionate about, and help customers be successful in using open source.</p></p>
+              </div>
+              
+
+              
+              
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Video</h5>
+                
+                <div class="" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
+                  
+                  <button type="button" aria-label="Play video"
+                    data-src="https://www.youtube-nocookie.com/embed/RS16ie_Bjco?autoplay=1"
+                    onclick="var f=document.createElement('iframe');f.src=this.dataset.src;f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;f.style.cssText='position:absolute;top:0;left:0;width:100%;height:100%;border:0;';this.replaceWith(f);"
+                    style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;padding:0;cursor:pointer;background:#000 url('https://i.ytimg.com/vi/RS16ie_Bjco/hqdefault.jpg') center/cover;">
+                    <svg width="68" height="48" viewBox="0 0 68 48" aria-hidden="true"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.2.3 34 .3 34 .3s-21.2 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.3 13 .3 24 .3 24s0 11 1.2 16.3a8.5 8.5 0 0 0 6 6C12.8 47.7 34 47.7 34 47.7s21.2 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.7 35 67.7 24 67.7 24s0-11-1.2-16.3z" fill="#f00"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
+                  </button>
+                </div>
+                <a class="talk-yt-link" href="https://youtu.be/RS16ie_Bjco" target="_blank" rel="noopener">Watch on YouTube</a>
+              </div>
+              
+
+          </div><!--//card-->
+          <div class="card-footer text-muted">
+          </div>
+        </div><!--//card-->
+      </div><!--//col--> 
+
+    </div><!--//row-->
+  <div class="text-center mt-4 mb-2">
+    <a class="btn btn-secondary btn-lg" href="./">Full lineup and tickets</a>
+  </div>
+  </div><!--//container-->
+
+</section><!--//speakers-section-->
+
+
+
+<section id="sponsors-section" class="sponsors-section section">
+  <div class="container">
+    <h3 class="section-heading text-center mb-3">Sponsors &amp; Partners</h3>
+    <div class="section-intro text-center single-col-max mx-auto mb-5">Want to become a sponsor? Get in touch!</div>
+    <div class="row logos justify-content-center">
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://arato.ai/" target="_blank"><img src="../sponsors/arato.png?v=a165f9e9a7" style="--trim:33%" alt="Arato"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.comet.com/" target="_blank"><img src="../sponsors/comet.webp?v=ca18182f9a" style="--trim:31%" alt="Comet"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.skool.com/ai-productivity-hub/about" target="_blank"><img src="../sponsors/aiproductivityhub.png?v=69cbce8aae" style="--trim:27%" alt="AI Productivity Hub"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.prompthub.us/" target="_blank"><img src="../sponsors/prompt-hub.webp?v=ce2ba9b74c" style="--trim:39%" alt="PromptHub"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://packtpub.com/" target="_blank"><img src="../sponsors/packt.webp?v=db391e501b" style="--trim:38%" alt="Packt"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/promptengineering-community/" target="_blank"><img src="../sponsors/pe-norway-full.webp?v=837fa85d00" style="--trim:16%" alt="Prompt Engineering Norway"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/gdglondon/" target="_blank"><img src="../sponsors/gdg_london.webp?v=47aa138e0f" style="--trim:17%" alt="GDG London"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/london-agentic-ai/" target="_blank"><img src="../sponsors/london-agentic-ai-meetup.webp?v=4d0827135f" style="--trim:16%" alt="London Agentic AI Meetup"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.it-schulungen.com/" target="_blank"><img src="../sponsors/it-schulungen.webp?v=2f92e8e346" style="--trim:34%" alt="IT-Schulungen.com"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.pec.asia/2025/conference" target="_blank"><img src="../sponsors/pec.webp?v=468a092bea" style="--trim:28%" alt="Prompt Engineering Conference"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://cubixai.com/" target="_blank"><img src="../sponsors/cubixai.webp?v=d18f591e44" style="--trim:34%" alt="CubixAI"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/angular-london/" target="_blank"><img src="../sponsors/angular-london.webp?v=63f750d1c5" style="--trim:17%" alt="Angular London"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/freecodecamp-london/" target="_blank"><img src="../sponsors/freecodecamp-london.webp?v=b0eca0099d" style="--trim:41%" alt="freeCodeCamp London"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/london-pytorch-meetup/" target="_blank"><img src="../sponsors/london-pytorch.webp?v=a926953dd9" style="--trim:26%" alt="London PyTorch Meetup"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://techleadconf.com/" target="_blank"><img src="../sponsors/techleadconf.webp?v=32adf62f3e" style="--trim:16%" alt="TechLead Conf"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://gitnation.com/" target="_blank"><img src="../sponsors/gitnation.webp?v=81332a80f8" style="--trim:32%" alt="GitNation"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://cityjsconf.org/" target="_blank"><img src="../sponsors/city-js.webp?v=7861011575" style="--trim:35%" alt="CityJS"></a></div>
+      
+    </div><!--//row-->
+    <div class="sponsors-cta text-center pt-5">
+<div class="lead-scope">
+<div class="text-center">
+  <button class="btn-lead" id="lead-toggle" type="button" onclick="leadToggle()" aria-expanded="false" aria-controls="lead-panel">
+    Become A Sponsor
+    <span class="btn-lead-icon" aria-hidden="true">
+      <svg class="btn-lead-chevron" width="17" height="10" viewBox="0 0 14 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1,1 7,7 13,1"/></svg>
+    </span>
+  </button>
+</div>
+<div class="lead-panel" id="lead-panel">
+  <div class="lead-inner">
+    <form id="lead-form" novalidate>
+      <div class="lead-title">Let's talk!</div>
+      <div class="lead-sub">We'll email you and share prospectuses for relevant events.</div>
+      <div class="lead-grid">
+        <label class="lead-field"><span>Name</span><input type="text" name="name" autocomplete="name" required maxlength="80"></label>
+        <label class="lead-field"><span>Company</span><input type="text" name="company" autocomplete="organization" required maxlength="120"></label>
+        <label class="lead-field lead-field-wide"><span>Work email</span><input type="email" name="email" autocomplete="email" required maxlength="254"></label>
+      </div>
+      <div class="lead-group" data-group="interests">
+        <div class="lead-group-label">We'd like to <em>(one or more)</em></div>
+        <div class="lead-chips">
+          
+          <label class="lead-chip"><input type="checkbox" name="interests" value="Sponsor"><span>Sponsor</span></label>
+          
+          <label class="lead-chip"><input type="checkbox" name="interests" value="Host"><span>Host</span></label>
+          
+          <label class="lead-chip"><input type="checkbox" name="interests" value="Partner"><span>Partner</span></label>
+          
+        </div>
+        <div class="lead-group-hint">Pick at least one</div>
+      </div>
+      <div class="lead-group" data-group="budget">
+        <div class="lead-group-label">Budget</div>
+        <div class="lead-chips">
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="No budget"><span>No budget</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="Under $1K"><span>Under $1K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$1K-5K"><span>$1K-5K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$5K-10K"><span>$5K-10K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$10K-25K"><span>$10K-25K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$25K+"><span>$25K+</span></label>
+          
+        </div>
+        <div class="lead-group-hint">Pick one</div>
+      </div>
+      <div class="lead-group lead-consent" data-group="consent">
+        <label class="lead-consent-label"><input type="checkbox" name="consent" value="yes" required><span>I agree to share all the information above with the organizer</span></label>
+        <div class="lead-group-hint">Required</div>
+      </div>
+      
+      <div class="lead-hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div class="lead-actions">
+        <button type="submit" class="btn btn-lead-send btn-lg" id="lead-submit">Send</button>
+        <a href="mailto:hello@promptengineering.rocks?subject=We%27d%20like%20to%20sponsor" class="lead-mailto-link" id="lead-mailto">use mailto instead</a>
+        <div class="lead-error" id="lead-error" hidden></div>
+      </div>
+    </form>
+    <div class="lead-done" id="lead-done" hidden></div>
+  </div>
+</div>
+</div>
+<style>
+.lead-scope { --lead-accent: #6b40d8; --lead-accent-hover: #5a32b3; --lead-accent-rgb: 107,64,216; --lead-pill-text: #6b40d8; }
+.btn-lead {
+  display: inline-flex; align-items: center; gap: 12px;
+  background: #EC645E; color: #fff; border: none; border-radius: 999px;
+  padding: 13px 34px; font-family: 'Montserrat', sans-serif; font-size: 1.14rem; font-weight: 600;
+  letter-spacing: .01em; cursor: pointer; box-shadow: 0 4px 20px rgba(0,0,0,.07);
+  transition: background .2s, transform .1s, box-shadow .2s;
+}
+.btn-lead:hover  { background: #e73830; box-shadow: 0 4px 18px rgba(236,100,94,.35); }
+.btn-lead:active { transform: scale(.97); }
+.btn-lead-icon { display: flex; align-items: center; flex-shrink: 0; }
+.btn-lead-chevron { transition: transform .3s ease; }
+.btn-lead.open .btn-lead-chevron { transform: rotate(180deg); }
+.lead-panel { overflow: hidden; max-height: 0; transition: max-height .585s cubic-bezier(.4,0,.2,1); }
+.lead-inner {
+  background: #fff; color: #111; border: 1px solid #eee; border-radius: 16px; margin: 20px auto 0; padding: 36px 40px;
+  max-width: 700px; text-align: left; box-shadow: 0 4px 20px rgba(0,0,0,.07);
+}
+.lead-title { font-family: 'Montserrat', sans-serif; font-size: 1.1rem; font-weight: 700; color: #111; margin-bottom: 2px; }
+.lead-sub { font-size: .9rem; color: #555; margin-bottom: 22px; }
+.lead-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 16px; margin-bottom: 20px; }
+.lead-field { display: block; margin: 0; }
+.lead-field-wide { grid-column: 1 / -1; }
+.lead-field > span { display: block; font-size: .8rem; font-weight: 600; color: #333; margin-bottom: 5px; letter-spacing: .02em; }
+.lead-field input {
+  width: 100%; border: 1px solid #ddd; border-radius: 10px; padding: 11px 14px; font-size: 1rem; color: #111;
+  background: #fff; outline: none; transition: border-color .2s, box-shadow .2s;
+}
+.lead-field input:focus { border-color: var(--lead-accent); box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.15); }
+.lead-field input.is-invalid { border-color: #EC645E; }
+.lead-group { margin-bottom: 18px; }
+.lead-group-label { font-size: .8rem; font-weight: 600; color: #333; margin-bottom: 8px; letter-spacing: .02em; }
+.lead-group-label em { display: none; font-style: normal; font-weight: 400; color: #888; }
+.lead-group.is-invalid .lead-group-label em { display: inline; }
+.lead-group-hint { display: block; visibility: hidden; font-size: .8rem; line-height: 1.2; min-height: 1.2em; color: #c0392b; margin-top: 6px; }
+.lead-group.is-invalid .lead-group-hint { visibility: visible; }
+.lead-group.is-invalid .lead-chip span { border-color: #EC645E; }
+.lead-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.lead-chip { position: relative; margin: 0; cursor: pointer; }
+.lead-chip input { position: absolute; opacity: 0; width: 0; height: 0; }
+.lead-chip span {
+  display: inline-block; padding: 8px 16px; border-radius: 999px; border: 1px solid #ddd;
+  background: #f0f0f0; color: #555; font-size: .9rem; font-weight: 600; user-select: none;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.lead-chip:hover span { border-color: var(--lead-accent); }
+.lead-chip input:checked + span { background: var(--lead-accent); border-color: var(--lead-accent); color: #fff; }
+.lead-chip input:focus-visible + span { box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.3); }
+.lead-consent-label { display: flex; align-items: flex-start; gap: 10px; margin: 0; cursor: pointer; font-size: .9rem; color: #333; }
+.lead-consent-label input { appearance: none; -webkit-appearance: none; width: 18px; height: 18px; margin-top: 2px; flex-shrink: 0; border: 2px solid #bbb; border-radius: 4px; background: #fff; cursor: pointer; }
+.lead-consent-label input:checked { background: var(--lead-accent) url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' d='M2 6.5l2.5 2.5L10 3.5'/%3E%3C/svg%3E") center / 12px 12px no-repeat; border-color: var(--lead-accent); }
+.lead-consent-label input:focus-visible { outline: none; box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.3); }
+.lead-group.is-invalid .lead-consent-label { color: #c0392b; }
+.lead-hp { position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+.lead-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 6px; }
+.btn-lead-send { min-width: 140px; background: var(--lead-accent); color: #fff; border: none; }
+.btn-lead-send:hover, .btn-lead-send:focus { background: var(--lead-accent-hover); color: #fff; }
+.btn-lead-send[disabled] { opacity: .65; cursor: default; }
+.lead-mailto-link { font-size: .9rem; color: #888; text-decoration: none; }
+.lead-mailto-link:hover, .lead-mailto-link:focus { color: #555; text-decoration: underline; }
+.lead-error { font-size: .9rem; color: #c0392b; }
+.lead-error a { color: var(--lead-accent); font-weight: 600; }
+.lead-done { font-size: 1rem; color: #111; line-height: 1.6; }
+.lead-done strong { font-family: 'Montserrat', sans-serif; }
+@media (max-width: 575.98px) {
+  .lead-inner { padding: 26px 20px; }
+  .lead-grid { grid-template-columns: 1fr; }
+}
+/* ── dark variant for event pages (white page background) ── */
+.lead-inner { background: #1a1a1a; color: #f2f2f2; border: 1px solid #2a2a2a; box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+.lead-title { color: #fff; }
+.lead-sub { color: #cfcfcf; }
+.lead-field > span, .lead-group-label { color: #e6e6e6; }
+.lead-group-label em { color: #b5b5b5; }
+.lead-field input { background: #e9e9e9; border-color: #e9e9e9; color: #111; }
+.lead-field input:focus { border-color: var(--lead-accent); box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.3); }
+.lead-field input.is-invalid { border-color: #EC645E; box-shadow: 0 0 0 2px rgba(236,100,94,.35); }
+.lead-chip span { background: #3a3a3a; border-color: #4d4d4d; color: #f2f2f2; }
+.lead-chip:hover span { border-color: var(--lead-accent); }
+.lead-chip input:checked + span { background: var(--lead-accent); border-color: var(--lead-accent); color: #fff; }
+.lead-chip input:focus-visible + span { box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.4); }
+.lead-group.is-invalid .lead-chip span { border-color: #ff8a80; }
+.lead-group-hint, .lead-error { color: #ffb3ad; }
+.lead-error a { color: #f0b95a; }
+.lead-consent-label { color: #f2f2f2; }
+.lead-consent-label input { border-color: #777; background: #e9e9e9; }
+.lead-consent-label input:checked { background: var(--lead-accent) url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' d='M2 6.5l2.5 2.5L10 3.5'/%3E%3C/svg%3E") center / 12px 12px no-repeat; border-color: var(--lead-accent); }
+.lead-group.is-invalid .lead-consent-label { color: #ffb3ad; }
+.lead-mailto-link { color: #cfcfcf; }
+.lead-mailto-link:hover, .lead-mailto-link:focus { color: #fff; }
+.lead-done { color: #f2f2f2; }
+/* "No budget" switches the Sponsor chip off (hint on hover) */
+.lead-chips .lead-chip.is-off { cursor: not-allowed; }
+.lead-chips .lead-chip.is-off span { opacity: .4; border-style: dashed; }
+.lead-chips .lead-chip.is-off span, .lead-chips .lead-chip.is-off:hover span { border-color: #999; }
+.lead-chip.is-off::after {
+  content: attr(data-hint); position: absolute; left: 0; bottom: calc(100% + 6px); z-index: 5;
+  background: var(--lead-accent); color: #fff; font-size: .78rem; font-weight: 600; white-space: nowrap;
+  padding: 5px 10px; border-radius: 6px; box-shadow: 0 4px 14px rgba(0,0,0,.18);
+  opacity: 0; pointer-events: none; transition: opacity .15s;
+}
+.lead-chip.is-off:hover::after { opacity: 1; }
+</style>
+<script>
+var LEAD_FORM_URL = "https://script.google.com/macros/s/AKfycbxq_ZaBpS3C0vp9OIGZz3VboGh83sgfW9D-nTF3s_8HSmdWICh268bXqmTpsgOV8CslDw/exec";
+var LEAD_BRAND    = "pec";
+var LEAD_MAILTO   = "mailto:hello@promptengineering.rocks";
+
+function leadFit() {
+  var btn = document.getElementById('lead-toggle'), panel = document.getElementById('lead-panel');
+  if (btn.classList.contains('open')) panel.style.maxHeight = panel.scrollHeight + 'px';
+}
+function leadToggle() {
+  var btn = document.getElementById('lead-toggle'), panel = document.getElementById('lead-panel');
+  var open = btn.classList.toggle('open');
+  panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0';
+  btn.setAttribute('aria-expanded', String(open));
+  if (open) setTimeout(function() {
+    var first = panel.querySelector('input[name="name"]');
+    if (first && !first.disabled) first.focus({ preventScroll: true });
+  }, 600);
+}
+window.addEventListener('resize', leadFit);
+// Open (never close) the panel - used when the visitor arrives via the navbar "Sponsor" link or #sponsor
+function leadOpen() {
+  if (!document.getElementById('lead-toggle').classList.contains('open')) leadToggle();
+}
+if (location.hash === '#sponsors') document.addEventListener('DOMContentLoaded', leadOpen);
+window.addEventListener('hashchange', function() { if (location.hash === '#sponsors') leadOpen(); });
+document.querySelectorAll('a[href="#sponsors"]').forEach(function(a) {
+  a.addEventListener('click', function() { setTimeout(leadOpen, 0); });
+});
+
+function leadCollect(form) {
+  var fd = new FormData(form);
+  return {
+    name:      (fd.get('name') || '').trim(),
+    email:     (fd.get('email') || '').trim(),
+    company:   (fd.get('company') || '').trim(),
+    interests: fd.getAll('interests'),
+    brands:    ['Prompt Engineering Conference'],   // PEC: single brand, no conference picker
+    regions:   [],   // PEC: no region picker
+    budget:    fd.get('budget') || '',
+    consent:   fd.get('consent') === 'yes',
+    website:   fd.get('website') || '',
+    brand:     LEAD_BRAND,
+    page:      location.href
+  };
+}
+function leadInterestPhrase(d) {
+  var map = { Sponsor: 'Sponsoring', Host: 'Hosting', Partner: 'Partnering' };
+  var parts = d.interests.map(function(i) { return map[i] || i; });
+  return parts.length ? parts.join(' and ') : 'Sponsoring';
+}
+function leadMailto(d) {
+  var subject = (d.company || 'Sponsorship inquiry') + (d.brands.length ? ' <> ' + d.brands.join(', ') : '');
+  var body = 'Hi Mark,\n\n' + d.name + ' from ' + d.company + ' would like to learn more about ' + leadInterestPhrase(d) + ':\n\n' +
+             '- Name: ' + d.name + '\n- Email: ' + d.email + '\n- Company: ' + d.company + '\n' +
+             '- Conferences: ' + d.brands.join(', ') + '\n- Budget: ' + d.budget + '\n\nThanks!';
+  return LEAD_MAILTO + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+}
+function leadValidate(form, d) {
+  var firstBad = null;
+  ['name', 'email', 'company'].forEach(function(k) {
+    var el = form.elements[k];
+    var bad = !d[k] || (k === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d[k]));
+    el.classList.toggle('is-invalid', bad);
+    if (bad && !firstBad) firstBad = el;
+  });
+  ['interests', 'budget', 'consent'].forEach(function(k) {
+    var group = form.querySelector('.lead-group[data-group="' + k + '"]');
+    var bad = Array.isArray(d[k]) ? d[k].length === 0 : !d[k];
+    group.classList.toggle('is-invalid', bad);
+    if (bad && !firstBad) firstBad = group.querySelector('input');
+  });
+  if (firstBad) firstBad.focus({ preventScroll: true });   // mark + focus, but never scroll the page
+  leadFit();
+  return !firstBad;
+}
+function leadShowError(msg, d) {
+  var err = document.getElementById('lead-error');
+  err.innerHTML = msg + ' <a href="' + leadMailto(d) + '">Email us directly</a> instead.';
+  err.hidden = false;
+  leadFit();
+}
+// "No budget" = no sponsorship: untick + switch off the Sponsor chip, back on for any real budget
+function leadBudgetGate(form) {
+  var b = form.querySelector('input[name="budget"]:checked');
+  var none = !!b && b.value === 'No budget';
+  var sp = form.querySelector('input[name="interests"][value="Sponsor"]');
+  if (!sp) return;
+  if (none) sp.checked = false;
+  sp.disabled = none;
+  var chip = sp.closest('.lead-chip');
+  chip.classList.toggle('is-off', none);
+  if (none) chip.setAttribute('data-hint', 'no budget = no sponsorship'); else chip.removeAttribute('data-hint');
+}
+// Clear a group's "pick at least one" marker as soon as something is picked
+document.getElementById('lead-form').addEventListener('change', function(ev) {
+  var group = ev.target.closest('.lead-group');
+  if (group) group.classList.remove('is-invalid');
+  if (ev.target.classList) ev.target.classList.remove('is-invalid');
+  if (ev.target.name === 'budget') leadBudgetGate(this);
+  leadFit();
+});
+document.getElementById('lead-form').addEventListener('submit', function(ev) {
+  ev.preventDefault();
+  var form = this, d = leadCollect(form);
+  var err = document.getElementById('lead-error'); err.hidden = true;
+  if (!leadValidate(form, d)) return;
+  if (!LEAD_FORM_URL) { location.href = leadMailto(d); return; }   // endpoint not configured yet
+  var btn = document.getElementById('lead-submit');
+  btn.disabled = true; btn.textContent = 'Sending...';
+  var ctrl = ('AbortController' in window) ? new AbortController() : null;
+  var timer = ctrl ? setTimeout(function() { ctrl.abort(); }, 12000) : null;
+  fetch(LEAD_FORM_URL, { method: 'POST', body: JSON.stringify(d), signal: ctrl ? ctrl.signal : undefined })
+    .then(function(r) { return r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status)); })
+    .then(function(res) {
+      if (!res || !res.ok) throw new Error((res && res.error) || 'rejected');
+      var first = d.name.split(/\s+/)[0].replace(/[<>&"]/g, '');
+      var done = document.getElementById('lead-done');
+      done.innerHTML = "<strong>Thanks " + first + "!</strong> Check your inbox and spam, we'll be in touch soon.";
+      form.hidden = true; done.hidden = false;
+      if (typeof gtag === 'function') gtag('event', 'lead_form_submit', { brand: LEAD_BRAND });
+      leadFit();
+    })
+    .catch(function() {
+      btn.disabled = false; btn.textContent = 'Send';
+      leadShowError("Hmm, that didn't go through.", d);
+    })
+    .then(function() { if (timer) clearTimeout(timer); });
+});
+</script></div>
+  </div><!--//container-->
+</section><!--//sponsors-section-->
+
+
+
+
+
+
+
+<footer class="footer py-5 theme-bg-primary">
+    <div class="container text-center">
+
+        <ul class="social-list list-inline mb-4">
+            <li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+            <li class="list-inline-item me-3"><a href="mailto:hello@promptengineering.rocks"><i class="fas fa-envelope fa-fw"></i></a></li>
+            <li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+        </ul>
+        
+        <style>.footer-family { color: rgba(255,255,255,.85); font-size: .85rem; } .footer-family a { color: #fff; font-weight: 700; text-decoration: none; }
+          .footer-family a:hover, .footer-family a:focus { color: #FFEFC7; opacity: 1; text-decoration: none; }</style>
+        
+        <p class="footer-family mb-2">Our other brands: <a href="https://llmday.com/">LLMday</a>, <a href="https://www.conf42.com/">Conf42</a></p>
+        <p class="footer-family mb-4"><a href="/assets/tnc.pdf" target="_blank">Terms &amp; conditions</a> &middot; <a href="/assets/privacy.pdf" target="_blank">Privacy Policy</a> &middot; <a href="/llms.txt">llms.txt</a></p>
+
+    </div><!--//container-->
+</footer>
+
+
+<!-- Javascript -->
+<script defer src="/assets/plugins/bootstrap/js/bootstrap.bundle.min.js?v=d722fa9982"></script>
+<script defer src="/assets/plugins/smoothscroll.min.js?v=5d08587d4d"></script>
+<script defer src="/assets/plugins/gumshoe/gumshoe.polyfills.min.js?v=c16ae2d7c9"></script>
+<script defer src="/assets/js/main.js?v=66c966f305"></script>
+
+<script>
+/* Speaker shards lean up to 1 degree towards the cursor - desktop mouse only, off for reduced motion */
+(function shardTilt() {
+  if (!matchMedia('(hover: hover) and (pointer: fine)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var SEL = '.spk-glass .card:not(.talk-speaker):not(.talk-content)', MAX = 1;   /* talk pages hold still: easier to read (Marek 2026-10-31) */
+  var active = null, st = null, raf = 0;
+  function frame() {
+    raf = 0;
+    if (!st) return;
+    st.rx += (st.tx - st.rx) * .14; st.ry += (st.ty - st.ry) * .14;
+    st.card.style.transform = 'perspective(900px) rotateX(' + st.rx.toFixed(3) + 'deg) rotateY(' + st.ry.toFixed(3) + 'deg)';
+    if (Math.abs(st.tx - st.rx) + Math.abs(st.ty - st.ry) > .005) raf = requestAnimationFrame(frame);
+    else if (!st.on) { st.card.style.transform = ''; st = null; }
+  }
+  function kick() { if (!raf) raf = requestAnimationFrame(frame); }
+  function release() { if (st) { st.on = false; st.tx = st.ty = 0; kick(); } active = null; }
+  document.addEventListener('pointermove', function (e) {
+    if (e.pointerType !== 'mouse') return;
+    var card = e.target.closest ? e.target.closest(SEL) : null;
+    if (card !== active) {
+      release();
+      active = card;
+      if (card) st = { card: card, rx: 0, ry: 0, tx: 0, ty: 0, on: true };
+    }
+    if (!st || !active) return;
+    var r = active.getBoundingClientRect();
+    var m = Math.min(3, MAX * Math.max(1, 600 / r.width));   /* narrow cards lean further, so every card reads like a 1 degree event card */
+    st.tx = -((e.clientY - r.top) / r.height - .5) * m * 2;
+    st.ty = ((e.clientX - r.left) / r.width - .5) * m * 2;
+    kick();
+  }, { passive: true });
+  document.documentElement.addEventListener('pointerleave', release);
+})();
+</script>
+
+<script>/* rewrite_assets.py: reload when a newer copy of this page is out */(function(){var m=document.querySelector('meta[name="build"]');if(!m||!window.fetch)return;var mine=m.getAttribute('content'),busy=0,bar=null,seg=location.pathname.split('/')[1]||'',base=/^20\d\d-/.test(seg)?'/'+seg+'/':'/',key='';try{key=decodeURIComponent(location.pathname.slice(base.length))}catch(e){return}function live(j){var p=j&&j.pages;if(!p)return null;return p[key]||p[key+'index.html']||p[key+'.html']||p[key+'/index.html']||null}function engaged(){var a=document.activeElement;if(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))return true;var f=document.querySelectorAll('input,textarea');for(var i=0;i<f.length;i++){var e=f[i];if(/^(checkbox|radio)$/.test(e.type)?e.checked!==e.defaultChecked:(e.type!=='hidden'&&e.value!==e.defaultValue))return true}return !!document.querySelector('.modal.show')}function offer(){if(bar||!document.body)return;bar=document.createElement('div');bar.setAttribute('role','status');bar.style.cssText='position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:2000;display:flex;gap:12px;align-items:center;max-width:calc(100% - 32px);background:#111;color:#fff;padding:10px 12px 10px 18px;border-radius:999px;font:600 14px/1.3 Montserrat,sans-serif;box-shadow:0 4px 18px rgba(0,0,0,.3)';var t=document.createElement('span');t.textContent='This page was just updated (schedule, speakers or sponsors)';bar.appendChild(t);var b=document.createElement('button');b.type='button';b.textContent='Refresh';b.style.cssText='border:0;border-radius:999px;padding:6px 14px;font:inherit;cursor:pointer;background:#fff;color:#111';b.onclick=function(){location.reload()};bar.appendChild(b);document.body.appendChild(bar)}function check(auto){if(busy||document.visibilityState==='hidden')return;busy=1;fetch(base+'build.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(j){busy=0;var now=live(j);if(!now||now===mine)return;var again=false,k='fresh-reload:'+location.pathname;try{again=sessionStorage.getItem(k)===now;sessionStorage.setItem(k,now)}catch(e){}if(auto&&!again&&!engaged())location.reload();else offer()})['catch'](function(){busy=0})}check(true);document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')check(true)});addEventListener('pageshow',function(e){if(e.persisted)check(true)});setInterval(function(){check(false)},300000)})()</script>
+</body>
+</html>

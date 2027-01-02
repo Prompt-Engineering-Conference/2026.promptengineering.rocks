@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Tahreem Rasul: Designing Reliable Agent Workflows with Context Engineering | Prompt Engineering Conference London 2025 Q4</title>
+	<link rel="canonical" href="https://promptengineering.rocks/2025-london-q4/Tahreem_Rasul_Red_Buffer_Designing_Reliable_Agent_Workflows_with_Context_Engineering">
+	<!-- link previews: _build/og_images.py -->
+	<meta property="og:title" content="Tahreem Rasul: Designing Reliable Agent Workflows with Context Engineering | Prompt Engineering Conference London">
+	<meta property="og:description" content="Building AI agents is no longer the hard part—making them reliable is. This talk dives into the under-discussed but critical practice of context engineering: the techniques used to control what your...">
+	<meta property="og:type" content="article">
+	<meta property="og:url" content="https://promptengineering.rocks/2025-london-q4/Tahreem_Rasul_Red_Buffer_Designing_Reliable_Agent_Workflows_with_Context_Engineering">
+	<meta property="og:site_name" content="Prompt Engineering Conference">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:image" content="https://promptengineering.rocks/og/5c14a63567610a5e.jpg">
+	<meta property="og:image:secure_url" content="https://promptengineering.rocks/og/5c14a63567610a5e.jpg">
+	<meta property="og:image:type" content="image/jpeg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="675">
+	<meta property="og:image:alt" content="Tahreem Rasul: Designing Reliable Agent Workflows with Context Engineering | Prompt Engineering Conference London">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:site" content="@PromptEngConf">
+	<meta name="twitter:creator" content="@PromptEngConf">
+	<meta name="twitter:title" content="Tahreem Rasul: Designing Reliable Agent Workflows with Context Engineering | Prompt Engineering Conference London">
+	<meta name="twitter:description" content="Building AI agents is no longer the hard part—making them reliable is. This talk dives into the under-discussed but critical practice of context engineering: the techniques used to control what your...">
+	<meta name="twitter:image" content="https://promptengineering.rocks/og/5c14a63567610a5e.jpg">
+	<meta name="twitter:image:alt" content="Tahreem Rasul: Designing Reliable Agent Workflows with Context Engineering | Prompt Engineering Conference London">
+
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Building AI agents is no longer the hard part—making them reliable is. This talk dives into the under-discussed but critical practice of context engineering: the techniques used to control what your...">
+
+	<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=6c076a468c">
+	<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png?v=6cfbabe03d">
+	<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=e531c130f6">
+	<link rel="manifest" href="./assets/site.webmanifest?v=7dcecc9c23">
+
+	<!-- Google Font -->
+	<link rel="stylesheet" href="/assets/css/fonts.css?v=ac4f21e544">
+
+	<!-- FontAwesome JS-->
+	<link rel="stylesheet" href="/assets/css/icons.css?v=25ca3d318d">
+
+	<!-- Theme CSS -->
+	<link id="theme-style" rel="stylesheet" href="/assets/css/theme.css?v=fe79d8a2eb">
+
+
+
+
+
+<script>/* analytics load after the page is shown (venue wifi) */function _later(f){addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(f)})}</script>
+<!-- Twitter conversion tracking base code -->
+<script>
+	!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+	},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+	a=t.getElementsByTagName(n)[0],_later(function(){a.parentNode.insertBefore(u,a)}))}(window,document,'script');
+	twq('config','');
+	</script>
+	<!-- End Twitter conversion tracking base code -->
+	<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "VideoObject",
+ "name": "Designing Reliable Agent Workflows with Context Engineering",
+ "description": "Building AI agents is no longer the hard part—making them reliable is. This talk dives into the under-discussed but critical practice of context engineering: the techniques used to control what your agents “see,” “remember,” and respond to. The session will examine how to design effective context flows across planning, execution, and memory stages using frameworks such as LangGraph and Google’s Agent Development Kit (ADK). Through real-world examples and a demo, we’ll explore how to handle context drift, token overflow, and prompt injection. I’ll also share a before-and-after demo of a flaky agent that becomes robust simply by improving its context strategy. This session will equip attendees (whether they’re building single-agent copilots or complex multi-agent systems) with practical tools to debug, refine, and productionize agent behavior through clean, modular context pipelines.",
+ "thumbnailUrl": [
+  "https://promptengineering.rocks/2025-london-q4/teasers/Tahreem%20Rasul.png",
+  "https://i.ytimg.com/vi/NRpm_RQ9Bpo/hqdefault.jpg"
+ ],
+ "embedUrl": "https://www.youtube.com/embed/NRpm_RQ9Bpo",
+ "url": "https://promptengineering.rocks/2025-london-q4/Tahreem_Rasul_Red_Buffer_Designing_Reliable_Agent_Workflows_with_Context_Engineering.html",
+ "inLanguage": "en",
+ "publisher": {
+  "@type": "Organization",
+  "name": "Prompt Engineering Conference",
+  "url": "https://promptengineering.rocks/"
+ },
+ "uploadDate": "2025-11-20T09:00:00+01:00",
+ "recordedAt": {
+  "@type": "Event",
+  "@id": "https://promptengineering.rocks/2025-london-q4/#event",
+  "name": "Prompt Engineering Conference London 2025 Q4",
+  "url": "https://promptengineering.rocks/2025-london-q4/",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Everyman Canary Wharf",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "London",
+    "streetAddress": "Crossrail Place, Canary Wharf, Level -2, E14 5AR, London, UK",
+    "addressCountry": "UK"
+   }
+  },
+  "startDate": "2025-10-16T09:00:00+01:00",
+  "endDate": "2025-10-16"
+ },
+ "author": [
+  {
+   "@type": "Person",
+   "name": "Tahreem Rasul",
+   "worksFor": {
+    "@type": "Organization",
+    "name": "Red Buffer"
+   },
+   "sameAs": "https://www.linkedin.com/in/tahreemrasul/"
+  }
+ ],
+ "keywords": [
+  "Prompt Engineering Conference",
+  "Prompt Engineering Conference London 2025 Q4"
+ ],
+ "transcript": "Thank you everyone for being here. My name is and I'll formally introduce myself but I build agents a lot and one of the challenges is that agents are not very reliable right? So they have a mind of their own and that's because that's what agents are. So today I want to talk about I want to talk about the why before we talk about how to do reliability and how to some of the strategies with context engineering to enforce reliability with agents so you can have agents that are more trustworthy. Yeah, I think we're good to start. I think so >> people keep >> Okay. >> Okay, great. Wonderful. Here's my introduction. I'm an AI tech lead at a company called Red Buffer. I'm also a speaker. I'm a Google developer expert in AI and I'm also a senior team lead at Turing College. So we mentor folks who are just starting off in AI and yeah but I think at the core I'm like a software engineer. So that's like a quick introduction about me. I the way I've structured this session is I want you to take you guys from the very beginning right. So, we're at the prompt engineering conference. I thought it made sense to start with prompt engineering, but I'll keep it short and then we'll go with agents and what what agents are, what context engineering means in the context of agents, no pun intended. And finally, strategies for reliability. When we talk about prompts, essentially prompts are basically just instructions to your LLM, right? you are framing your question or your your query in a certain way to get the LLM to say something else, right? So, it's the way you ask the question and that's essentially how we define prompt. So, prompt engineering really then is the art of talking to the LLM. The reason I call this an art is because the way you write these queries can be very intuitive. Sometimes you can you can say a simple thing such as summarize this text and it will work and sometimes you add a bunch of things and it doesn't work. But essentially the way you you shape your query then defines the way the LLM answers. If you guys want to come you can sit over here that's fine we have some spaces here. >> Okay that's fine you can sit over here. >> If I sit down if I sit truly there >> hopefully I won't. >> Okay. We can think of like in the early days, right? Developers basically thought of prompt engineering as the clever way of shaping instructions and then getting the LLM to do what it what they wanted it to do. And if you remember, we had like entire job descriptions coming out for prompt engineers, right? And that's because it's a non-trivial task. I think it can be iterative and you can really guide the model based on what you add to the prompt. But the issue with this is you typically start off with defining the role of the LLM, right? So in this case I've said you're an expert technical writer, data scientist and translator but then you need to keep adding stuff based on your application right and very quickly you can see that this is mindboggling for you as an engineer and then also for the LLM right and this is where sometimes we we ran into lost in the middle problem as well where the LLM tends to forget everything that's in the middle of of the of the prompt. I think a good a good way to think about this. So this guy Diet Rams he's a German industrial engineer and he has the minimalist he talks a lot about the minimalist design philosophy and he says that good design is as little design as possible and I think that can also apply to prompts and context and the way we talk to the LLM. Right? So this is where context engineering as a term comes in. Instead of adding everything to the prompt, we define pipelines and basically yeah we define things in particular steps instead of shoving it all in in one megaby instruction. And the term really gained a lot of traction. This is the CEO of Shopify Toby and he he said that he liked the term context engineering over prompt engineering because it defines the task of what we want to do what we want the LLM to do better. And this was a tweet and in the in respon the tweet Andre Karpathi he's like a known voice in the AI space he replied to the tweet and he agreed he said yes plus one to cont engineering over prompt engineering and you can see that this was very recent so this is around June of this year and he says that people associate prompts with what they want the LLM to do but when you're building applications as a developer you need to really there's like a bunch of different things right and getting this right is both an art and science and there's like multiple multiple steps in this process. So context engineering is the term that gained traction from here basically because it defines the core task better right it in composes of a bunch of things now one it still has the system prompt by the way so how you write the prompt makes a difference there's then short-term memory and long-term memory and how you and we're talking about this a bit because this is really important for agents right how you write to memory how you retrieve from memory it has retrieval augmented generation for example if you have an external database is how do you index things and then how do you retrieve it? We also have tools and function calling and user input, right? What is the user asking? How are they asking it? And some people also say that guardrails is also a part of context engineering. But it's a bit controversial. But I think anything that influences how your LLM is going to give you the output is going to be part of context engineering. Right? So when we talk about agents, it's important to understand what context means for agents. Right? So when we started off this is back in 2022 when chat GPT came in chat GPT is great right but a solitary language model is quite limited because you don't have it does not have access to external tools it does not have access to databases and as as a problem solver you might need all of those things to build your application. We quickly saw that many applications then had a control flow. We had some steps before the LLM call and then we'd have some steps after the LLM call. And these can be anything, right? This can be retrieval. This can be tool calls. And this is great. This is called this control flow by the way is called a chain. You can also call it a workflow. But this is great because these are reliable. So you have the same control flow every time. And you as a developer define what this control flow is, right? But we quickly found out that in some cases we want the LLM to define the control flow right based on the user query and we don't want to predefine things and this is essentially the what at the this in this figure right you give it a bunch of steps and then you have the LLM define what step it wants to take and this is basically what how we define an agent where the control flow is defined by your LLM. So this is great but the issue then that comes here is you don't know what the LLM is going to pick right and you don't know which step it's going to take. So reliability by default is a problem that agents run into. And when you have some of the issues that we'll we'll see in the next in the next few slides you'd see that it gets it's it gets worse because of all of the things that we're doing or expecting with agents. So essentially agents operate across tools, turns and memories and their performance depends on at each step in time. It depends on what they see, what they recall and what they act upon. And for this reason, context engineering for agents becomes even more critical because this is about then filling the context window of the agents with just the right information at each time. Referencing Karpathi again, he basically defines this in a good way. He says that we can think of the LLMs or the agents as the CPU, right? And your CPU has a RAM which is limited and for the LLMs this would be the context window. So your CPU at any point in time has access to all of these external resources, right? So external tools, software tools, external disk, outside world, right? And just as your operating system defines what enters your RAM of your CPU, we can think of context engineering as the same way, right? So the context engineering then defines what enters into the RAM or the context window of your LLM. Before we we talk about some of the issues that agents run into, there's this very interesting dilemma that a lot of us seem, if you see a lot of blog posts or are on LinkedIn a lot, you'd see that a lot of people now think that since we have longer context windows, we can throw everything at the LLM and then the agent should be able to figure it out. And that's because some of the some of the foundation models like Gemini, for example, they have 1 million plus tokens, right? At the beginning of this year, we really saw a decrease in rag enthusiasm. We saw an increase in MCP hype because you the point was that a lot of people made was you could add all of the tools in the world to your agent to or to your LLM and then the LLM should be able to figure it out because it's such a long context window and it also fueled the enthusiasm for agents which we're talking about fixing, right? But some of the issues with I'll talk I'll be talking about some of the issues that we run into with with even with long context windows. But this graphic that I found online, I'll not take the credit for this summarizes it, right? Sometimes having more data just means more chaos, right? You so with 1 million context, you can see that you have a bunch of laptops and papers on the table, but you don't know where the information is, right? And that's that's similar to how sometimes it is with LLMs. And typically, we can group agent failure modes into four categories. And I think it's important to go through these to really understand how bad it gets when you are building fully autonomous agents for production. The first is context poisoning. So the what happens with this is that during the agents workflow the hallucinations or errors they get into the context and they get reinforced by the agent. Right? So the agent then confidently repeats this false information. And this was also I'd encourage everybody to go back and read the the technical report of Gemini 2.5 Pro that were was released by the Deep Mind team. And they had a Gemini agent that was playing Pokémon. And they saw that if if a negative or if the goal section of the agent gets poisoned with the wrong context, then the agent keeps trying to play for goals that don't exist. So even if at some point you're trying to reinforce that this is not correct. If the context gets poisoned then you know hard luck. So that's one of the challenge. Context distraction is when you have too much information and that can overwhelm the model. Surprise aents can't find the relevant signal in the noise and this also happens when you have a really large context window in the case of for example Gemini. The third category is context confusion which is that you have superfluous context that influences the responses from of the agent and the agent then starts to give answers based on the irrelevant information and an even more insidious type is context clash when you have different parts of the context that contradict each other and so your agent doesn't know which is correct. Right? This is one of the one of the studies that was very interesting. It's called less is more optimizing function calling for LLM execution on edge devices. So one of the one of the tasks really or one of the experiments that the authors of this paper did they evaluated the small model it was the llama 3.18 billion quantized model on the geo engine benchmark and this trial basically featured 46 tools. So what the team found was that model wasn't able even with the 16k context window available the model wasn't able to perform on this benchmark and when they reduce the number of tools to 19 the model suddenly started to perform right so even if your context window is still available and it's not filled if you have like a bunch of tools your model can become really confused about what to use right so more tools can cause context confusion so we need to be careful about what we do and how we load all of the tools in in to the agent or into your pipeline. This is another really interesting paper by a team at Microsoft and Salesforce. It's called LLMs get lost in mult conversation and on the right you can see that this is a prompt that has all of the instruction and on the left you have a sharded version of this. Right? So you would also often see that sometimes you just type everything into your you know model everything into chart JPT and then hit enter and sometimes you just give it information along the way while you're interacting with it. So what the team found out was that when they sharted the response there was a 30% decrease in the model's performance and they have they were evaluating on a bunch of benchmarks but for 03 from open AAI the score went from 94 I think to 64. So they and it was similar for a lot of different models. So apparently if you like shard a prompt this can cause context clash for the LLM. So this is an example of one of the agent failure modes. Effectively what we can think about then is that this is Walden Yan is the co-founder of cognition. This is the team behind Devon. If you remember this created a lot of hype when it came out. He says that context engineering is really the number one job of engineers that are building AI agents just because of because of some of the challenges that we have seen and because it's not straightforward to go about it. So finally we're we are where we on the subject of the session which is about designing the right context right and we can group this into four buckets or four strategies for reliability. The first one is about writing the context right so how do you write the context means where do you save it? We don't want to save everything into the context window of the model because we've seen that can cause issues such as context clash, context confusion, but we part of the agent is that it needs to think through things, right? So where do you save this context that can potentially end up harming things? So that's like the first step. The second one is selecting this context, right? So where do you how and from where do you pull relevant information into the context window to help an agent perform a particular task? The third is for fully autonomous agents as they go through the workflow the context can get end up getting very large. Right? This is also one of the problems that we faced when we were designing this memory management system for one of our clients. Long-term memory can get very large very quickly. We have some strategies to compress this context. And finally, we want to isolate context so we don't run into issues such as context C. And there's once again different strategies, different ways of doing this. So this is pretty much the same version of this of the first slide, but we'll be going discussing some of these things in detail. These are the fourth ways and then there's strategies for each of them. So the first one is around writing context, right? So I've included two things for this. The first is scratchpad. So you can think of scratch pads as how you also when you as a person taking notes right and some of those are rough notes and you don't want them to end up in your final draft. You can think of that the same idea for the agent right the idea is that we want to save some information outside the context window and then have it be available for the agent for usage during all of its thinking. But we don't want that perhaps to end in the context window of the agent. And that's great. Scratchpad approach is great for for within a particular session but sometimes you want to retrieve or write information across sessions right so across yeah across many sessions right so in that case we want to retrieve it this to memory and we'll see some of the ways that we can do that so this is one of the this looks very intimidating by the way but I've added this to enforce a point so this is I've added that to the list of resources this is a multi- aent researcher blog by anthrop topic they built a multi- aent research so if you do deep research in claude right so they outlined some of the strategies and ways that they were doing that and they have this lead researcher which is everything that you see in the middle I don't know where to point this so this big green thing right so this is their iterative research process and this is the lead research researcher then goes to other sub agents right and what they found out was that this is an example of the scratch pad approach bas Basically, so all of the stuff that you see here, right, this is not part of the agent's context anymore. This is truncated. Once you once you get to the 200,000 tokens, it gets truncated. And this is the scratch pad approach for writing the context, right? So this is the first example of that. The second is around memory, right? Scratch pads are great. Once again, if you want to do it for a particular session, but if you want to do it across sessions, then you can also write to memory and even within a particular session, you don't just you don't have to do the scratch part approach, you can still write to a database. So, the idea is that you you have some existing memories as the new context comes in, you update the memory and then have that be available for your agent to refer throughout the throughout the different turns. The second strategy for reliability or for designing context for agents that we'll be talking about is around selecting the right context. Right? If you've written something to memory, then we need to be able to retrieve that in an effective way. Right? A lot of work and research is being done about effective memory retrieval. If you study rag, one of the huge things right around rag is effective retrieval, right? So that's like the core piece where things fail very often in rag. So that's the first thing. The second we would look at is a strategy called tool loadout. So agents they use tools but they can become overloaded if you supply too many tools. So what is what is a way to do it? We look into this. And the third is around knowledge. If you have external databases, how do you retrieve stuff from this effectively? But yeah, if you treat your context like a junk drawer, the junk will influence your response. That's the basic I think idea with a lot of stuff around context engineering. If when we talk about retrieving from memory, agents can be programmed to select memories specific to the task they're performing. Right? So we can like group memories together into three different things. Anything that's like a fact, we can call that or we can term that as semantic, right? So if it's relevant to the task, then the agent should just fetch from semantic memories. If this is relevant to what the agent should do, we can group this into episodic memories. And if this is around steering performance, we can group this in into procedural memory. Grouping memories into or grouping conversation points into different memories can help retrieving from the right memory and you're not like at the end you're not like struggling to to get because your your long-term memory can get very big and very messy. So it's important to keep it organized and this is one strategy to to do that. Right. Next we talk about tool loadout. So this is a very interesting paper called rag MCP mitigating prompt bloat in LLM tool selection. So I'm not a tool loadout is like a gaming term apparently and it refers to the specific combination of abilities, weapons, and equipment that you select for a particular match. I'm not a gaming person but online this is what I found. And you can apply the same rule to your agents. So "
+}</script>
+	
+<meta name="build" content="3a171cdccbbc">
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script>_later(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-TJD11HYWN5';document.head.appendChild(s)})</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-TJD11HYWN5');
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', '');
+</script>
+
+<style>
+	.tinted {
+		box-shadow: 0 3000px rgba(30, 30, 90, 0.7) inset;
+	}
+	.retro {
+		font-family: 'Monoton', sans-serif;
+	}
+	.logo {
+		color: white;
+		font-weight: 400;
+	}
+	.logo img {
+		max-width: 400px;
+		height: auto;
+	}
+	.theme-bg-primary {
+		background: #6b40d8;
+	}
+	.hero-block .social-list li, footer .social-list li {
+		font-size: 1.75rem;
+	}
+	.hero-block .social-list li a, footer .social-list li a {
+		color: white;
+		text-decoration: none;
+	}
+	.hero-block .social-list li a:hover, footer .social-list li a:hover {
+		color: white;
+		text-decoration: none;
+	}
+	html {
+		scroll-behavior: smooth;
+	}
+	section[id] {
+		scroll-margin-top: 70px;
+	}
+	#home {
+		scroll-margin-top: 70px;
+	}
+	.hero-cta a, .hero-cta a:hover { text-decoration: none; }
+	:root {
+		--brand: #6b40d8;
+		--brand-light: color-mix(in srgb, #6b40d8 70%, white);
+		--brand-lighter: color-mix(in srgb, #6b40d8 45%, white);
+		--brand-lightest: color-mix(in srgb, #6b40d8 15%, white);
+		--brand-pale: color-mix(in srgb, #6b40d8 10%, white);
+		--brand-dark: color-mix(in srgb, #6b40d8 100%, black 20%);
+		--brand-darker: color-mix(in srgb, #6b40d8 100%, black 35%);
+	}
+	.header {
+		/* a heavier frost (Marek 2026-10-13): at 12px, headings scrolling under the bar showed as a dark smudge */
+		background: rgba(20, 28, 37, 0.62) !important;
+		backdrop-filter: blur(30px) saturate(140%);
+		-webkit-backdrop-filter: blur(30px) saturate(140%);
+		border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+	}
+  /* speaker cards and the talk page's speaker / abstract boxes as frosted grey glass panes over a soft aurora (Marek
+     2026-10-14, option A of Desktop "speaker-glass-shards-2026-10-14"; buttons and icons keep their old design).
+     Opt-in: the section gets .spk-glass and a <div class="spk-aurora">. Phones skip the blur (dozens of blurred cards are
+     heavy there) and use a slightly more opaque grey, which reads the same over the already-blurred aurora. */
+  .spk-glass { position: relative; isolation: isolate; overflow: clip; }
+  .spk-aurora { position: absolute; inset: 0; z-index: -1; pointer-events: none; filter: blur(60px);
+    background: radial-gradient(40% 30% at 10% 12%, color-mix(in srgb, var(--brand) 40%, transparent), transparent 70%),
+      radial-gradient(35% 28% at 88% 10%, rgba(245,158,11,.30), transparent 70%),
+      radial-gradient(40% 30% at 72% 52%, rgba(20,184,166,.20), transparent 70%),
+      radial-gradient(42% 30% at 18% 62%, color-mix(in srgb, color-mix(in srgb, var(--brand) 45%, #ec4899) 30%, transparent), transparent 70%),
+      radial-gradient(40% 28% at 85% 90%, color-mix(in srgb, var(--brand) 30%, transparent), transparent 70%); }
+  .spk-glass .card { background: rgba(226,227,232,.5); border: 1px solid rgba(255,255,255,.72); border-radius: 26px; overflow: hidden;
+    -webkit-backdrop-filter: blur(24px) saturate(160%); backdrop-filter: blur(24px) saturate(160%);
+    box-shadow: 0 18px 44px rgba(30,15,40,.14), inset 0 1px 0 rgba(255,255,255,.9), inset 0 -1px 0 rgba(255,255,255,.3); }
+  .spk-glass .card-img-top { background: transparent; padding: 12px 12px 0; }
+  .spk-glass .card-footer { background: transparent; border-top: 0; }
+  /* readability first (Marek 2026-10-14): long text sits on a near-white pane, like the speaker pop-up's reading area,
+     and the company line goes darker than Bootstrap's muted grey */
+  .spk-glass .talk-content { background: rgba(247,247,250,.86); }
+  .spk-glass .card .meta { color: #3d3a40; }
+  .spk-glass .social-list a { color: #0a66c2; }   /* LinkedIn's own blue: the lighter theme blue is 2.5:1 on the glass */
+  /* LinkedIn as a frosted bubble on the headshot's rim (Marek 2026-10-20), on the event page's speaker cards and on the
+     talk pages. The headshot disks sit low in the square (centre 50% / 60%, radius ~36.5%), so 75% / 88% is the rim at
+     about five o'clock. Two LinkedIns: side by side, both lower right. Frosted white, the "in" in the brand colour. */
+  .spk-pic { position: relative; margin: 12px 12px 0; }
+  .spk-glass .spk-pic .card-img-top { padding: 0; }
+  .spk-li { position: absolute; left: 75%; top: 88%; transform: translate(-50%, -50%); width: 40px; height: 40px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center; color: var(--brand); font-size: 1.05rem; text-decoration: none;
+    background: rgba(255,255,255,.81); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+    border: 2px solid rgba(255,255,255,.95); box-shadow: 0 2px 10px rgba(0,0,0,.08); transition: background .2s; }
+  .spk-li.spk-li-left { left: 25%; }
+  .spk-li:hover, .spk-li:focus { background: rgba(255,255,255,.9); color: var(--brand); }
+  @media (max-width: 767.98px) { .spk-pic { margin: 8px 8px 0; } .spk-li { width: 34px; height: 34px; font-size: .92rem; } }
+  @media (max-width: 767.98px) {
+    .spk-glass .card { -webkit-backdrop-filter: none; backdrop-filter: none; background: rgba(232,233,238,.66); border-radius: 20px;
+      box-shadow: 0 10px 26px rgba(30,15,40,.12), inset 0 1px 0 rgba(255,255,255,.9); }
+    .spk-glass .card-img-top { padding: 8px 8px 0; }
+    .spk-glass .talk-content { background: rgba(248,248,250,.92); }
+  }
+</style>
+
+
+<body>
+	<header id="header" class="header fixed-top">
+		<div class="branding">
+			<div class="container-fluid">
+				<nav class="main-nav navbar navbar-expand-lg">
+					<div class="site-logo"><a href="index.html">
+                        <!-- <img class="logo-icon" src="assets/images/logo-white.svg?v=318fd0dbf1" alt="logo"></a> -->
+                    </div>
+
+					
+
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+
+					<div id="navigation" class="navbar-collapse collapse  justify-content-lg-end me-lg-3">
+						
+						<ul class="nav navbar-nav">
+
+							<li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#schedule">Schedule</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#speakers">Speakers</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#venue">Venue</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#playlist">Playlist</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#sponsors">Sponsors</a></li>
+						</ul><!--//nav-->
+						
+					</div><!--//navabr-collapse-->
+
+				</nav><!--//main-nav-->
+
+			</div><!--//container-->
+		</div><!--//branding-->
+	</header><!--//header-->
+
+	
+	<div id="home" class="hero-block">
+		<div id="hero-carousel" class="hero-carousel carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+			<div class="carousel-inner">
+				
+				<div class="carousel-item tinted active" style="background:url('../photos/pec-2.webp?v=d30e78b4a3') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-3.webp?v=dd1e70bd37') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-4.webp?v=9b68514cfd') no-repeat center; background-size: cover;"></div>
+				
+			</div>
+
+		</div>
+		<div class="container">
+			<div class="hero-text-block text-center" style="max-width: 100%;">
+				<h1 class="logo"><img src="/assets/images/logo-token.webp?v=02456e7de4" alt="Prompt Engineering Conference" style="max-width: 100%; height: auto;"></h1>
+				
+				<h2 class="text-white">Learn how to interact with the most advanced AI on our planet</h2>
+				<h3 class="text-white"><i class="far fa-calendar-alt me-2"></i>October 16, 2025 <i class="fas fa-map-marker-alt mx-2"></i>London, UK</h3>
+				<div class="hero-cta hero-cta-row">
+					
+					<ul class="social-list list-inline" style="margin:0;">
+						<li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+						<li class="list-inline-item me-3"><a href="mailto:hello@promptengineering.rocks"><i class="fas fa-envelope fa-fw"></i></a></li>
+						<li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+					</ul>
+					
+					<a class="btn btn-secondary btn-lg cta-right" href="https://www.youtube.com/playlist?list=PLQEYbmzcCfpdgo4z4htF2elNKqzwEbDIM" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="white" style="vertical-align:middle;margin-right:6px"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1C4.5 20.5 12 20.5 12 20.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>Playlist</a>
+					
+			    </div>
+				
+			</div><!--//hero-text-block-->
+		</div><!--//container-->
+
+	</div><!--//hero-block-->
+	
+
+	<div class="stats-block theme-bg-primary text-white py-4 text-center">
+		<div class="container">
+			<div class="row">
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">1</div>
+						<div class="unit">Day</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						
+						
+						<div class="number">35</div>
+						<div class="unit">Speakers</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">3</div>
+						<div class="unit">Tracks</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">250+</div>
+						<div class="unit">Attendees</div>
+					</div><!--//item-->
+				</div><!--//col-->
+			</div>
+		</div><!--//container-->
+	</div><!--//stats-block-->
+
+
+<!-- CONTENT -->
+
+
+<style>
+  .talk-content .desc p,
+  .talk-content .desc li {
+    text-align: justify;
+    line-height: 1.75;
+    color: #444;
+    font-size: 0.95rem;
+  }
+  .talk-content .desc {
+    padding-bottom: 0.25rem;
+  }
+  /* Phones: speaker card and abstract stack full width; justified text leaves rivers in a narrow column */
+  @media (max-width: 767.98px) {
+    .talk-content .desc p,
+    .talk-content .desc li { text-align: left; }
+    .talk-speaker .spk-pic { max-width: 320px; margin: 8px auto 0; }
+  }
+  /* Keynote / Workshop pill before the title, same as the schedule (index.html) */
+  /* AEO (2026-12-12): who, where and when in one plain line under the title; the video as a plain link under the player */
+  /* 2026-12-14: the line is hidden for people (the speaker card and the header already say it), still in the HTML for bots */
+  .aeo-hidden { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
+  /* Long titles (2026-12-14): lines of even length instead of one full line and a leftover word or two, in a narrower
+     column; a very long title steps down a size, on phones a mid-length one too */
+  .talk-title { max-width: 920px; margin-left: auto; margin-right: auto; text-wrap: balance; line-height: 1.25; }
+  .talk-title.is-long { font-size: 1.9rem; }
+  @media (max-width: 767.98px) { .talk-title.is-mid { font-size: 1.6rem; } .talk-title.is-long { font-size: 1.45rem; } }
+  .talk-yt-link { display: inline-block; margin-top: .6rem; font-size: .85rem; font-weight: 600; color: var(--brand); text-decoration: none; }
+  .talk-yt-link:hover, .talk-yt-link:focus { color: #222; text-decoration: none; }
+  .kn-pill { display: inline-block; background: var(--brand); color: #fff; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: .45em; letter-spacing: .06em; text-transform: uppercase; padding: 3px 10px; border-radius: 999px; margin-right: 10px; vertical-align: middle; line-height: 1.4; }
+</style>
+
+<section id="speakers-section" class="speakers-section section spk-glass">
+  <div class="spk-aurora" aria-hidden="true"></div>
+  <div class="container">
+    <h1 class="section-heading talk-title is-mid text-center mb-4">Designing Reliable Agent Workflows with Context Engineering</h1>
+    <p class="talk-line aeo-hidden">Talk by Tahreem Rasul (Red Buffer) at Prompt Engineering Conference London 2025 Q4, October 16, 2025, London.</p>
+    <div class="row">
+
+      <div class="col-12 col-md-4 col-lg-3 mb-4" style="align-self:start;">
+        <div class="card talk-speaker">
+          <div class="spk-pic"><img src="../speakers/Tahreem Rasul.webp?v=96e9090bcc" class="card-img-top rounded-0" alt="Tahreem Rasul"><a class="spk-li" target="_blank" rel="noopener" href="https://www.linkedin.com/in/tahreemrasul/" aria-label="Tahreem Rasul on LinkedIn"><i class="fab fa-linkedin-in"></i></a></div>
+          <div class="card-body">
+            <h5 class="card-title mb-2">Tahreem Rasul</h5>
+            <div class="card-text mb-3">
+              <div class="meta">Red Buffer</div>
+            </div><!--//card-text-->
+          
+<details class="tx-fold" style="margin:.25rem .75rem .5rem;font-size:.75rem;color:#8a919c;"><summary style="cursor:pointer;opacity:.75;">Transcript</summary><div lang="en" style="max-height:20rem;overflow:auto;margin-top:.5rem;font-size:.85rem;line-height:1.55;"><p style="margin:0 0 .6em;"><a href="https://youtu.be/NRpm_RQ9Bpo?t=6" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">0:06</a> Thank you everyone for being here. My name is and I'll formally introduce myself but I build agents a lot and one of the challenges is that agents are not very reliable right? So they have a mind of their own and that's because that's what agents are. So today I want to talk about I want to talk about the why before we talk about how to do reliability and how to some of the strategies with context engineering to enforce reliability with agents so you can have agents that are more trustworthy. Yeah, I think we're good to start. I think so &gt;&gt; people keep &gt;&gt; Okay. &gt;&gt; Okay, great. Wonderful. Here's my introduction. I'm an AI tech lead at a company called Red Buffer. I'm also a speaker. I'm a Google developer expert in AI and I'm also a senior team lead at Turing College. So we mentor folks who are just starting off in AI and yeah but I think at the core I'm like a software engineer. So that's like a quick introduction about me. I the way I've structured this session is I want you to take you guys from the very beginning right. So, we're at the prompt engineering conference. I thought it made sense to start with prompt engineering, but I'll keep it short and then we'll go with agents and what what agents are, what context engineering means in the context of agents, no pun intended. And finally, strategies for reliability. When we talk about prompts,</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/NRpm_RQ9Bpo?t=98" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">1:38</a> essentially prompts are basically just instructions to your LLM, right? you are framing your question or your your query in a certain way to get the LLM to say something else, right? So, it's the way you ask the question and that's essentially how we define prompt. So, prompt engineering really then is the art of talking to the LLM. The reason I call this an art is because the way you write these queries can be very intuitive. Sometimes you can you can say a simple thing such as summarize this text and it will work and sometimes you add a bunch of things and it doesn't work. But essentially the way you you shape your query then defines the way the LLM answers. If you guys want to come you can sit over here that's fine we have some spaces here.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/NRpm_RQ9Bpo?t=146" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">2:26</a> &gt;&gt; Okay that's fine you can sit over here. &gt;&gt; If I sit down if I sit truly there &gt;&gt; hopefully I won't. &gt;&gt; Okay. We can think of like in the early days, right? Developers basically thought of prompt engineering as the clever way of shaping instructions and then getting the LLM to do what it what they wanted it to do. And if you remember, we had like entire job descriptions coming out for prompt engineers, right? And that's because it's a non-trivial task. I think it can be iterative and you can really guide the model based on what you add to the prompt. But the issue with this is you typically start off with defining the role of the LLM, right? So in this case I've said you're an expert technical writer, data scientist and translator but then you need to keep adding stuff based on your application right and very quickly you can see that this is mindboggling for you as an engineer and then also for the LLM right and this is where sometimes we we ran into lost in the middle problem as well where the LLM tends to forget everything that's in the middle of of the of the prompt. I think a good a good way to think about this.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/NRpm_RQ9Bpo?t=215" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">3:35</a> So this guy Diet Rams he's a German industrial engineer and he has the minimalist he talks a lot about the minimalist design philosophy and he says that good design is as little design as possible and I think that can also apply to prompts and context and the way we talk to the LLM. Right? So this is where context engineering as a term comes in. Instead of adding everything to the prompt, we define pipelines and basically yeah we define things in particular steps instead of shoving it all in in one megaby instruction. And the term really gained a lot of traction. This is the CEO of Shopify Toby and he he said that he liked the term context engineering over prompt engineering because it defines the task of what we want to do what we want the LLM to do better. And this was a tweet and in the in respon the tweet Andre Karpathi he's like a known voice in the AI space he replied to the tweet and he agreed he said yes plus one to cont engineering over prompt engineering and you can see that this was very recent so this is around June of this year and he says that people associate prompts with what they want the LLM to do but when you're building applications as a developer you need to really there's like a bunch of different things right and getting this right is both an art and science and there's like multiple multiple steps in this process. So context engineering is the term that gained traction from here basically because it defines the core task better right it in composes of a bunch of things now one it still has the system</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/NRpm_RQ9Bpo?t=308" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">5:08</a> prompt by the way so how you write the prompt makes a difference there's then short-term memory and long-term memory and how you and we're talking about this a bit because this is really important for agents right how you write to memory how you retrieve from memory it has retrieval augmented generation for example if you have an external database is how do you index things and then how do you retrieve it? We also have tools and function calling and user input, right? What is the user asking? How are they asking it? And some people also say that guardrails is also a part of context engineering. But it's a bit controversial. But I think anything that influences how your LLM is going to give you the output is going to be part of context engineering. Right? So when we talk about agents, it's important to understand what context means for agents. Right? So when we started off this is back in 2022 when chat GPT came in chat GPT is great right but a solitary language model is quite limited because you don't have it does not have access to external tools it does not have access to databases and as as a problem solver you might need all of those things to build your application.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/NRpm_RQ9Bpo?t=377" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">6:17</a> We quickly saw that many applications then had a control flow. We had some steps before the LLM call and then we'd have some steps after the LLM call. And these can be anything, right? This can be retrieval. This can be tool calls. And this is great. This is called this control flow by the way is called a chain. You can also call it a workflow. But this is great because these are reliable. So you have the same control flow every time. And you as a developer define what this control flow is, right? But we quickly found out that in some cases we want the LLM to define the control flow right based on the user query and we don't want to predefine things and this is essentially the what at the this in this figure right you give it a bunch of steps and then you have the LLM define what step it wants to take and this is basically what how we define an agent where the control flow is defined by your LLM. So this is great but the issue then that comes here is you don't know what the LLM is going to pick right and you don't know which step it's going to take. So reliability by default is a problem that agents run into. And when you have some of the issues that we'll we'll see in the next in the next few slides you'd see that it gets it's it gets worse because of all of the things that we're doing or expecting with agents. So essentially agents operate across tools, turns and memories and their performance depends on at each step in time. It depends on what they see, what they recall and what</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/NRpm_RQ9Bpo?t=470" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">7:50</a> they act upon. And for this reason, context engineering for agents becomes even more critical because this is about then filling the context window of the agents with just the right information at each time. Referencing Karpathi again, he basically defines this in a good way. He says that we can think of the LLMs or the agents as the CPU, right? And your CPU has a RAM which is limited and for the LLMs this would be the context window. So your CPU at any point in time has access to all of these external resources, right? So external tools, software tools, external disk, outside world, right? And just as your operating system defines what enters your RAM of your CPU, we can think of context engineering as the same way, right? So the context engineering then defines what enters into the RAM or the context window of your LLM. Before we we talk about some of the issues that agents run into, there's this very interesting dilemma that a lot of us seem, if you see a lot of blog posts or are on LinkedIn a lot, you'd see that a lot of people now think that since we have longer context windows, we can throw everything at the LLM and then the agent should be able to figure it out.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/NRpm_RQ9Bpo?t=544" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">9:04</a> And that's because some of the some of the foundation models like Gemini, for example, they have 1 million plus tokens, right? At the beginning of this year, we really saw a decrease in rag enthusiasm. We saw an increase in MCP hype because you the point was that a lot of people made was you could add all of the tools in the world to your agent to or to your LLM and then the LLM should be able to figure it out because it's such a long context window and it also fueled the enthusiasm for agents which we're talking about fixing, right? But some of the issues with I'll talk I'll be talking about some of the issues that we run into with with even with long context windows. But this graphic that I found online, I'll not take the credit for this summarizes it, right?</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/NRpm_RQ9Bpo?t=589" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">9:49</a> Sometimes having more data just means more chaos, right? You so with 1 million context, you can see that you have a bunch of laptops and papers on the table, but you don't know where the information is, right? And that's that's similar to how sometimes it is with LLMs. And typically, we can group agent failure modes into four categories. And I think it's important to go through these to really understand how bad it gets when you are building fully autonomous agents for production. The first is context poisoning. So the what happens with this is that during the agents workflow the hallucinations or errors they get into the context and they get reinforced by the agent. Right? So the agent then confidently repeats this false information. And this was also I'd encourage everybody to go back and read the the technical report of Gemini 2.5 Pro that were was released by the Deep Mind team. And they had a Gemini agent that was playing Pokémon.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/NRpm_RQ9Bpo?t=645" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">10:45</a> And they saw that if if a negative or if the goal section of the agent gets poisoned with the wrong context, then the agent keeps trying to play for goals that don't exist. So even if at some point you're trying to reinforce that this is not correct. If the context gets poisoned then you know hard luck. So that's one of the challenge. Context distraction is when you have too much information and that can overwhelm the model. Surprise aents can't find the relevant signal in the noise and this also happens when you have a really large context window in the case of for example Gemini. The third category is context confusion which is that you have superfluous context that influences the responses from of the agent and the agent then starts to give answers based on the irrelevant information and an even more insidious type is context clash when you have different parts of the context that contradict each other and so your agent doesn't know which is correct. Right? This is one of the one of the studies that was very interesting. It's called less is more optimizing function calling for LLM execution on edge devices. So one of the one of the tasks really or one of the experiments that the authors of this paper did they evaluated the small model it was the llama 3.18 billion quantized model on the geo engine benchmark and this trial basically featured 46 tools.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/NRpm_RQ9Bpo?t=732" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">12:12</a> So what the team found was that model wasn't able even with the 16k context window available the model wasn't able to perform on this benchmark and when they reduce the number of tools to 19 the model suddenly started to perform right so even if your context window is still available and it's not filled if you have like a bunch of tools your model can become really confused about what to use right so more tools can cause context confusion so we need to be careful about what we do and how we load all of the tools in in to the agent or into your pipeline. This is another really interesting paper by a team at Microsoft and Salesforce. It's called LLMs get lost in mult conversation and on the right you can see that this is a prompt that has all of the instruction and on the left you have a sharded version of this. Right? So you would also often see that sometimes you just type everything into your you know model everything into chart JPT and then hit enter and sometimes you just give it information along the way while you're interacting with it. So what the team found out was that when they sharted the response there was a 30% decrease in the model's performance and they have they were evaluating on a bunch of benchmarks but for 03 from open AAI the score went from 94 I think to 64. So they and it was similar for a lot of different models. So apparently if you like shard a prompt this can cause context clash for the LLM. So this is an example of</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/NRpm_RQ9Bpo?t=825" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">13:45</a> one of the agent failure modes. Effectively what we can think about then is that this is Walden Yan is the co-founder of cognition. This is the team behind Devon. If you remember this created a lot of hype when it came out. He says that context engineering is really the number one job of engineers that are building AI agents just because of because of some of the challenges that we have seen and because it's not straightforward to go about it. So finally we're we are where we on the subject of the session which is about designing the right context right and we can group this into four buckets or four strategies for reliability. The first one is about writing the context right so how do you write the context means where do you save it? We don't want to save everything into the context window of the model because we've seen that can cause issues such as context clash, context confusion, but we part of the agent is that it needs to think through things, right? So where do you save this context that can potentially end up harming things? So that's like the first step. The second one is selecting this context, right? So where do you how and from where do you pull relevant information into the context window to help an agent perform a particular task?</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/NRpm_RQ9Bpo?t=900" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">15:00</a> The third is for fully autonomous agents as they go through the workflow the context can get end up getting very large. Right? This is also one of the problems that we faced when we were designing this memory management system for one of our clients. Long-term memory can get very large very quickly. We have some strategies to compress this context. And finally, we want to isolate context so we don't run into issues such as context C. And there's once again different strategies, different ways of doing this. So this is pretty much the same version of this of the first slide, but we'll be going discussing some of these things in detail. These are the fourth ways and then there's strategies for each of them. So the first one is around writing context, right? So I've included two things for this. The first is scratchpad. So you can think of scratch pads as how you also when you as a person taking notes right and some of those are rough notes and you don't want them to end up in your final draft. You can think of that the same idea for the agent right the idea is that we want to save some information outside the context window and then have it be available for the agent for usage during all of its thinking. But we don't want that perhaps to end in the context window of the agent. And that's great.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/NRpm_RQ9Bpo?t=975" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">16:15</a> Scratchpad approach is great for for within a particular session but sometimes you want to retrieve or write information across sessions right so across yeah across many sessions right so in that case we want to retrieve it this to memory and we'll see some of the ways that we can do that so this is one of the this looks very intimidating by the way but I've added this to enforce a point so this is I've added that to the list of resources this is a multi- aent researcher blog by anthrop topic they built a multi- aent research so if you do deep research in claude right so they outlined some of the strategies and ways that they were doing that and they have this lead researcher which is everything that you see in the middle I don't know where to point this so this big green thing right so this is their iterative research process and this is the lead research researcher then goes to other sub agents right and what they found out was that this is an example of the scratch pad approach bas Basically, so all of the stuff that you see here, right, this is not part of the agent's context anymore. This is truncated. Once you once you get to the 200,000 tokens, it gets truncated. And this is the scratch pad approach for writing the context, right? So this is the first example of that. The second is around memory, right? Scratch pads are great.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/NRpm_RQ9Bpo?t=1057" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">17:37</a> Once again, if you want to do it for a particular session, but if you want to do it across sessions, then you can also write to memory and even within a particular session, you don't just you don't have to do the scratch part approach, you can still write to a database. So, the idea is that you you have some existing memories as the new context comes in, you update the memory and then have that be available for your agent to refer throughout the throughout the different turns. The second strategy for reliability or for designing context for agents that we'll be talking about is around selecting the right context. Right? If you've written something to memory, then we need to be able to retrieve that in an effective way. Right? A lot of work and research is being done about effective memory retrieval. If you study rag, one of the huge things right around rag is effective retrieval, right? So that's like the core piece where things fail very often in rag. So that's the first thing. The second we would look at is a strategy called tool loadout. So agents they use tools but they can become overloaded if you supply too many tools.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/NRpm_RQ9Bpo?t=1121" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">18:41</a> So what is what is a way to do it? We look into this. And the third is around knowledge. If you have external databases, how do you retrieve stuff from this effectively? But yeah, if you treat your context like a junk drawer, the junk will influence your response. That's the basic I think idea with a lot of stuff around context engineering. If when we talk about retrieving from memory, agents can be programmed to select memories specific to the task they're performing. Right? So we can like group memories together into three different things. Anything that's like a fact, we can call that or we can term that as semantic, right? So if it's relevant to the task, then the agent should just fetch from semantic memories. If this is relevant to what the agent should do, we can group this into episodic memories. And if this is around steering performance, we can group this in into procedural memory.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/NRpm_RQ9Bpo?t=1174" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">19:34</a> Grouping memories into or grouping conversation points into different memories can help retrieving from the right memory and you're not like at the end you're not like struggling to to get because your your long-term memory can get very big and very messy. So it's important to keep it organized and this is one strategy to to do that. Right. Next we talk about tool loadout. So this is a very interesting paper called rag MCP mitigating prompt bloat in LLM tool selection. So I'm not a tool loadout is like a gaming term apparently and it refers to the specific combination of abilities, weapons, and equipment that you select for a particular match. I'm not a gaming person but online this is what I found.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/NRpm_RQ9Bpo?t=1220" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">20:20</a> And you can apply the same rule to your agents. So the idea is that you only select relevant tool definitions for a particular task. And one of the ways to do this is through rag. You apply rag on the descriptions of the tools and then only load tools that are relevant for that particular conversation. And authors of this paper Ganon Sun, this was published in 2025. So when they prompted deepsek with beyond 30 tools, the overlapping descriptions that caused confusion and at 100 at more than 100 tools, the model basically failed all of the benchmark tests. They then had a rag based selection for tool loadout. So this limited the tools to less than 30 tools and this kept the prompts concise.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/NRpm_RQ9Bpo?t=1266" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">21:06</a> they saw that there was a three times increase in the accuracy and all of the benchmark metrics when they were using this particular strategy. RAG is one of the ways that you can do it. I'm sure that you know there are other ways if you know all of the different behavior modes for your agent then you can just group those together and then based on the user curation you can judge and load from. So that's also one of the ways and finally for knowledge right retrieval in rag this is like an entire discussion this could be an a conference in itself but basically your embedding search it very quickly becomes unreliable as a retrieval heristic they're talking about for codebase but basically the idea is that based on the problem at hand you can rely on a bunch of on a combination of techniques such as metadata filtering knowledge graph based retrieval ranking So try what works and then use use that for your particular for your particular problem at hand. And we can now think of summarizing everything that we've talked about so far. So when we talk about selecting the right memory, the first thing is that we want to do is to narrow the scope. So clot code this uses this by having everything in a single file for procedural rules and then referring to that. You can have like different memory types like we talked about wind surf they they have this implementation that we just talked about of semantic episodic and procedural memory. We also want to index with structure. So charge GPT for example they use knowledge</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/NRpm_RQ9Bpo?t=1358" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">22:38</a> graphs to find semantically relevant memories. You can also have stricter filters. So one of the one of the things that happened this was at the AI engineers world world fair. So Simon Wilson he shared how chart GPT accidentally retrieved in memory and then they use it used it in an image prompt. So it's important to have stricter filters and then if you're using if the if a particular user wants to opt out of using their information then you should this should be this should be an option. And finally we should have we should be able to filter for relevance cursor for example it only retrieves active project rules from memory rather than the whole thing. And when we talk about filter for relevance, I think it's a good point to segue into the third part which is compressing the context. We have once again two ways that we can do this. So agent interactions can quickly get very long and get very big. So summarization is one of the key ways that we can summarize stuff and keep everything in.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/NRpm_RQ9Bpo?t=1416" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">23:36</a> And then the second way is around trimming. So we can prune the context and we can filter out information that perhaps we don't need. So perhaps filtering out older messages from a list. How's time? &gt;&gt; Okay, just I just need a few more minutes. Yeah. Okay. Clot code. It runs auto compact when you exceed 95% of the context window and it will summarize the full trajectory. So a lot of this is being used in a lot of like production grade systems now. And when to summarize these are some of the tips. So you can add summarization nodes deliberately and not everywhere. And you can use domain specific models where accuracy matters. Finally we want to isolate the context. We can do this through three different ways. The first is around is by using multi- aent systems. Right? So we want to split the context across sub aents.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/NRpm_RQ9Bpo?t=1465" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">24:25</a> We can have sandbox environments. And then the final one was maintaining a state. Right? Open AI SDK library. It offers sub aent implementation. Google's ADK also does that. So that's one of the ways that you can do this. Enthropic also use sub aents for isolation of context. And hugging face by the way also does it. But the issue with this is that multi-agent token usage can become very large. Right? So this is a metric for this. So agent token usage when you compare it to chat is four times. But with multi- aents it's 15 times. Right? So then another strategy is around environment isolation we have for example with ex code execution. So if your agent is executing code then we'd like to sandbox everything in a particular environment. So then only the selected information goes back to the LLM. I had finally a demo. So I think that's going to take a few minutes but I'll just quickly go through the screenshots. Right? These are some practical tips. You have langraph slang mem. You can use reflection or meta to define procedural memory. And then you can also use semantic search using langraph's pick tool library. I'll skip this. The slides will be available so you can go through this later on. But this is an a demo of a multi- aent study partner, right? And it uses some of the context some of the concepts that we talked about. So the context for example is written to and retrieved from the state. This is a scratch approach. It doesn't fill the entire context window.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/NRpm_RQ9Bpo?t=1553" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">25:53</a> Secondly, the context is isolated using summarization. At each it has a multi- aent setup and each step it retrieves information from multiple papers. So it summarizes it. It's not overflowing. And then for isolation, it's using a multi- aent design. And this is the QR code for all of the resources that were referred to this session. So you can just like scan it and it should take you to a Google Docs that's available and you can go through everything. And that's it. Thank you so much everybody. Thank you so much. Okay guys, this was incredible resource. Make sure Oh my god. Jesus. Yeah. Yeah. Make sure to connect the slides, all the resources. Please keep conversation going. This was incredible.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/NRpm_RQ9Bpo?t=1598" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">26:38</a> Thank you so much. We don't unfortunately don't have time for Q&amp;A. &gt;&gt; It's okay. &gt;&gt; It's okay. Coffee place. Okay, we will have our next speaker. And now we're going to go from reliable context to reliable platforms. So, while the speaker gets ready and I don't blow everyone's ears, I'm going to try to make an introduction for you guys. So we have Tim from Google and if you build for web your new AI runtime is browser. So AIS in browser we heard it but today we're going to hear from TMO who will show us how Chrome built-in APIs unlock transcription image description translation and more and without no heavy infra required. Right.</p></div></details>
+</div><!--//card-->
+          <div class="card-footer text-muted">
+            <ul class="social-list list-inline mb-0">
+              <li class="list-inline-item"><a  href="https://twitter.com/tahreemrasul1"><i class="fab fa-twitter fa-fw"></i></a></li>
+              
+            </ul><!--//social-list-->
+          </div>
+        </div><!--//card-->
+      </div><!--//col-->
+
+      <div class="col-12 col-md-8 col-lg-9 mb-4">
+        <div class="card talk-content">
+          <div class="card-body">
+
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Abstract</h5>
+                <p><p>Building AI agents is no longer the hard part—making them reliable is. This talk dives into the under-discussed but critical practice of context engineering: the techniques used to control what your agents “see,” “remember,” and respond to.
+The session will examine how to design effective context flows across planning, execution, and memory stages using frameworks such as LangGraph and Google’s Agent Development Kit (ADK). Through real-world examples and a demo, we’ll explore how to handle context drift, token overflow, and prompt injection. I’ll also share a before-and-after demo of a flaky agent that becomes robust simply by improving its context strategy.
+This session will equip attendees (whether they’re building single-agent copilots or complex multi-agent systems) with practical tools to debug, refine, and productionize agent behavior through clean, modular context pipelines.</p></p>
+              </div>
+              
+              
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Bio</h5>
+                <p><p>I'm a Tech Lead at Red Buffer, where I design and deploy generative AI systems for real-world use—ranging from healthcare automation to multi-agent copilots for SaaS platforms. I'm also a Google Developer Expert (GDE) in AI, with a focus on making advanced LLM systems accessible, robust, and production-ready.
+When I'm not leading AI projects or running workshops, I mentor learners at Turing College as a Senior Team Lead, helping them bridge the gap between theory and real-world engineering. I also write for Towards Data Science, where I break down complex AI topics with a focus on practical use cases.
+Outside of tech, I have a deep love for classic literature (yes, Tolstoy counts—even if he's Russian), strong coffee, and the quiet company of cats. I'm driven by curiosity, clarity, and the joy of building things that make life a little smarter and simpler.</p></p>
+              </div>
+              
+
+              
+              
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Video</h5>
+                
+                <div class="" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
+                  
+                  <button type="button" aria-label="Play video"
+                    data-src="https://www.youtube-nocookie.com/embed/NRpm_RQ9Bpo?autoplay=1"
+                    onclick="var f=document.createElement('iframe');f.src=this.dataset.src;f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;f.style.cssText='position:absolute;top:0;left:0;width:100%;height:100%;border:0;';this.replaceWith(f);"
+                    style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;padding:0;cursor:pointer;background:#000 url('https://i.ytimg.com/vi/NRpm_RQ9Bpo/hqdefault.jpg') center/cover;">
+                    <svg width="68" height="48" viewBox="0 0 68 48" aria-hidden="true"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.2.3 34 .3 34 .3s-21.2 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.3 13 .3 24 .3 24s0 11 1.2 16.3a8.5 8.5 0 0 0 6 6C12.8 47.7 34 47.7 34 47.7s21.2 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.7 35 67.7 24 67.7 24s0-11-1.2-16.3z" fill="#f00"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
+                  </button>
+                </div>
+                <a class="talk-yt-link" href="https://youtu.be/NRpm_RQ9Bpo" target="_blank" rel="noopener">Watch on YouTube</a>
+              </div>
+              
+
+          </div><!--//card-->
+          <div class="card-footer text-muted">
+          </div>
+        </div><!--//card-->
+      </div><!--//col--> 
+
+    </div><!--//row-->
+  <div class="text-center mt-4 mb-2">
+    <a class="btn btn-secondary btn-lg" href="./">Full lineup and tickets</a>
+  </div>
+  </div><!--//container-->
+
+</section><!--//speakers-section-->
+
+
+
+<section id="sponsors-section" class="sponsors-section section">
+  <div class="container">
+    <h3 class="section-heading text-center mb-3">Sponsors &amp; Partners</h3>
+    <div class="section-intro text-center single-col-max mx-auto mb-5">Want to become a sponsor? Get in touch!</div>
+    <div class="row logos justify-content-center">
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://arato.ai/" target="_blank"><img src="../sponsors/arato.png?v=a165f9e9a7" style="--trim:33%" alt="Arato"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.comet.com/" target="_blank"><img src="../sponsors/comet.webp?v=ca18182f9a" style="--trim:31%" alt="Comet"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.skool.com/ai-productivity-hub/about" target="_blank"><img src="../sponsors/aiproductivityhub.png?v=69cbce8aae" style="--trim:27%" alt="AI Productivity Hub"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.prompthub.us/" target="_blank"><img src="../sponsors/prompt-hub.webp?v=ce2ba9b74c" style="--trim:39%" alt="PromptHub"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://packtpub.com/" target="_blank"><img src="../sponsors/packt.webp?v=db391e501b" style="--trim:38%" alt="Packt"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/promptengineering-community/" target="_blank"><img src="../sponsors/pe-norway-full.webp?v=837fa85d00" style="--trim:16%" alt="Prompt Engineering Norway"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/gdglondon/" target="_blank"><img src="../sponsors/gdg_london.webp?v=47aa138e0f" style="--trim:17%" alt="GDG London"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/london-agentic-ai/" target="_blank"><img src="../sponsors/london-agentic-ai-meetup.webp?v=4d0827135f" style="--trim:16%" alt="London Agentic AI Meetup"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.it-schulungen.com/" target="_blank"><img src="../sponsors/it-schulungen.webp?v=2f92e8e346" style="--trim:34%" alt="IT-Schulungen.com"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.pec.asia/2025/conference" target="_blank"><img src="../sponsors/pec.webp?v=468a092bea" style="--trim:28%" alt="Prompt Engineering Conference"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://cubixai.com/" target="_blank"><img src="../sponsors/cubixai.webp?v=d18f591e44" style="--trim:34%" alt="CubixAI"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/angular-london/" target="_blank"><img src="../sponsors/angular-london.webp?v=63f750d1c5" style="--trim:17%" alt="Angular London"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/freecodecamp-london/" target="_blank"><img src="../sponsors/freecodecamp-london.webp?v=b0eca0099d" style="--trim:41%" alt="freeCodeCamp London"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/london-pytorch-meetup/" target="_blank"><img src="../sponsors/london-pytorch.webp?v=a926953dd9" style="--trim:26%" alt="London PyTorch Meetup"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://techleadconf.com/" target="_blank"><img src="../sponsors/techleadconf.webp?v=32adf62f3e" style="--trim:16%" alt="TechLead Conf"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://gitnation.com/" target="_blank"><img src="../sponsors/gitnation.webp?v=81332a80f8" style="--trim:32%" alt="GitNation"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://cityjsconf.org/" target="_blank"><img src="../sponsors/city-js.webp?v=7861011575" style="--trim:35%" alt="CityJS"></a></div>
+      
+    </div><!--//row-->
+    <div class="sponsors-cta text-center pt-5">
+<div class="lead-scope">
+<div class="text-center">
+  <button class="btn-lead" id="lead-toggle" type="button" onclick="leadToggle()" aria-expanded="false" aria-controls="lead-panel">
+    Become A Sponsor
+    <span class="btn-lead-icon" aria-hidden="true">
+      <svg class="btn-lead-chevron" width="17" height="10" viewBox="0 0 14 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1,1 7,7 13,1"/></svg>
+    </span>
+  </button>
+</div>
+<div class="lead-panel" id="lead-panel">
+  <div class="lead-inner">
+    <form id="lead-form" novalidate>
+      <div class="lead-title">Let's talk!</div>
+      <div class="lead-sub">We'll email you and share prospectuses for relevant events.</div>
+      <div class="lead-grid">
+        <label class="lead-field"><span>Name</span><input type="text" name="name" autocomplete="name" required maxlength="80"></label>
+        <label class="lead-field"><span>Company</span><input type="text" name="company" autocomplete="organization" required maxlength="120"></label>
+        <label class="lead-field lead-field-wide"><span>Work email</span><input type="email" name="email" autocomplete="email" required maxlength="254"></label>
+      </div>
+      <div class="lead-group" data-group="interests">
+        <div class="lead-group-label">We'd like to <em>(one or more)</em></div>
+        <div class="lead-chips">
+          
+          <label class="lead-chip"><input type="checkbox" name="interests" value="Sponsor"><span>Sponsor</span></label>
+          
+          <label class="lead-chip"><input type="checkbox" name="interests" value="Host"><span>Host</span></label>
+          
+          <label class="lead-chip"><input type="checkbox" name="interests" value="Partner"><span>Partner</span></label>
+          
+        </div>
+        <div class="lead-group-hint">Pick at least one</div>
+      </div>
+      <div class="lead-group" data-group="budget">
+        <div class="lead-group-label">Budget</div>
+        <div class="lead-chips">
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="No budget"><span>No budget</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="Under $1K"><span>Under $1K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$1K-5K"><span>$1K-5K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$5K-10K"><span>$5K-10K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$10K-25K"><span>$10K-25K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$25K+"><span>$25K+</span></label>
+          
+        </div>
+        <div class="lead-group-hint">Pick one</div>
+      </div>
+      <div class="lead-group lead-consent" data-group="consent">
+        <label class="lead-consent-label"><input type="checkbox" name="consent" value="yes" required><span>I agree to share all the information above with the organizer</span></label>
+        <div class="lead-group-hint">Required</div>
+      </div>
+      
+      <div class="lead-hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div class="lead-actions">
+        <button type="submit" class="btn btn-lead-send btn-lg" id="lead-submit">Send</button>
+        <a href="mailto:hello@promptengineering.rocks?subject=We%27d%20like%20to%20sponsor" class="lead-mailto-link" id="lead-mailto">use mailto instead</a>
+        <div class="lead-error" id="lead-error" hidden></div>
+      </div>
+    </form>
+    <div class="lead-done" id="lead-done" hidden></div>
+  </div>
+</div>
+</div>
+<style>
+.lead-scope { --lead-accent: #6b40d8; --lead-accent-hover: #5a32b3; --lead-accent-rgb: 107,64,216; --lead-pill-text: #6b40d8; }
+.btn-lead {
+  display: inline-flex; align-items: center; gap: 12px;
+  background: #EC645E; color: #fff; border: none; border-radius: 999px;
+  padding: 13px 34px; font-family: 'Montserrat', sans-serif; font-size: 1.14rem; font-weight: 600;
+  letter-spacing: .01em; cursor: pointer; box-shadow: 0 4px 20px rgba(0,0,0,.07);
+  transition: background .2s, transform .1s, box-shadow .2s;
+}
+.btn-lead:hover  { background: #e73830; box-shadow: 0 4px 18px rgba(236,100,94,.35); }
+.btn-lead:active { transform: scale(.97); }
+.btn-lead-icon { display: flex; align-items: center; flex-shrink: 0; }
+.btn-lead-chevron { transition: transform .3s ease; }
+.btn-lead.open .btn-lead-chevron { transform: rotate(180deg); }
+.lead-panel { overflow: hidden; max-height: 0; transition: max-height .585s cubic-bezier(.4,0,.2,1); }
+.lead-inner {
+  background: #fff; color: #111; border: 1px solid #eee; border-radius: 16px; margin: 20px auto 0; padding: 36px 40px;
+  max-width: 700px; text-align: left; box-shadow: 0 4px 20px rgba(0,0,0,.07);
+}
+.lead-title { font-family: 'Montserrat', sans-serif; font-size: 1.1rem; font-weight: 700; color: #111; margin-bottom: 2px; }
+.lead-sub { font-size: .9rem; color: #555; margin-bottom: 22px; }
+.lead-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 16px; margin-bottom: 20px; }
+.lead-field { display: block; margin: 0; }
+.lead-field-wide { grid-column: 1 / -1; }
+.lead-field > span { display: block; font-size: .8rem; font-weight: 600; color: #333; margin-bottom: 5px; letter-spacing: .02em; }
+.lead-field input {
+  width: 100%; border: 1px solid #ddd; border-radius: 10px; padding: 11px 14px; font-size: 1rem; color: #111;
+  background: #fff; outline: none; transition: border-color .2s, box-shadow .2s;
+}
+.lead-field input:focus { border-color: var(--lead-accent); box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.15); }
+.lead-field input.is-invalid { border-color: #EC645E; }
+.lead-group { margin-bottom: 18px; }
+.lead-group-label { font-size: .8rem; font-weight: 600; color: #333; margin-bottom: 8px; letter-spacing: .02em; }
+.lead-group-label em { display: none; font-style: normal; font-weight: 400; color: #888; }
+.lead-group.is-invalid .lead-group-label em { display: inline; }
+.lead-group-hint { display: block; visibility: hidden; font-size: .8rem; line-height: 1.2; min-height: 1.2em; color: #c0392b; margin-top: 6px; }
+.lead-group.is-invalid .lead-group-hint { visibility: visible; }
+.lead-group.is-invalid .lead-chip span { border-color: #EC645E; }
+.lead-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.lead-chip { position: relative; margin: 0; cursor: pointer; }
+.lead-chip input { position: absolute; opacity: 0; width: 0; height: 0; }
+.lead-chip span {
+  display: inline-block; padding: 8px 16px; border-radius: 999px; border: 1px solid #ddd;
+  background: #f0f0f0; color: #555; font-size: .9rem; font-weight: 600; user-select: none;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.lead-chip:hover span { border-color: var(--lead-accent); }
+.lead-chip input:checked + span { background: var(--lead-accent); border-color: var(--lead-accent); color: #fff; }
+.lead-chip input:focus-visible + span { box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.3); }
+.lead-consent-label { display: flex; align-items: flex-start; gap: 10px; margin: 0; cursor: pointer; font-size: .9rem; color: #333; }
+.lead-consent-label input { appearance: none; -webkit-appearance: none; width: 18px; height: 18px; margin-top: 2px; flex-shrink: 0; border: 2px solid #bbb; border-radius: 4px; background: #fff; cursor: pointer; }
+.lead-consent-label input:checked { background: var(--lead-accent) url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' d='M2 6.5l2.5 2.5L10 3.5'/%3E%3C/svg%3E") center / 12px 12px no-repeat; border-color: var(--lead-accent); }
+.lead-consent-label input:focus-visible { outline: none; box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.3); }
+.lead-group.is-invalid .lead-consent-label { color: #c0392b; }
+.lead-hp { position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+.lead-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 6px; }
+.btn-lead-send { min-width: 140px; background: var(--lead-accent); color: #fff; border: none; }
+.btn-lead-send:hover, .btn-lead-send:focus { background: var(--lead-accent-hover); color: #fff; }
+.btn-lead-send[disabled] { opacity: .65; cursor: default; }
+.lead-mailto-link { font-size: .9rem; color: #888; text-decoration: none; }
+.lead-mailto-link:hover, .lead-mailto-link:focus { color: #555; text-decoration: underline; }
+.lead-error { font-size: .9rem; color: #c0392b; }
+.lead-error a { color: var(--lead-accent); font-weight: 600; }
+.lead-done { font-size: 1rem; color: #111; line-height: 1.6; }
+.lead-done strong { font-family: 'Montserrat', sans-serif; }
+@media (max-width: 575.98px) {
+  .lead-inner { padding: 26px 20px; }
+  .lead-grid { grid-template-columns: 1fr; }
+}
+/* ── dark variant for event pages (white page background) ── */
+.lead-inner { background: #1a1a1a; color: #f2f2f2; border: 1px solid #2a2a2a; box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+.lead-title { color: #fff; }
+.lead-sub { color: #cfcfcf; }
+.lead-field > span, .lead-group-label { color: #e6e6e6; }
+.lead-group-label em { color: #b5b5b5; }
+.lead-field input { background: #e9e9e9; border-color: #e9e9e9; color: #111; }
+.lead-field input:focus { border-color: var(--lead-accent); box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.3); }
+.lead-field input.is-invalid { border-color: #EC645E; box-shadow: 0 0 0 2px rgba(236,100,94,.35); }
+.lead-chip span { background: #3a3a3a; border-color: #4d4d4d; color: #f2f2f2; }
+.lead-chip:hover span { border-color: var(--lead-accent); }
+.lead-chip input:checked + span { background: var(--lead-accent); border-color: var(--lead-accent); color: #fff; }
+.lead-chip input:focus-visible + span { box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.4); }
+.lead-group.is-invalid .lead-chip span { border-color: #ff8a80; }
+.lead-group-hint, .lead-error { color: #ffb3ad; }
+.lead-error a { color: #f0b95a; }
+.lead-consent-label { color: #f2f2f2; }
+.lead-consent-label input { border-color: #777; background: #e9e9e9; }
+.lead-consent-label input:checked { background: var(--lead-accent) url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' d='M2 6.5l2.5 2.5L10 3.5'/%3E%3C/svg%3E") center / 12px 12px no-repeat; border-color: var(--lead-accent); }
+.lead-group.is-invalid .lead-consent-label { color: #ffb3ad; }
+.lead-mailto-link { color: #cfcfcf; }
+.lead-mailto-link:hover, .lead-mailto-link:focus { color: #fff; }
+.lead-done { color: #f2f2f2; }
+/* "No budget" switches the Sponsor chip off (hint on hover) */
+.lead-chips .lead-chip.is-off { cursor: not-allowed; }
+.lead-chips .lead-chip.is-off span { opacity: .4; border-style: dashed; }
+.lead-chips .lead-chip.is-off span, .lead-chips .lead-chip.is-off:hover span { border-color: #999; }
+.lead-chip.is-off::after {
+  content: attr(data-hint); position: absolute; left: 0; bottom: calc(100% + 6px); z-index: 5;
+  background: var(--lead-accent); color: #fff; font-size: .78rem; font-weight: 600; white-space: nowrap;
+  padding: 5px 10px; border-radius: 6px; box-shadow: 0 4px 14px rgba(0,0,0,.18);
+  opacity: 0; pointer-events: none; transition: opacity .15s;
+}
+.lead-chip.is-off:hover::after { opacity: 1; }
+</style>
+<script>
+var LEAD_FORM_URL = "https://script.google.com/macros/s/AKfycbxq_ZaBpS3C0vp9OIGZz3VboGh83sgfW9D-nTF3s_8HSmdWICh268bXqmTpsgOV8CslDw/exec";
+var LEAD_BRAND    = "pec";
+var LEAD_MAILTO   = "mailto:hello@promptengineering.rocks";
+
+function leadFit() {
+  var btn = document.getElementById('lead-toggle'), panel = document.getElementById('lead-panel');
+  if (btn.classList.contains('open')) panel.style.maxHeight = panel.scrollHeight + 'px';
+}
+function leadToggle() {
+  var btn = document.getElementById('lead-toggle'), panel = document.getElementById('lead-panel');
+  var open = btn.classList.toggle('open');
+  panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0';
+  btn.setAttribute('aria-expanded', String(open));
+  if (open) setTimeout(function() {
+    var first = panel.querySelector('input[name="name"]');
+    if (first && !first.disabled) first.focus({ preventScroll: true });
+  }, 600);
+}
+window.addEventListener('resize', leadFit);
+// Open (never close) the panel - used when the visitor arrives via the navbar "Sponsor" link or #sponsor
+function leadOpen() {
+  if (!document.getElementById('lead-toggle').classList.contains('open')) leadToggle();
+}
+if (location.hash === '#sponsors') document.addEventListener('DOMContentLoaded', leadOpen);
+window.addEventListener('hashchange', function() { if (location.hash === '#sponsors') leadOpen(); });
+document.querySelectorAll('a[href="#sponsors"]').forEach(function(a) {
+  a.addEventListener('click', function() { setTimeout(leadOpen, 0); });
+});
+
+function leadCollect(form) {
+  var fd = new FormData(form);
+  return {
+    name:      (fd.get('name') || '').trim(),
+    email:     (fd.get('email') || '').trim(),
+    company:   (fd.get('company') || '').trim(),
+    interests: fd.getAll('interests'),
+    brands:    ['Prompt Engineering Conference'],   // PEC: single brand, no conference picker
+    regions:   [],   // PEC: no region picker
+    budget:    fd.get('budget') || '',
+    consent:   fd.get('consent') === 'yes',
+    website:   fd.get('website') || '',
+    brand:     LEAD_BRAND,
+    page:      location.href
+  };
+}
+function leadInterestPhrase(d) {
+  var map = { Sponsor: 'Sponsoring', Host: 'Hosting', Partner: 'Partnering' };
+  var parts = d.interests.map(function(i) { return map[i] || i; });
+  return parts.length ? parts.join(' and ') : 'Sponsoring';
+}
+function leadMailto(d) {
+  var subject = (d.company || 'Sponsorship inquiry') + (d.brands.length ? ' <> ' + d.brands.join(', ') : '');
+  var body = 'Hi Mark,\n\n' + d.name + ' from ' + d.company + ' would like to learn more about ' + leadInterestPhrase(d) + ':\n\n' +
+             '- Name: ' + d.name + '\n- Email: ' + d.email + '\n- Company: ' + d.company + '\n' +
+             '- Conferences: ' + d.brands.join(', ') + '\n- Budget: ' + d.budget + '\n\nThanks!';
+  return LEAD_MAILTO + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+}
+function leadValidate(form, d) {
+  var firstBad = null;
+  ['name', 'email', 'company'].forEach(function(k) {
+    var el = form.elements[k];
+    var bad = !d[k] || (k === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d[k]));
+    el.classList.toggle('is-invalid', bad);
+    if (bad && !firstBad) firstBad = el;
+  });
+  ['interests', 'budget', 'consent'].forEach(function(k) {
+    var group = form.querySelector('.lead-group[data-group="' + k + '"]');
+    var bad = Array.isArray(d[k]) ? d[k].length === 0 : !d[k];
+    group.classList.toggle('is-invalid', bad);
+    if (bad && !firstBad) firstBad = group.querySelector('input');
+  });
+  if (firstBad) firstBad.focus({ preventScroll: true });   // mark + focus, but never scroll the page
+  leadFit();
+  return !firstBad;
+}
+function leadShowError(msg, d) {
+  var err = document.getElementById('lead-error');
+  err.innerHTML = msg + ' <a href="' + leadMailto(d) + '">Email us directly</a> instead.';
+  err.hidden = false;
+  leadFit();
+}
+// "No budget" = no sponsorship: untick + switch off the Sponsor chip, back on for any real budget
+function leadBudgetGate(form) {
+  var b = form.querySelector('input[name="budget"]:checked');
+  var none = !!b && b.value === 'No budget';
+  var sp = form.querySelector('input[name="interests"][value="Sponsor"]');
+  if (!sp) return;
+  if (none) sp.checked = false;
+  sp.disabled = none;
+  var chip = sp.closest('.lead-chip');
+  chip.classList.toggle('is-off', none);
+  if (none) chip.setAttribute('data-hint', 'no budget = no sponsorship'); else chip.removeAttribute('data-hint');
+}
+// Clear a group's "pick at least one" marker as soon as something is picked
+document.getElementById('lead-form').addEventListener('change', function(ev) {
+  var group = ev.target.closest('.lead-group');
+  if (group) group.classList.remove('is-invalid');
+  if (ev.target.classList) ev.target.classList.remove('is-invalid');
+  if (ev.target.name === 'budget') leadBudgetGate(this);
+  leadFit();
+});
+document.getElementById('lead-form').addEventListener('submit', function(ev) {
+  ev.preventDefault();
+  var form = this, d = leadCollect(form);
+  var err = document.getElementById('lead-error'); err.hidden = true;
+  if (!leadValidate(form, d)) return;
+  if (!LEAD_FORM_URL) { location.href = leadMailto(d); return; }   // endpoint not configured yet
+  var btn = document.getElementById('lead-submit');
+  btn.disabled = true; btn.textContent = 'Sending...';
+  var ctrl = ('AbortController' in window) ? new AbortController() : null;
+  var timer = ctrl ? setTimeout(function() { ctrl.abort(); }, 12000) : null;
+  fetch(LEAD_FORM_URL, { method: 'POST', body: JSON.stringify(d), signal: ctrl ? ctrl.signal : undefined })
+    .then(function(r) { return r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status)); })
+    .then(function(res) {
+      if (!res || !res.ok) throw new Error((res && res.error) || 'rejected');
+      var first = d.name.split(/\s+/)[0].replace(/[<>&"]/g, '');
+      var done = document.getElementById('lead-done');
+      done.innerHTML = "<strong>Thanks " + first + "!</strong> Check your inbox and spam, we'll be in touch soon.";
+      form.hidden = true; done.hidden = false;
+      if (typeof gtag === 'function') gtag('event', 'lead_form_submit', { brand: LEAD_BRAND });
+      leadFit();
+    })
+    .catch(function() {
+      btn.disabled = false; btn.textContent = 'Send';
+      leadShowError("Hmm, that didn't go through.", d);
+    })
+    .then(function() { if (timer) clearTimeout(timer); });
+});
+</script></div>
+  </div><!--//container-->
+</section><!--//sponsors-section-->
+
+
+
+
+
+
+
+<footer class="footer py-5 theme-bg-primary">
+    <div class="container text-center">
+
+        <ul class="social-list list-inline mb-4">
+            <li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+            <li class="list-inline-item me-3"><a href="mailto:hello@promptengineering.rocks"><i class="fas fa-envelope fa-fw"></i></a></li>
+            <li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+        </ul>
+        
+        <style>.footer-family { color: rgba(255,255,255,.85); font-size: .85rem; } .footer-family a { color: #fff; font-weight: 700; text-decoration: none; }
+          .footer-family a:hover, .footer-family a:focus { color: #FFEFC7; opacity: 1; text-decoration: none; }</style>
+        
+        <p class="footer-family mb-2">Our other brands: <a href="https://llmday.com/">LLMday</a>, <a href="https://www.conf42.com/">Conf42</a></p>
+        <p class="footer-family mb-4"><a href="/assets/tnc.pdf" target="_blank">Terms &amp; conditions</a> &middot; <a href="/assets/privacy.pdf" target="_blank">Privacy Policy</a> &middot; <a href="/llms.txt">llms.txt</a></p>
+
+    </div><!--//container-->
+</footer>
+
+
+<!-- Javascript -->
+<script defer src="/assets/plugins/bootstrap/js/bootstrap.bundle.min.js?v=d722fa9982"></script>
+<script defer src="/assets/plugins/smoothscroll.min.js?v=5d08587d4d"></script>
+<script defer src="/assets/plugins/gumshoe/gumshoe.polyfills.min.js?v=c16ae2d7c9"></script>
+<script defer src="/assets/js/main.js?v=66c966f305"></script>
+
+<script>
+/* Speaker shards lean up to 1 degree towards the cursor - desktop mouse only, off for reduced motion */
+(function shardTilt() {
+  if (!matchMedia('(hover: hover) and (pointer: fine)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var SEL = '.spk-glass .card:not(.talk-speaker):not(.talk-content)', MAX = 1;   /* talk pages hold still: easier to read (Marek 2026-10-31) */
+  var active = null, st = null, raf = 0;
+  function frame() {
+    raf = 0;
+    if (!st) return;
+    st.rx += (st.tx - st.rx) * .14; st.ry += (st.ty - st.ry) * .14;
+    st.card.style.transform = 'perspective(900px) rotateX(' + st.rx.toFixed(3) + 'deg) rotateY(' + st.ry.toFixed(3) + 'deg)';
+    if (Math.abs(st.tx - st.rx) + Math.abs(st.ty - st.ry) > .005) raf = requestAnimationFrame(frame);
+    else if (!st.on) { st.card.style.transform = ''; st = null; }
+  }
+  function kick() { if (!raf) raf = requestAnimationFrame(frame); }
+  function release() { if (st) { st.on = false; st.tx = st.ty = 0; kick(); } active = null; }
+  document.addEventListener('pointermove', function (e) {
+    if (e.pointerType !== 'mouse') return;
+    var card = e.target.closest ? e.target.closest(SEL) : null;
+    if (card !== active) {
+      release();
+      active = card;
+      if (card) st = { card: card, rx: 0, ry: 0, tx: 0, ty: 0, on: true };
+    }
+    if (!st || !active) return;
+    var r = active.getBoundingClientRect();
+    var m = Math.min(3, MAX * Math.max(1, 600 / r.width));   /* narrow cards lean further, so every card reads like a 1 degree event card */
+    st.tx = -((e.clientY - r.top) / r.height - .5) * m * 2;
+    st.ty = ((e.clientX - r.left) / r.width - .5) * m * 2;
+    kick();
+  }, { passive: true });
+  document.documentElement.addEventListener('pointerleave', release);
+})();
+</script>
+
+<script>/* rewrite_assets.py: reload when a newer copy of this page is out */(function(){var m=document.querySelector('meta[name="build"]');if(!m||!window.fetch)return;var mine=m.getAttribute('content'),busy=0,bar=null,seg=location.pathname.split('/')[1]||'',base=/^20\d\d-/.test(seg)?'/'+seg+'/':'/',key='';try{key=decodeURIComponent(location.pathname.slice(base.length))}catch(e){return}function live(j){var p=j&&j.pages;if(!p)return null;return p[key]||p[key+'index.html']||p[key+'.html']||p[key+'/index.html']||null}function engaged(){var a=document.activeElement;if(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))return true;var f=document.querySelectorAll('input,textarea');for(var i=0;i<f.length;i++){var e=f[i];if(/^(checkbox|radio)$/.test(e.type)?e.checked!==e.defaultChecked:(e.type!=='hidden'&&e.value!==e.defaultValue))return true}return !!document.querySelector('.modal.show')}function offer(){if(bar||!document.body)return;bar=document.createElement('div');bar.setAttribute('role','status');bar.style.cssText='position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:2000;display:flex;gap:12px;align-items:center;max-width:calc(100% - 32px);background:#111;color:#fff;padding:10px 12px 10px 18px;border-radius:999px;font:600 14px/1.3 Montserrat,sans-serif;box-shadow:0 4px 18px rgba(0,0,0,.3)';var t=document.createElement('span');t.textContent='This page was just updated (schedule, speakers or sponsors)';bar.appendChild(t);var b=document.createElement('button');b.type='button';b.textContent='Refresh';b.style.cssText='border:0;border-radius:999px;padding:6px 14px;font:inherit;cursor:pointer;background:#fff;color:#111';b.onclick=function(){location.reload()};bar.appendChild(b);document.body.appendChild(bar)}function check(auto){if(busy||document.visibilityState==='hidden')return;busy=1;fetch(base+'build.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(j){busy=0;var now=live(j);if(!now||now===mine)return;var again=false,k='fresh-reload:'+location.pathname;try{again=sessionStorage.getItem(k)===now;sessionStorage.setItem(k,now)}catch(e){}if(auto&&!again&&!engaged())location.reload();else offer()})['catch'](function(){busy=0})}check(true);document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')check(true)});addEventListener('pageshow',function(e){if(e.persisted)check(true)});setInterval(function(){check(false)},300000)})()</script>
+</body>
+</html>

@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Prompt Engineering Conference - Online, October 16, 2023</title>
+	<link rel="canonical" href="https://promptengineering.rocks/2023-online/Rohan_Singh_Rajput_Capital_One_Prompt_Based_Recommendation_Systems_A_New_Era_of_Personalized_Experie">
+	<!-- link previews: _build/og_images.py -->
+	<meta property="og:title" content="Prompt Engineering Conference - Online - October 16, 2023">
+	<meta property="og:description" content="The world&#x27;s first conference about prompt engineering. Probably the most exciting prompt engineering conference in Online!">
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://promptengineering.rocks/2023-online/Rohan_Singh_Rajput_Capital_One_Prompt_Based_Recommendation_Systems_A_New_Era_of_Personalized_Experie">
+	<meta property="og:site_name" content="Prompt Engineering Conference">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:image" content="https://promptengineering.rocks/og/aff95993d566682a.jpg">
+	<meta property="og:image:secure_url" content="https://promptengineering.rocks/og/aff95993d566682a.jpg">
+	<meta property="og:image:type" content="image/jpeg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="600">
+	<meta property="og:image:alt" content="Prompt Engineering Conference - Online - October 16, 2023">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:site" content="@PromptEngConf">
+	<meta name="twitter:creator" content="@PromptEngConf">
+	<meta name="twitter:title" content="Prompt Engineering Conference - Online - October 16, 2023">
+	<meta name="twitter:description" content="The world&#x27;s first conference about prompt engineering. Probably the most exciting prompt engineering conference in Online!">
+	<meta name="twitter:image" content="https://promptengineering.rocks/og/aff95993d566682a.jpg">
+	<meta name="twitter:image:alt" content="Prompt Engineering Conference - Online - October 16, 2023">
+
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Prompt Engineering Conference conference">
+
+	<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+	<link rel="manifest" href="./assets/site.webmanifest">
+
+	<!-- Google Font -->
+	<link href="https://fonts.googleapis.com/css?family=Montserrat:600,700,800|Roboto:300,400,700&display=swap" rel="stylesheet">
+
+	<!-- FontAwesome JS-->
+	<script defer src="/assets/fontawesome/js/all.min.js"></script>
+
+	<!-- Theme CSS -->
+	<link id="theme-style" rel="stylesheet" href="assets/css/theme.css">
+
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Monoton&display=swap" rel="stylesheet">
+
+
+
+<!-- Twitter conversion tracking base code -->
+<script>
+	!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+	},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+	a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+	twq('config','');
+	</script>
+	<!-- End Twitter conversion tracking base code -->
+	
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TJD11HYWN5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-TJD11HYWN5');
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id="></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', '');
+</script>
+
+<style>
+	.tinted {
+		box-shadow: 0 3000px rgba(30, 30, 90, 0.7) inset;
+	}
+	.retro {
+		font-family: 'Monoton', sans-serif;
+	}
+	.logo {
+		color: white;
+		font-weight: 400;
+	}
+	.logo img {
+		max-width: 400px;
+		height: auto;
+	}
+	.theme-bg-primary {
+		background: #6b40d8;
+	}
+	.hero-block .social-list li, footer .social-list li {
+		font-size: 1.75rem;
+	}
+	.hero-block .social-list li a, footer .social-list li a {
+		color: white;
+		text-decoration: none;
+	}
+	.hero-block .social-list li a:hover, footer .social-list li a:hover {
+		color: white;
+		text-decoration: none;
+	}
+	html {
+		scroll-behavior: smooth;
+	}
+	section[id] {
+		scroll-margin-top: 70px;
+	}
+	#home {
+		scroll-margin-top: 70px;
+	}
+	.hero-cta a, .hero-cta a:hover { text-decoration: none; }
+	:root {
+		--brand: #6b40d8;
+		--brand-light: color-mix(in srgb, #6b40d8 70%, white);
+		--brand-lighter: color-mix(in srgb, #6b40d8 45%, white);
+		--brand-lightest: color-mix(in srgb, #6b40d8 15%, white);
+		--brand-pale: color-mix(in srgb, #6b40d8 10%, white);
+		--brand-dark: color-mix(in srgb, #6b40d8 100%, black 20%);
+		--brand-darker: color-mix(in srgb, #6b40d8 100%, black 35%);
+	}
+</style>
+
+
+<body>
+	<header id="header" class="header fixed-top">
+		<div class="branding">
+			<div class="container-fluid">
+				<nav class="main-nav navbar navbar-expand-lg">
+					<div class="site-logo"><a href="index.html">
+                        <!-- <img class="logo-icon" src="assets/images/logo-white.svg" alt="logo"></a> -->
+                    </div>
+
+					
+
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+
+					<div id="navigation" class="navbar-collapse collapse  justify-content-lg-end me-lg-3">
+						
+						<ul class="nav navbar-nav">
+
+							<li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+							
+							<li class="nav-item"><a class="nav-link" href="index.html#schedule">Schedule</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#speakers">Speakers</a></li>
+							
+							<li class="nav-item"><a class="nav-link" href="index.html#playlist">Playlist</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#sponsors">Sponsors</a></li>
+						</ul><!--//nav-->
+						
+					</div><!--//navabr-collapse-->
+
+				</nav><!--//main-nav-->
+
+			</div><!--//container-->
+		</div><!--//branding-->
+	</header><!--//header-->
+
+	
+	<div id="home" class="hero-block">
+		<div id="hero-carousel" class="hero-carousel carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+			<div class="carousel-inner">
+				
+				<div class="carousel-item tinted active" style="background:url('../photos/pec-1.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-2.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-3.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-4.jpg') no-repeat center; background-size: cover;"></div>
+				
+			</div>
+
+		</div>
+		<div class="container">
+			<div class="hero-text-block text-center" style="max-width: 100%;">
+				<h1 class="logo"><img src="assets/images/logo-token.png" alt="Prompt Engineering Conference" style="max-width: 100%; height: auto;"></h1>
+				
+				<h2 class="text-white">Learn how to interact with the most advanced AI on our planet</h2>
+				<h3 class="text-white"><i class="far fa-calendar-alt me-2"></i>October 16, 2023 <i class="fas fa-map-marker-alt mx-2"></i>Online</h3>
+				<div class="hero-cta mt-5">
+					
+					<a class="btn btn-secondary btn-lg" href="https://www.youtube.com/playlist?list=PLQEYbmzcCfpe-3GLDTtwvfF6MpjLVVFZ1" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="white" style="vertical-align:middle;margin-right:6px"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1C4.5 20.5 12 20.5 12 20.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>Playlist</a>
+					
+					
+			    </div>
+					<ul class="social-list list-inline mt-4">
+						<li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+						<li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+					</ul>
+				
+			</div><!--//hero-text-block-->
+		</div><!--//container-->
+
+	</div><!--//hero-block-->
+	
+
+	<div class="stats-block theme-bg-primary text-white py-4 text-center">
+		<div class="container">
+			<div class="row">
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">1</div>
+						<div class="unit">Day</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">30+</div>
+						<div class="unit">Speakers</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">2</div>
+						<div class="unit">Tracks</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">250+</div>
+						<div class="unit">Attendees</div>
+					</div><!--//item-->
+				</div><!--//col-->
+			</div>
+		</div><!--//container-->
+	</div><!--//stats-block-->
+
+
+<!-- CONTENT -->
+
+
+<style>
+  .talk-content .desc p,
+  .talk-content .desc li {
+    text-align: justify;
+    line-height: 1.75;
+    color: #444;
+    font-size: 0.95rem;
+  }
+  .talk-content .desc {
+    padding-bottom: 0.25rem;
+  }
+  /* Phones: speaker card and abstract stack full width; justified text leaves rivers in a narrow column */
+  @media (max-width: 767.98px) {
+    .talk-content .desc p,
+    .talk-content .desc li { text-align: left; }
+    .talk-speaker .card-img-top { max-width: 320px; margin: 0 auto; }
+  }
+</style>
+
+<section id="speakers-section" class="speakers-section section">
+  <div class="container">
+    <h1 class="section-heading text-center mb-3">Prompt Based Recommendation Systems: A New Era of Personalized Experiences</h1>
+    <div class="row">
+
+      <div class="col-12 col-md-4 col-lg-3 mb-4" style="align-self:start;">
+        <div class="card rounded-0 talk-speaker">
+          <img src="../speakers/Rohan Singh Rajput.png" class="card-img-top rounded-0" alt="">
+          <div class="card-body">
+            <h5 class="card-title mb-2">Rohan Singh Rajput</h5>
+            <div class="card-text mb-3">
+              <div class="meta">Capital One</div>
+            </div><!--//card-text-->
+          </div><!--//card-->
+          <div class="card-footer text-muted">
+            <ul class="social-list list-inline mb-0">
+              
+              <li class="list-inline-item"><a  href="https://www.linkedin.com/in/rohan3/"><i class="fab fa-linkedin-in fa-fw"></i></a></li>
+              
+              
+            </ul><!--//social-list-->
+          </div>
+        </div><!--//card-->
+      </div><!--//col-->
+
+      <div class="col-12 col-md-8 col-lg-9 mb-4">
+        <div class="card rounded-0 talk-content">
+          <div class="card-body">
+
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Abstract</h5>
+                <p><p>In the evolving digital landscape, recommendation systems are a critical component in driving customer engagement and satisfaction. With the advent of large language models (LLMs) like GPT-4, a new vista of possibilities has opened up, extending the capabilities of these systems. This session will delve into the intriguing confluence of LLMs and recommendation systems, revealing the future of personalized experiences.</p>
+<p>The session will kick off with an introduction to LLMs, followed by an examination of their synergy with recommendation systems. We'll explore the advantages LLMs bring, such as superior context understanding, predictive accuracy, and rich, nuanced personalization. We'll also discuss the challenges, such as potential biases and resource requirements.</p>
+<p>A highlight will be case studies, showcasing real-world applications of LLMs in recommendation systems and illustrating how businesses are leveraging this technology to revolutionize their customer engagement strategies.</p></p>
+              </div>
+              <div class="desc p-2 p-lg-3">
+                <p></p>
+              </div>
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Bio</h5>
+                <p><p>Rohan Singh Rajput is a Senior Lead Machine Learning Engineer at Capital One, specializing in scalable ML systems, recommendation engines, and LLM-based platforms. He has over 7 years of experience building AI-driven products across multiple industries.</p></p>
+              </div>
+
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Video</h5>
+                <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
+                  <iframe src="https://www.youtube.com/embed/LQ8Lo5nD7eY" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+              </div>
+              
+
+          
+<details class="tx-fold" style="margin:.25rem .75rem .5rem;font-size:.75rem;color:#8a919c;"><summary style="cursor:pointer;opacity:.75;">Transcript</summary><div lang="en" style="max-height:20rem;overflow:auto;margin-top:.5rem;font-size:.85rem;line-height:1.55;"><p style="margin:0 0 .6em;"><a href="https://youtu.be/LQ8Lo5nD7eY?t=8" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">0:08</a> hello everyone my name is Rohan rajput I'm a senior data scientist at headspace today we will be talking about prom based recommendation system a new era of personalized experience so in today's agenda we'll first talk about like what is llm based recommendation system we'll go over some basic Foundation where we'll discuss about what what is recommendation system and uh how we can use like prompt engineering to upgrade our next generation of recommendation system these recommendation systems comes up with their own shortcoming so we'll be discussing about importance of fairness and bias in recommendations system especially llm based recommendation system and uh we'll try to uh address some of this shortcoming with some of the proposed Solutions and uh we'll conclude this presentation with ongoing effs and future Direction so let's start so what is llm based recommendation system so before talking about llm based recommendation system first as you all are in prompt engineering uh conference you all know that what is llm system the Ln system are machine that are trained on wor</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LQ8Lo5nD7eY?t=102" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">1:42</a> amount of Text data and and they are pretty good at predicting next words in a sequence these are the common examples of llm systems chart GPD Google bard and recently Facebook Lama now let's dwell into what is recommendation system a recommendation system is a subass of information filtering system that means they help us to process information using historical user and item data and it helps in user decision making so for example whenever you open Amazon website you see recommended product for you these recommended product comes from various uh uh analysis of historical data done by Machine learning systems that actually gives you a recommended products similarly we see Netflix which is an online streaming service produces these uh various uh what we call uh horizontal shelves that actually help us to recommend various content on the screen same goes for the news article uh it's a personalized cated new news for us provided by Google using lots of uh user item interaction data what is prom based recommendation system</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LQ8Lo5nD7eY?t=197" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">3:17</a> so so as we have already know that what is a llm system and what is a recommendation system so there is a new field emerging today it's called llm based recommendation system and uh because uh V amount of recommendation systems work on some sort of sequential data so for example there is whenever you watch a movie on Netflix there is some kind of uh temporal order you you follow when you watch a movie right you you on Monday you watch something on Tuesday you watch something and similarly for the week you create like an in uh you know uh your own personalized timeline right it when we use collaborative filtering we can utilize others users data to curate a personalized timeline for you now when we deal with this kind of sequential data we can actually use the sequential data to generate next similarly like a llm model model where we uh predict the next uh word in the sequence similarly here using your historical U item interaction we can actually predict what you will be watching next so uh we can divide this uh llm based recommendation system into two tasks like first is the prediction task and another one is the generation task</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LQ8Lo5nD7eY?t=291" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">4:51</a> in the prediction task right so we can see here that we can train a model which can be like uh one of uh the like model that can help us to predict next topk predictions for you so if you see this uh top left corner like this example based on the movie history please recommend five candidates of the movie that user might be interested right so our system can actually generate like five candidate for us similarly we can do a rating prediction me that this is the historical rating given by this user to these movies can you suggest me for this new particular movie what could be like you know rating from 1 to 10 points and it can like you know suggest a rating for us now these are like prediction tasks similarly we can also do generation tasks generation task are useful where we want to like you know interact user or uh for example in a conversational recommendation system where a user is asking to ass system that because I recently watch this m movie intercell please recommend something to me and based on like user data uh this conversational system actually generate like some recommendations for this particular user or can ask like more clarifying questions to this user to to recommend some movie to them similarly we can also incorporate explanation to recommendation system</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LQ8Lo5nD7eY?t=385" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">6:25</a> that uh uh so this new new we got father two is recommended for a user who has recently watched this thinging so we can actually ask that why this new movie was recommended to this particular user and the L llm system can provide us you know the explanation of why this what type of data has been used and why this movie was recommended to user so there is some kind of explainability we can incorporate in our recommendations and all of these things if you see like they are using like some kind of prompt to generate recommendations now there is a uh one research done by University of rter where uh they proposed this P5 uh model this P5 model is very similar to the T5 model in Transformers uh the the difference is that here we are talking about prom based recommendation system so here this is like an example of multi task recommendation system where it can use like this sequential to sequence to sequence framework to generate multiple types of recommendation so let's let's see here on the top you see that if you want to do like a sequential recommendation like we can actually give like a sequence of user ID or Item ID to recommendation system and</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LQ8Lo5nD7eY?t=481" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">8:01</a> ask it like what is the next uh ID predict for the user like similarly we can do rating prediction explanation generation review summarization direct recommendation right or zero sort generalization here what we want to do that like we have uh some information metadata available for this particular user and using this metadata and this prompt can we inject this prompt to uh uh generate some recommendation this is like one of the framework is proposed by uh University of rotters uh similarly there are like some problems uh we found in like this kind of prompting so so no system is uh you know perfect solu no solution is a perfect solution and there are like some some problems we have to solve before these uh systems can become reality right uh one of the thing we have seen that uh there are two types of uh prompting we can do right so there is a so there is a one one method is is called like a pointwise uh prompting and another with like a list like so there is a pointwise approach and listwise approach and what do you mean by pointwise and listwise approach in the pointwise approach right you can actually pass a passage you can give a query and ask like a binary solution from from from the Ln system so you want</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LQ8Lo5nD7eY?t=575" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">9:35</a> like a single definite answer that in the form of let let's say Boolean yes and no from this llm system so another one we can do is uh the listwise approach right in the listwise approach we actually uh give like a a certain uh options to you to llm system and ask it to rank so let's say in the first example we we give like you know entire user history or like some sort of user history generated by some kind of prompt system and we ask a query that using this particular metadata will you recommend this movie to this user or not and the system will say yes or no but the next one you can give like okay I have like this five option for this user and out of these five option what particular movie like uh give me the ranking on which like uh you would you would want to recommend this user this particular movie right and the llm system can generate this uh this twice uh you know the ranking for us that help us to uh recommend to our user right uh there are some problems in this approach obviously uh in the in the point wise in the pointwise approach like we have like the calibration problem and in the second in the second like this is like the experimentation output right so uh what is the output generated like what is the output uh</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LQ8Lo5nD7eY?t=670" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">11:10</a> observed by uh these researchers in this particular paper that there are like uh in the listwise approach there are like lots of uh inconsistency or like a uh there are other phenomena observed in this listwise approach so one of like uh sometime the llm only output the partial list that means like it sometime omits uh certain elements from the list when it was uh generating the output uh it refused to perform like uh it's refused to give like any kind of ranking in some cases there's like lots of repetition like and also inconsistency sometime like the same prompt they were giving U some ranking but if you change little bit of information it completely changed the uh ranking of the list even though there was not substantial changes in the metadata right so there are still like lots of uh uh uh hurdles we have to solve before like U using this system in the real world solution so these are like all the research problems open research problems we have and these are like I would fairly say like these are like technical problems for now right to build this system the some more uh important problems that we will be seeing that can happen like in this llm based system so one of the important aspect in LM based system is uh fairness and bias so when</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LQ8Lo5nD7eY?t=766" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">12:46</a> uh when we incorporate these systems like llm system itself have like because they are trained on like V amount ofch X data and historically there will like some some of the bias and bias and framness problem was uh available in those data set that actually sometime reflects in the output of this llm system and these llm is if the output of this llm system contains these kind of biases that can amplify it in recommendation system also because this is another like blackbox machine Learning System we are adding to it so some of the important domains where we should address these problems are like education criminology finance and Healthcare so take example of Finance right uh there is like a there is a some kind of bias can uh in C can be incorporated like uh in llm based uh recommendation system in finance that reject someone's like you know mortgage application and if someone asks for explanation it gives like you know biased like View of someone's like race or someone's like you know ethnicity or some kind of like social factors so we have to be very careful when using this system in this crucial application so we uh we make sure that we are not unfairly treated some segment of the group right there are like several Dimension has</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LQ8Lo5nD7eY?t=860" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">14:20</a> been studied in this fairness of chart GPT paper where statistical parity equal opportunity equal odds overall accur accuracy equality and counterfactual fairness these are the several dimension of fairness uh uh were studied in this particular paper I think the overall conclusion of the paper was uh the chat GPD has comparatively better score than like you know traditional models like uh regression model or natural like a multi-layer perceptor model but it's still having some of the issues that should be solved before we use it uh these systems on a very large scale now uh continuing continuing this this this problem uh there is another important uh the big problem uh is is is is right now persist in LM system is called hallucination so in the hallucination it actually sometimes you know provide us like you know false or mid leading uh information so one of the example we can take take that like uh when uh you actually recommend some kind of product uh to user and you want your like llm system to automatically write a product description right and it can sometime like you know write like a false description uh that is misleading to User it's so suppose like it's some somehow figure out that like you know if uh certain phones that are like pretty high sailing right now and they contains</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LQ8Lo5nD7eY?t=958" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">15:58</a> a certain type of text description that makes its sales more likely to sell that actually copy that it can copy those like you know uh description attributes and try to change like you know existing uh description and try to Market some of the feature which is not available in the in the in the product itself right or like overselling um some kind of like you know false Marketing in in in in the description of the product so we have to be make sure that like uh these type of problem should be you know properly addressed another thing we see in the conversational like AI is that like it sometime it can sometime like solution suggest like un realistic solution so for example uh if someone is like you know on a like weight loss journey and uh U the person is using our like llm based recommendation system and the LM based recommendation system start suggesting some kind of unrealistic diet plan right you know stay hungry for like next 12 hours and you know cut down your you know most of the meals for the day and like that can lead to like certain kind of nutrition deficiency or like uh uh it can also cause several other medical problems so we should be uh we should be wetting those uh outputs properly uh we should make sure that our model are not like you know fabricating information or forging some kind of</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LQ8Lo5nD7eY?t=1051" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">17:31</a> ideas right that are not realistic or sometime not like you know appropriate for users okay so what can we do right what can we do these are the all the problems we have discussed and what can we do about these problems right so few of the things we can do uh one of the thing uh we can do is like uh incorporate some some kind of like data and algorithmic solution and the the data pre-processing we can do like some kind of bias identification or like some kind of augmentation to remove like some of the biases uh we can also make sure that if there is some kind of uh sensitive attribute present in our data set we make sure that we we properly either remove it or handle it like you know carefully so one of the example we see that in recommendation system when we use data of like you know movie l data or Insurance data we see that these are like very sensitive attributes the distribution of the sensitive attributes in those data set uh when we can see that like in the movie lens data set we have like gender age and occupational data set available and obviously like uh we have another set of data here in the insurance uh data set where there the marital status occupation gender all these things are available and sometime these actually attributes make more impact than decision making of the system so we have to make sure that we</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LQ8Lo5nD7eY?t=1146" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">19:06</a> are uh properly uh analyzing those impact of those attributes uh one of the solution we can do is like just use like tree based model to understand that how much like impact this particular attribute is making but again like this problem is getting very challenging when we use like this complex llm based system where we don't have access to this information uh that uh clearly there's a very lots of abstract layer that actually goes into decision making and sometime it's very difficult to understand why system uh suggested this particular solution and what are the factors are impacting it uh second is algorithmic fairness so we can put like some kind of fairness constraint and multiobjective optimization so for example like you know you when you have a recommendation system you don't just like uh try to increase like uh engagement or click through rate from that recommendation system try to have like more multi multiobjective here so in the multiobjective optimization you put like some more objective to optimize for example having like low better long-term value or like increase acccent of user and all those things uh we should have like some kind of fairness Audits and feedback loops to make sure these are like very uh prominent in recommendation system especially the feedback look because you are influencing your user with some kind of decision making and that decision making is actually</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LQ8Lo5nD7eY?t=1239" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">20:39</a> uh changing the behavior of user right and start like you know putting user in some kind of filter bubbles where user is like you know feed you know getting feedback of on of this of their own action right um obviously like explainability and uh transparent algorithm and user control is very important that we should have like some kind of control to like you know mitigate those biases in the database uh uh diversity and compliance are very important here diversity means like sometime we we want to make sure that like a sometime it h it might happen that our user satisfaction sometime get impacted if we increase diversity of the content but we me we make sure that we provide equal chances to all the segment of user so in the music music app right so if we have like certain you know new artists those are not very famous but we want to give them more chances like you know to uh get uh not uh uh getting stuck by our recommendation system by popularity bias like just showing popular recommendation to everyone won't work we have to sometime like you know increase the diversity of the content and it could be like very societal diversity or like within the content diversity we should follow all the Regulatory Compliance especially if we are heal care solution like obviously we should follow like all the AP compliance and different type of reg regul uh regulations around</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LQ8Lo5nD7eY?t=1334" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">22:14</a> it so what are the ongoing efforts uh uh are in the field of llm Base recommendations and what are some of the future Direction uh obviously one one important thing we can do is like uh do like user education and monitoring so uh sometime it cannot be like you know U well received by our user that like if we try to increase diversity our user might complain that why I'm getting this kind of content because I don't follow this kind of or I don't align with this content we can educate users on like our fairness metrics so uh we can make sure that like you know all all all segment of population whether it's a gender wise or age wise they they they treat it fairly right we can Implement some kind of real-time fairness monitoring solution there are various metrices like uh uh let's say uh entropy or coverage or diversity right uh uh there are lot there are lots of metrics available that can be monitored real time to understand that how system is behaving for all set of users we can do like third party Audits and Community involvement so basically it can be like you know uh sometime it's very difficult for to to us to understand that if we are like making a fair system or not so having like an external audit can get us like some kind of unbiased evaluation and also uh opening up with a like a public feedback collecting like feedback from</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LQ8Lo5nD7eY?t=1427" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">23:47</a> user or do like user study or user survey to understand that are we you know making uh are we are we correctly measuring our fairness or not so uh in conclusion the fairness based llms are not just technical issue but it's like a very societal issue is it's uh it needs like a continuous effort from all the set of users and all the set set of like different other segments to make sure uh right from like you know from Engineers to like you know stakeholders to U senior leaders we have to make sure that everyone is contribute to make this system fair and responsible with that I would like to conclude my presentation uh thank you so much for attending this if you have any questions please reach out to me on LinkedIn and this is my LinkedIn profile and uh thank you so much uh hope you have a good rest of your day thank you</p></div></details>
+</div><!--//card-->
+          <div class="card-footer text-muted">
+          </div>
+        </div><!--//card-->
+      </div><!--//col--> 
+
+    </div><!--//row-->
+  <div class="text-center mt-4 mb-2">
+    <a class="btn btn-secondary btn-lg" href="./">Full lineup and tickets</a>
+  </div>
+  </div><!--//container-->
+
+</section><!--//speakers-section-->
+
+
+
+<section id="sponsors-section" class="sponsors-section section">
+  <div class="container">
+    <h3 class="section-heading text-center mb-3">Sponsors &amp; Partners</h3>
+    <div class="section-intro text-center single-col-max mx-auto mb-5">Want to become a sponsor? Get in touch!</div>
+    <div class="row logos justify-content-center">
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://arato.ai/" target="_blank"><img src="../sponsors/arato.png" style="--trim:33%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.comet.com/" target="_blank"><img src="../sponsors/comet.png" style="--trim:31%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.skool.com/ai-productivity-hub/about" target="_blank"><img src="../sponsors/aiproductivityhub.png" style="--trim:27%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.prompthub.us/" target="_blank"><img src="../sponsors/prompt-hub.png" style="--trim:39%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://packtpub.com/" target="_blank"><img src="../sponsors/packt.png" style="--trim:38%" alt=""></a></div>
+      
+    </div><!--//row-->
+    <div class="sponsors-cta text-center pt-5"><a class="btn-primary btn btn-lg" href="mailto:hello@promptengineering.rocks">Become A Sponsor</a></div>
+  </div><!--//container-->
+</section><!--//sponsors-section-->
+
+
+
+
+
+
+
+<footer class="footer py-5 theme-bg-primary">
+    <div class="container text-center">
+
+        <ul class="social-list list-inline mb-4">
+            <li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+            <li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+        </ul>
+
+    </div><!--//container-->
+</footer>
+
+
+<!-- Javascript -->
+<script src="/assets/plugins/popper.min.js"></script>
+<script src="/assets/plugins/bootstrap/js/bootstrap.bundle.js"></script>
+<script src="/assets/plugins/smoothscroll.min.js"></script>
+<script src="/assets/plugins/gumshoe/gumshoe.polyfills.min.js"></script>
+<script src="/assets/js/main.js"></script>
+
+</body>
+</html>

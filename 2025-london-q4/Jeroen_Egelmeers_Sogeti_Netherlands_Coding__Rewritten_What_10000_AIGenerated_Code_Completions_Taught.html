@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Jeroen Egelmeers: Coding, Rewritten: What 10.000+ AI-Generated Code Completions Taught Me About the Future of Software Development | Prompt Engineering Conference London 2025 Q4</title>
+	<link rel="canonical" href="https://promptengineering.rocks/2025-london-q4/Jeroen_Egelmeers_Sogeti_Netherlands_Coding__Rewritten_What_10000_AIGenerated_Code_Completions_Taught">
+	<!-- link previews: _build/og_images.py -->
+	<meta property="og:title" content="Jeroen Egelmeers: Coding, Rewritten: What 10.000+ AI-Generated Code Completions Taught Me About the Future of Software Development | Prompt Engineering Conference London">
+	<meta property="og:description" content="What if coding wasn&#x27;t just about writing code anymore? After a year-long deep dive into over 30 AI coding tools — including ChatGPT, Claude, Google Gemini, DeepSeek, Grok, GitHub Copilot, Cursor...">
+	<meta property="og:type" content="article">
+	<meta property="og:url" content="https://promptengineering.rocks/2025-london-q4/Jeroen_Egelmeers_Sogeti_Netherlands_Coding__Rewritten_What_10000_AIGenerated_Code_Completions_Taught">
+	<meta property="og:site_name" content="Prompt Engineering Conference">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:image" content="https://promptengineering.rocks/og/702c5708894deaa5.jpg">
+	<meta property="og:image:secure_url" content="https://promptengineering.rocks/og/702c5708894deaa5.jpg">
+	<meta property="og:image:type" content="image/jpeg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="675">
+	<meta property="og:image:alt" content="Jeroen Egelmeers: Coding, Rewritten: What 10.000+ AI-Generated Code Completions Taught Me About the Future of Software Development | Prompt Engineering Conference London">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:site" content="@PromptEngConf">
+	<meta name="twitter:creator" content="@PromptEngConf">
+	<meta name="twitter:title" content="Jeroen Egelmeers: Coding, Rewritten: What 10.000+ AI-Generated Code Completions Taught Me About the Future of Software Development | Prompt Engineering Conference London">
+	<meta name="twitter:description" content="What if coding wasn&#x27;t just about writing code anymore? After a year-long deep dive into over 30 AI coding tools — including ChatGPT, Claude, Google Gemini, DeepSeek, Grok, GitHub Copilot, Cursor...">
+	<meta name="twitter:image" content="https://promptengineering.rocks/og/702c5708894deaa5.jpg">
+	<meta name="twitter:image:alt" content="Jeroen Egelmeers: Coding, Rewritten: What 10.000+ AI-Generated Code Completions Taught Me About the Future of Software Development | Prompt Engineering Conference London">
+
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="What if coding wasn't just about writing code anymore? After a year-long deep dive into over 30 AI coding tools — including ChatGPT, Claude, Google Gemini, DeepSeek, Grok, GitHub Copilot, Cursor...">
+
+	<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=6c076a468c">
+	<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png?v=6cfbabe03d">
+	<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png?v=e531c130f6">
+	<link rel="manifest" href="./assets/site.webmanifest?v=7dcecc9c23">
+
+	<!-- Google Font -->
+	<link rel="stylesheet" href="/assets/css/fonts.css?v=ac4f21e544">
+
+	<!-- FontAwesome JS-->
+	<link rel="stylesheet" href="/assets/css/icons.css?v=25ca3d318d">
+
+	<!-- Theme CSS -->
+	<link id="theme-style" rel="stylesheet" href="/assets/css/theme.css?v=fe79d8a2eb">
+
+
+
+
+
+<script>/* analytics load after the page is shown (venue wifi) */function _later(f){addEventListener('load',function(){(window.requestIdleCallback||setTimeout)(f)})}</script>
+<!-- Twitter conversion tracking base code -->
+<script>
+	!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+	},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+	a=t.getElementsByTagName(n)[0],_later(function(){a.parentNode.insertBefore(u,a)}))}(window,document,'script');
+	twq('config','');
+	</script>
+	<!-- End Twitter conversion tracking base code -->
+	<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "VideoObject",
+ "name": "Coding, Rewritten: What 10.000+ AI-Generated Code Completions Taught Me About the Future of Software Development",
+ "description": "What if coding wasn't just about writing code anymore? After a year-long deep dive into over 30 AI coding tools — including ChatGPT, Claude, Google Gemini, DeepSeek, Grok, GitHub Copilot, Cursor, Windsurf, Claude Code, Lovable, V0, and many… more — I’ve learned how radically the developer experience is evolving. As a former full-stack (Java) engineer turned Prompt Engineering Advocate, I stepped away from the keyboard and let AI agents take the lead. But I also coded together with AI. With more than 5,000 AI-generated code completions only on Windsurf, I’ve seen what works, what doesn’t, and what’s coming next.In this talk, I’ll reveal what happens when AI agents don’t just complete your code — they challenge your logic, suggest UX improvements, plan, and autonomously refactor your functions. You’ll learn how responsibilities shift in agent-amplified workflows, how to manage memory and context windows, what Flush Coding is, what rule and planning files are, why our refactoring mindset makes it hard to adapt, agentic swarms and why not VibeCoding but AmpCoding might just be your next paradigm. We’ll walk through real examples, transforming a screenshot into a working application and debugging with agents that understand your enterprise codebase. You’ll leave with practical insights, clear takeaways, and a vision of how to stay in control — even when you’re not the one coding. You will receive a report out with community-driven insights. It’s still your name on the commit. Let’s make it count.",
+ "thumbnailUrl": [
+  "https://promptengineering.rocks/2025-london-q4/teasers/Jeroen%20Egelmeers.png",
+  "https://i.ytimg.com/vi/9nOlqqLybxw/hqdefault.jpg"
+ ],
+ "embedUrl": "https://www.youtube.com/embed/9nOlqqLybxw",
+ "url": "https://promptengineering.rocks/2025-london-q4/Jeroen_Egelmeers_Sogeti_Netherlands_Coding__Rewritten_What_10000_AIGenerated_Code_Completions_Taught.html",
+ "inLanguage": "en",
+ "publisher": {
+  "@type": "Organization",
+  "name": "Prompt Engineering Conference",
+  "url": "https://promptengineering.rocks/"
+ },
+ "uploadDate": "2025-11-20T09:00:00+01:00",
+ "recordedAt": {
+  "@type": "Event",
+  "@id": "https://promptengineering.rocks/2025-london-q4/#event",
+  "name": "Prompt Engineering Conference London 2025 Q4",
+  "url": "https://promptengineering.rocks/2025-london-q4/",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+   "@type": "Place",
+   "name": "Everyman Canary Wharf",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "London",
+    "streetAddress": "Crossrail Place, Canary Wharf, Level -2, E14 5AR, London, UK",
+    "addressCountry": "UK"
+   }
+  },
+  "startDate": "2025-10-16T09:00:00+01:00",
+  "endDate": "2025-10-16"
+ },
+ "author": [
+  {
+   "@type": "Person",
+   "name": "Jeroen Egelmeers",
+   "worksFor": {
+    "@type": "Organization",
+    "name": "Sogeti Netherlands"
+   },
+   "sameAs": "https://www.linkedin.com/in/jegelmeers/"
+  }
+ ],
+ "keywords": [
+  "Prompt Engineering Conference",
+  "Prompt Engineering Conference London 2025 Q4"
+ ],
+ "transcript": "Welcome everyone. Welcome to this session and I'm going to talk about coding rewritten. Why I've done a lot of research last year about all the coding tools that are now on the market and probably you are also in there as well. So you might know how challenging this was. But let me quickly introduce myself first. I'm a prompt engineering advocate within soi. What does that mean? I'm going to a lot of companies from us of our clients to help them on prompt engineering and adoption on generative AI public speaker. So of course that's why I have the opportunity to speak at those awesome events. And a few weeks ago we released this brand new book in a team app series and maybe you know it if you are a developer and I saw a lot of people raising their hands in one of the other sessions who actually was developing. This is all about development testing and the complete software development life cycle. I put an esrack in this session. If you find it, come to me and I will hand you over one of them because I did bring some of them. Where are we going to talk about? First of all, let's set ourselves on the same page so that we know where we're talking about what I've seen in the upcoming in the last years. I've also been a software developer for many years almost 10 years I've been in this as well. But what has been changed now I will talk about some AI tooling vibe coding we have all heard about it but we want to change this a little bit that's amp coding and I will dive into that as well and then of course the amplified developer experience and some use cases well I have them out I did forget to remove that from this slide but an hand out where you can read much more and you have to scan the QR code on the end because otherwise it will not be available anymore so make sure you do that if I forget to mention it first of all the evolution in software development where are we talking about who is here a software engineer can I see some hands ah a lot of people so then you're probably well known with this you have your IDE your development environment you are going through all those files searching through it editing and adding some new files verifying and running them because of course we want to test things right that was how it was before 2022 too. But next to this, I think I forgot one very important more thing. And I don't know if anyone knows where I'm going to talk about. No, let's take a look. And the sound I have to play from my computer. Too bad, but you will hopefully hear it. Yeah, of course. All those Stack Overflow tabs that were open and you were going to close as soon as your Maven build was done. I was a Java developer and React. So of course I was doing a lot with Java and then I was waiting for this build and as soon as it was done I literally had a button on my computer on my desk. If I started it this sound was playing and hope that I could finally click away all those stack overflow tabs. But that changed in 2022 and 2023 because there we got a lot of co-pilots and chpts etc that were helping us. And this didn't really change the way how we were working as software developers but a little bit because now we had the opportunity to chat with those models in our IDE or maybe just go to chat GPT ask the question there and then copy paste it like we used to in Stack Overflow but we didn't need all those steps anymore and this was great because it did actually help me a lot but still I was struggling a lot with this as well and I want to show you a video that I created in the beginning when Ch was just released to make a little bit of a joke about it maybe, but this was really how I felt about it back then. Yeah, professional sleeper sounds pretty chill to me. Maybe that would be a nice advice, but yeah, not really for me. I think I want to explore more about this. But yeah, you probably have experienced this as well. And then 2024, agents came out. And I'm pretty sure all of you have heard about agents or maybe have been playing around with it already if not today at the conference. But this changed the way that we were building software a lot. So now we are still searching through this IDE. But then we are creating a plan and I will get to that later. But this plan we are handing over to an agent and that agent is going to build it for us. Why is this interesting? While this agent is building for us, we can still navigate and do some edits etc throughout this work. So even though the agent is working on it, we can still do our own work as well. And you can see that with those dotted lines in this screen and then still it the agent is handing it back to us and we are going to review this output from this agent to make sure that we are the last one who is doing actually the work. So we are reviewing, running and testing it. And this was great, but I tried to keep up with all the tools that were released and I made a picture from that and it's still available now. It's more communitydriven, but this was way too hard to do. So even though I tried to keep up with all the tools that are on the market and rate them and give all information available on one page, it was completely out of question to keep track with this. So I build a website where people can rate this themselves and I'm doing this of course also to track this but I think two of those parts are very interesting. First of all you have the IDE integrated tools that are integrated as it says in your IDE and I'm going to dive into that. Why is it interesting? Because you can really work together in your environment with those tools. And then you have the AI engineering tools on the top and I would call them vibe coding tools. Here you are just dropping something to AI and it will completely build for you the website or whatever you're requesting. And why do I say VIP coding tools? This is a pretty new term I would say, but in terms of AI, very old already if we're talking about fe February 2025. But VIP coding is very simple. It is just making AI do the work for you without you being in control anymore. And if we're talking about coding, this is how the person who actually did bring this up also sees. You're accepting always all code that comes in. You don't review any divs because why should you? AI will fix it for you. Error messages, you just copy them and bring them to AI and AI will fix it for you. And the same for bugs, etc. If you run into bugs, AI will fix it. And we all know that's not always true. then we will find a way around to make sure that we still get the right result and if you have never tried this I'm quite sure everyone did in this room but still if you didn't definitely also for the people who are going to watch this on YouTube this is an example about how this works and I used lovable for this one who does know lovable who tried it 50% I think so I used lovable here I put a very easy prompt create a super fancy website about v coding make it animated and use the colors blue and purple and let's see how this turns out. [Music] >> Yeah. And while this sounds and looks like really cool and amazing, I'm working for a company that works with the top companies from the Netherlands, for example, in our region. And I can tell you that there are quite some use cases that are very interesting here. Think about a marketing team that can quickly spin up some front- end pages now or product owners who can speak developer as we would like to call it. But definitely if we are going further and we are going to use back end or maybe even API calls or authentication or you can think about it yourself then we are talking about something completely different and that is possible with those tools. So you can completely spin up complete applications and people are actually doing that and a very good example about that is this guy. He completely tracked his progress on X and then you might know that as Twitter as well, but he quit with it because he mentioned at a certain point, guys, I'm under attack. Why was this? He had his API keys open on his website so everyone couldn't use them. Someone copied them as first of course we're using this to use here his OpenAI keys and the most interesting thing about this is that he published them. I'm not technical so this is taking me longer than usual to figure out for now I will stop sharing what I do publicly on X that's where we are going to right so people are really using those tools without any coding experience and they are running into real issues and not only issues they are also going to blame those tools that's very interesting you are using a tool and you're going to blame that tool that doesn't work like you're expecting like here I'm never touching cursor again. This guy mentioned in the chat, \"Did you just delete my whole beep data from my database?\" And that is of course a bad thing for him. But Col in this case replied with, \"I sincerely apologize. Yes, I made a serious mistake.\" And that's maybe not even a funny part because I really like the last part. I don't even think that this user did read any further than those two lines. So that's why I'm mentioning it. I think that user is already, what did you do? How could you? I really like the I choose the nuclear option of resetting the database. And I can go on for this for hours. I'm not going to do that because I'm running out of time then quite quickly. But I want to show you one more thing because there is one more thing that is very interesting in this new space and that is rate limits. So a lot of companies are trying and experiencing now with those tools, but their developers or I would say their VIP coders are actually hitting the rate limits quite quickly. And imagine that is going to be a thing in enterprise environments or just the companies that you work for, then this might happen quite soon. >> Where are you going? It's 100 p.m. >> Oh, I hit my rate limit on chat GPT. It's nothing I could do now. >> Maybe you could try actually coding doing your job. >> You played too much. I'll see you tomorrow. >> And I hope this was you could all hear it, but he was hitting his rate limit and then of course walking out the room because why should he stay there if he couldn't do his work anymore? So that's a very interesting thing if this would happen. And I I already see this happening, right? I already have been at companies where people said, \"Ah, yeah, I have to wait because I hit my rate limit.\" And I was like, \"That's going to be an interesting approach of working.\" I think there are a lot of interesting use cases here definitely to spin up some quick MVPs etc. But in enterprise environments we really need something different and that's where we have been thinking about for a very long time. So meanwhile there are definitely some other names for it now but they come all to the same thing and we call it amp coding also amplified coding. So you have a user and an agent or agents and I'm going to talk about agentics swarms quickly as well that really work together to come to a solution. So what you can see here is that I'm for example asking requesting something to an agent. This agent is creating this agent is creating a plan and then I am the one who is going to accept of rejected and I can continue from there. I can maybe edit my own things first then continue and then do the steps that are required to get to the result. And this is completely opposite from vibe coding. Right? So here we are reviewing everything. We review with intent. So this we also always check by line. So in the newer tools you can even accept or reject on line level instead of the complete bunch of generated code. That's a way better approach. error messages. It's way faster really investigate this to first investigate it yourself and then narrow the question or the request that you're sending to those agents first before actually going to fix the bug or error message. Yeah, same for bugs. The downside here is of course that you need coding experience. So that's really something you should think about that. And next to this that you need to understand how this works. Get those skills to work with those agents really well. There are some new skills for developers that they really have to explore and first of all context is king. We have heard about context engineering today probably already a few times. I see that a bit different but other story. What is interesting to understand is what context are we talking about? So what is the context window from those agents that of the models that you're using and that you are switching switching between them during development and if you're getting used to that you can develop way quicker and better code. So here is my list how I see it at this moment and this is really personal so this is how I do it but people have different opinions about this. So for example, if I'm working with front end code, I go first to cloud set 4.5 for example at this moment. But if I want to work with backend code and in this case that could be a lot of different things. But that's also why it's very personal. The backend technologies I'm using might be completely different from what you were using and so might be the model that you're using. But is in this case for example GPT5. So there is a big difference in what model I'm using for which task and I'm switching between them during development. Another important >> sorry >> yeah there are more models there but you can't see them because they are on the same dot let's say but in the handout you can just open them. I will send you give you a handout on the end. Managing context window. Yeah we have already discussed this as well. Context is very important, but here are some takeaways that I got from my research, and there are tons more, but I need to pick some for this session. You really should mention which files you want to use during development. So, what I've seen a lot of developers doing is just typing I want to be in that file and then you should build this, but you should make the reference to that file. So for example in some a for some IDE this is with a slash or with an at icon or something but need really to reference to the right file. So just don't just name them. Be very concise and start a new chat with the model as soon as you want to create a new feature or start create fixing a new bug. And this is very important because you're actually wiping flushing the context window. You start fresh and so will creating that feature or bug be of fixing that bug way easier. Use planning files. Who has heard about that already? Ah quite some people. Oh great, great. We are going to dive into that more. But this are just simple markdown files to work with it. And finally, if you're not using planning files, you should really start creating summaries. So for example, if you're running out of your context window in for example cloud code, you can see this already. You can just ask for what the current context window is. And if you do so and you see it's running out of the context, you can generate a summary of what you have done at that moment in the chat and bring that summary back to a new chat to start continuing working from there. what I already mentioned. I can go on for this for hours, but I really think that diving into this and learning how you can work the best way with this will really help you. And then planning falls and this is also called now specdriven development. So it really has a term about how we are working in this approach but planning falls are there already for years or let's say a few years at least. What you're doing here is you're actually creating a specification first in a markdown file where you're going to specify exactly how that feature should work work. And what you can see on the bottom here, I make check boxes that the model can check off when it's done. And this is very interesting and important if you're working with planning files. What is that? A lot of models or tools are now creating it for you. But a way better approach is to really create a planning file. So an MD file with the name you want create this what I'm doing here and then ask the model when executing it to sign off all those steps step by step when you are through it. Yes. >> Yeah. >> Yeah. I had a little bit the same but this really works way better and you can do this on feature level. So you don't have to do this on the complete thing with with waterfall of course the thing was so you in waterfall you were completely designing the complete system and then continuing from there I'm doing it here on feature level exactly because this is a very good question actually to continue my story because what I'm doing right now is I'm also just discussing with this tools and models hey I want to have some new features what is interesting and how can what could we add to the application to make it more fun. I have a prompt challenge in December. I created it and I was looking for some nice new cool features. It came up with a lot of things and from there I could generate a lot of new planning files of course again on feature level to make sure that I could bring them to an agent later on. Now planning files are great on feature level. So this is where we discuss how we want to write uh the feature and how we should work with the feature. But there are also a lot of things in development that we want to do on a higher level. So for example, how does our architecture look like or which coding patterns are we following like clean code or just real coding patterns? You can go on for that for hours but you don't want to put those in planning files because then you have to bring them up every time that you're generating this planning file. So in most of the tools you have rule files and those rule files can help you to really define in natural language because this is also MD files how it should act and how it should work and then use that together with your planning file to actually create the feature that you want to do. And for example what you can define in those planning files are things like how code should be written. Think about that test should always be in place or that there should be documentation. how it should structure the files. This is something people overlook a lot of times. So how should it be in which folder for example and you can go on for that also for hours. And then something I'm pretty sure nobody has heard about yet because that is model context protocol MCP. Of course I'm not going to dive into that right now because I think for everyone this is a very clear thing. But this is very interesting because you can connect it also to a lot of tools to directly work in your IDE which brings new opportunities and what I really like is also that you can for example ask questions to your database and I'm using that a lot finally swarms. Who has heard about this? Who has worked with it already? A few people. Oh, that's cool. So what you can do now and you have seen other present I've seen also an other presentation about this already. You can really now spin up several a agents that have their own let's say role but their own expertise to make and refine the work that you are working on. For example, you have a front end agent and back end and front end also on their own expertise. So maybe you want to use Angular or React. You can really define that per agent to make sure that you get a way better result. Now let's put this in action. what I have been talking about a little bit. I'm using Windsor for this because you saw that also on the slides. It's definitely my top favorite, but I see this also coming up way more. I like this tool because it has for me the best IDE integration over curves or many of the other popular tools like Gup Copilot. I'm still using them as well, of course, mostly at clients, but this is my go-to tool together with cloud code. What I'm going to do, this is my even"
+}</script>
+	
+<meta name="build" content="457b24206273">
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script>_later(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-TJD11HYWN5';document.head.appendChild(s)})</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-TJD11HYWN5');
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', '');
+</script>
+
+<style>
+	.tinted {
+		box-shadow: 0 3000px rgba(30, 30, 90, 0.7) inset;
+	}
+	.retro {
+		font-family: 'Monoton', sans-serif;
+	}
+	.logo {
+		color: white;
+		font-weight: 400;
+	}
+	.logo img {
+		max-width: 400px;
+		height: auto;
+	}
+	.theme-bg-primary {
+		background: #6b40d8;
+	}
+	.hero-block .social-list li, footer .social-list li {
+		font-size: 1.75rem;
+	}
+	.hero-block .social-list li a, footer .social-list li a {
+		color: white;
+		text-decoration: none;
+	}
+	.hero-block .social-list li a:hover, footer .social-list li a:hover {
+		color: white;
+		text-decoration: none;
+	}
+	html {
+		scroll-behavior: smooth;
+	}
+	section[id] {
+		scroll-margin-top: 70px;
+	}
+	#home {
+		scroll-margin-top: 70px;
+	}
+	.hero-cta a, .hero-cta a:hover { text-decoration: none; }
+	:root {
+		--brand: #6b40d8;
+		--brand-light: color-mix(in srgb, #6b40d8 70%, white);
+		--brand-lighter: color-mix(in srgb, #6b40d8 45%, white);
+		--brand-lightest: color-mix(in srgb, #6b40d8 15%, white);
+		--brand-pale: color-mix(in srgb, #6b40d8 10%, white);
+		--brand-dark: color-mix(in srgb, #6b40d8 100%, black 20%);
+		--brand-darker: color-mix(in srgb, #6b40d8 100%, black 35%);
+	}
+	.header {
+		/* a heavier frost (Marek 2026-10-13): at 12px, headings scrolling under the bar showed as a dark smudge */
+		background: rgba(20, 28, 37, 0.62) !important;
+		backdrop-filter: blur(30px) saturate(140%);
+		-webkit-backdrop-filter: blur(30px) saturate(140%);
+		border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+	}
+  /* speaker cards and the talk page's speaker / abstract boxes as frosted grey glass panes over a soft aurora (Marek
+     2026-10-14, option A of Desktop "speaker-glass-shards-2026-10-14"; buttons and icons keep their old design).
+     Opt-in: the section gets .spk-glass and a <div class="spk-aurora">. Phones skip the blur (dozens of blurred cards are
+     heavy there) and use a slightly more opaque grey, which reads the same over the already-blurred aurora. */
+  .spk-glass { position: relative; isolation: isolate; overflow: clip; }
+  .spk-aurora { position: absolute; inset: 0; z-index: -1; pointer-events: none; filter: blur(60px);
+    background: radial-gradient(40% 30% at 10% 12%, color-mix(in srgb, var(--brand) 40%, transparent), transparent 70%),
+      radial-gradient(35% 28% at 88% 10%, rgba(245,158,11,.30), transparent 70%),
+      radial-gradient(40% 30% at 72% 52%, rgba(20,184,166,.20), transparent 70%),
+      radial-gradient(42% 30% at 18% 62%, color-mix(in srgb, color-mix(in srgb, var(--brand) 45%, #ec4899) 30%, transparent), transparent 70%),
+      radial-gradient(40% 28% at 85% 90%, color-mix(in srgb, var(--brand) 30%, transparent), transparent 70%); }
+  .spk-glass .card { background: rgba(226,227,232,.5); border: 1px solid rgba(255,255,255,.72); border-radius: 26px; overflow: hidden;
+    -webkit-backdrop-filter: blur(24px) saturate(160%); backdrop-filter: blur(24px) saturate(160%);
+    box-shadow: 0 18px 44px rgba(30,15,40,.14), inset 0 1px 0 rgba(255,255,255,.9), inset 0 -1px 0 rgba(255,255,255,.3); }
+  .spk-glass .card-img-top { background: transparent; padding: 12px 12px 0; }
+  .spk-glass .card-footer { background: transparent; border-top: 0; }
+  /* readability first (Marek 2026-10-14): long text sits on a near-white pane, like the speaker pop-up's reading area,
+     and the company line goes darker than Bootstrap's muted grey */
+  .spk-glass .talk-content { background: rgba(247,247,250,.86); }
+  .spk-glass .card .meta { color: #3d3a40; }
+  .spk-glass .social-list a { color: #0a66c2; }   /* LinkedIn's own blue: the lighter theme blue is 2.5:1 on the glass */
+  /* LinkedIn as a frosted bubble on the headshot's rim (Marek 2026-10-20), on the event page's speaker cards and on the
+     talk pages. The headshot disks sit low in the square (centre 50% / 60%, radius ~36.5%), so 75% / 88% is the rim at
+     about five o'clock. Two LinkedIns: side by side, both lower right. Frosted white, the "in" in the brand colour. */
+  .spk-pic { position: relative; margin: 12px 12px 0; }
+  .spk-glass .spk-pic .card-img-top { padding: 0; }
+  .spk-li { position: absolute; left: 75%; top: 88%; transform: translate(-50%, -50%); width: 40px; height: 40px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center; color: var(--brand); font-size: 1.05rem; text-decoration: none;
+    background: rgba(255,255,255,.81); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+    border: 2px solid rgba(255,255,255,.95); box-shadow: 0 2px 10px rgba(0,0,0,.08); transition: background .2s; }
+  .spk-li.spk-li-left { left: 25%; }
+  .spk-li:hover, .spk-li:focus { background: rgba(255,255,255,.9); color: var(--brand); }
+  @media (max-width: 767.98px) { .spk-pic { margin: 8px 8px 0; } .spk-li { width: 34px; height: 34px; font-size: .92rem; } }
+  @media (max-width: 767.98px) {
+    .spk-glass .card { -webkit-backdrop-filter: none; backdrop-filter: none; background: rgba(232,233,238,.66); border-radius: 20px;
+      box-shadow: 0 10px 26px rgba(30,15,40,.12), inset 0 1px 0 rgba(255,255,255,.9); }
+    .spk-glass .card-img-top { padding: 8px 8px 0; }
+    .spk-glass .talk-content { background: rgba(248,248,250,.92); }
+  }
+</style>
+
+
+<body>
+	<header id="header" class="header fixed-top">
+		<div class="branding">
+			<div class="container-fluid">
+				<nav class="main-nav navbar navbar-expand-lg">
+					<div class="site-logo"><a href="index.html">
+                        <!-- <img class="logo-icon" src="assets/images/logo-white.svg?v=318fd0dbf1" alt="logo"></a> -->
+                    </div>
+
+					
+
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+
+					<div id="navigation" class="navbar-collapse collapse  justify-content-lg-end me-lg-3">
+						
+						<ul class="nav navbar-nav">
+
+							<li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#schedule">Schedule</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#speakers">Speakers</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#venue">Venue</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#playlist">Playlist</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#sponsors">Sponsors</a></li>
+						</ul><!--//nav-->
+						
+					</div><!--//navabr-collapse-->
+
+				</nav><!--//main-nav-->
+
+			</div><!--//container-->
+		</div><!--//branding-->
+	</header><!--//header-->
+
+	
+	<div id="home" class="hero-block">
+		<div id="hero-carousel" class="hero-carousel carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+			<div class="carousel-inner">
+				
+				<div class="carousel-item tinted active" style="background:url('../photos/pec-2.webp?v=d30e78b4a3') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-3.webp?v=dd1e70bd37') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-4.webp?v=9b68514cfd') no-repeat center; background-size: cover;"></div>
+				
+			</div>
+
+		</div>
+		<div class="container">
+			<div class="hero-text-block text-center" style="max-width: 100%;">
+				<h1 class="logo"><img src="/assets/images/logo-token.webp?v=02456e7de4" alt="Prompt Engineering Conference" style="max-width: 100%; height: auto;"></h1>
+				
+				<h2 class="text-white">Learn how to interact with the most advanced AI on our planet</h2>
+				<h3 class="text-white"><i class="far fa-calendar-alt me-2"></i>October 16, 2025 <i class="fas fa-map-marker-alt mx-2"></i>London, UK</h3>
+				<div class="hero-cta hero-cta-row">
+					
+					<ul class="social-list list-inline" style="margin:0;">
+						<li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+						<li class="list-inline-item me-3"><a href="mailto:hello@promptengineering.rocks"><i class="fas fa-envelope fa-fw"></i></a></li>
+						<li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+					</ul>
+					
+					<a class="btn btn-secondary btn-lg cta-right" href="https://www.youtube.com/playlist?list=PLQEYbmzcCfpdgo4z4htF2elNKqzwEbDIM" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="white" style="vertical-align:middle;margin-right:6px"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1C4.5 20.5 12 20.5 12 20.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>Playlist</a>
+					
+			    </div>
+				
+			</div><!--//hero-text-block-->
+		</div><!--//container-->
+
+	</div><!--//hero-block-->
+	
+
+	<div class="stats-block theme-bg-primary text-white py-4 text-center">
+		<div class="container">
+			<div class="row">
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">1</div>
+						<div class="unit">Day</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						
+						
+						<div class="number">35</div>
+						<div class="unit">Speakers</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">3</div>
+						<div class="unit">Tracks</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">250+</div>
+						<div class="unit">Attendees</div>
+					</div><!--//item-->
+				</div><!--//col-->
+			</div>
+		</div><!--//container-->
+	</div><!--//stats-block-->
+
+
+<!-- CONTENT -->
+
+
+<style>
+  .talk-content .desc p,
+  .talk-content .desc li {
+    text-align: justify;
+    line-height: 1.75;
+    color: #444;
+    font-size: 0.95rem;
+  }
+  .talk-content .desc {
+    padding-bottom: 0.25rem;
+  }
+  /* Phones: speaker card and abstract stack full width; justified text leaves rivers in a narrow column */
+  @media (max-width: 767.98px) {
+    .talk-content .desc p,
+    .talk-content .desc li { text-align: left; }
+    .talk-speaker .spk-pic { max-width: 320px; margin: 8px auto 0; }
+  }
+  /* Keynote / Workshop pill before the title, same as the schedule (index.html) */
+  /* AEO (2026-12-12): who, where and when in one plain line under the title; the video as a plain link under the player */
+  /* 2026-12-14: the line is hidden for people (the speaker card and the header already say it), still in the HTML for bots */
+  .aeo-hidden { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
+  /* Long titles (2026-12-14): lines of even length instead of one full line and a leftover word or two, in a narrower
+     column; a very long title steps down a size, on phones a mid-length one too */
+  .talk-title { max-width: 920px; margin-left: auto; margin-right: auto; text-wrap: balance; line-height: 1.25; }
+  .talk-title.is-long { font-size: 1.9rem; }
+  @media (max-width: 767.98px) { .talk-title.is-mid { font-size: 1.6rem; } .talk-title.is-long { font-size: 1.45rem; } }
+  .talk-yt-link { display: inline-block; margin-top: .6rem; font-size: .85rem; font-weight: 600; color: var(--brand); text-decoration: none; }
+  .talk-yt-link:hover, .talk-yt-link:focus { color: #222; text-decoration: none; }
+  .kn-pill { display: inline-block; background: var(--brand); color: #fff; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: .45em; letter-spacing: .06em; text-transform: uppercase; padding: 3px 10px; border-radius: 999px; margin-right: 10px; vertical-align: middle; line-height: 1.4; }
+</style>
+
+<section id="speakers-section" class="speakers-section section spk-glass">
+  <div class="spk-aurora" aria-hidden="true"></div>
+  <div class="container">
+    <h1 class="section-heading talk-title is-long text-center mb-4">Coding, Rewritten: What 10.000+ AI-Generated Code Completions Taught Me About the Future of Software Development</h1>
+    <p class="talk-line aeo-hidden">Talk by Jeroen Egelmeers (Sogeti Netherlands) at Prompt Engineering Conference London 2025 Q4, October 16, 2025, London.</p>
+    <div class="row">
+
+      <div class="col-12 col-md-4 col-lg-3 mb-4" style="align-self:start;">
+        <div class="card talk-speaker">
+          <div class="spk-pic"><img src="../speakers/Jeroen Egelmeers.webp?v=cd286b205e" class="card-img-top rounded-0" alt="Jeroen Egelmeers"><a class="spk-li" target="_blank" rel="noopener" href="https://www.linkedin.com/in/jegelmeers/" aria-label="Jeroen Egelmeers on LinkedIn"><i class="fab fa-linkedin-in"></i></a></div>
+          <div class="card-body">
+            <h5 class="card-title mb-2">Jeroen Egelmeers</h5>
+            <div class="card-text mb-3">
+              <div class="meta">Sogeti Netherlands</div>
+            </div><!--//card-text-->
+          
+<details class="tx-fold" style="margin:.25rem .75rem .5rem;font-size:.75rem;color:#8a919c;"><summary style="cursor:pointer;opacity:.75;">Transcript</summary><div lang="en" style="max-height:20rem;overflow:auto;margin-top:.5rem;font-size:.85rem;line-height:1.55;"><p style="margin:0 0 .6em;"><a href="https://youtu.be/9nOlqqLybxw?t=6" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">0:06</a> Welcome everyone. Welcome to this session and I'm going to talk about coding rewritten. Why I've done a lot of research last year about all the coding tools that are now on the market and probably you are also in there as well. So you might know how challenging this was. But let me quickly introduce myself first. I'm a prompt engineering advocate within soi. What does that mean? I'm going to a lot of companies from us of our clients to help them on prompt engineering and adoption on generative AI public speaker. So of course that's why I have the opportunity to speak at those awesome events. And a few weeks ago we released this brand new book in a team app series and maybe you know it if you are a developer and I saw a lot of people raising their hands in one of the other sessions who actually was developing. This is all about development testing and the complete software development life cycle. I put an esrack in this session. If you find it, come to me and I will hand you over one of them because I did bring some of them. Where are we going to talk about?</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/9nOlqqLybxw?t=68" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">1:08</a> First of all, let's set ourselves on the same page so that we know where we're talking about what I've seen in the upcoming in the last years. I've also been a software developer for many years almost 10 years I've been in this as well. But what has been changed now I will talk about some AI tooling vibe coding we have all heard about it but we want to change this a little bit that's amp coding and I will dive into that as well and then of course the amplified developer experience and some use cases well I have them out I did forget to remove that from this slide but an hand out where you can read much more and you have to scan the QR code on the end because otherwise it will not be available anymore so make sure you do that if I forget to mention it first of all the evolution in software development where are we talking about who is here a software engineer can I see some hands ah a lot of people so then you're probably well known with this you have your IDE your development environment you are going through all those files searching through it editing and adding some new files verifying and running them because of course we want to test things right that was how it was before 2022 too. But next to this, I think I forgot one very important more thing. And I don't know if anyone knows where I'm going to talk about. No, let's take a look. And the sound I have to play from my computer. Too bad, but you will hopefully hear it. Yeah, of course.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/9nOlqqLybxw?t=158" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">2:38</a> All those Stack Overflow tabs that were open and you were going to close as soon as your Maven build was done. I was a Java developer and React. So of course I was doing a lot with Java and then I was waiting for this build and as soon as it was done I literally had a button on my computer on my desk. If I started it this sound was playing and hope that I could finally click away all those stack overflow tabs. But that changed in 2022 and 2023 because there we got a lot of co-pilots and chpts etc that were helping us. And this didn't really change the way how we were working as software developers but a little bit because now we had the opportunity to chat with those models in our IDE or maybe just go to chat GPT ask the question there and then copy paste it like we used to in Stack Overflow but we didn't need all those steps anymore and this was great because it did actually help me a lot but still I was struggling a lot with this as well and I want to show you a video that I created in the beginning when Ch was just released to make a little bit of a joke about it maybe, but this was really how I felt about it back then.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/9nOlqqLybxw?t=250" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">4:10</a> Yeah, professional sleeper sounds pretty chill to me. Maybe that would be a nice advice, but yeah, not really for me. I think I want to explore more about this. But yeah, you probably have experienced this as well. And then 2024, agents came out. And I'm pretty sure all of you have heard about agents or maybe have been playing around with it already if not today at the conference. But this changed the way that we were building software a lot. So now we are still searching through this IDE. But then we are creating a plan and I will get to that later. But this plan we are handing over to an agent and that agent is going to build it for us. Why is this interesting? While this agent is building for us, we can still navigate and do some edits etc throughout this work. So even though the agent is working on it, we can still do our own work as well. And you can see that with those dotted lines in this screen and then still it the agent is handing it back to us and we are going to review this output from this agent to make sure that we are the last one who is doing actually the work. So we are reviewing, running and testing it. And this was great, but I tried to keep up with all the tools that were released and I made a picture from that and it's still available now. It's more communitydriven, but this was way too hard to do. So even though I tried to keep up with all the tools that are on the market and rate them and give all information available on one page, it was completely out of question to keep</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/9nOlqqLybxw?t=343" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">5:43</a> track with this. So I build a website where people can rate this themselves and I'm doing this of course also to track this but I think two of those parts are very interesting. First of all you have the IDE integrated tools that are integrated as it says in your IDE and I'm going to dive into that. Why is it interesting? Because you can really work together in your environment with those tools. And then you have the AI engineering tools on the top and I would call them vibe coding tools. Here you are just dropping something to AI and it will completely build for you the website or whatever you're requesting. And why do I say VIP coding tools? This is a pretty new term I would say, but in terms of AI, very old already if we're talking about fe February 2025. But VIP coding is very simple. It is just making AI do the work for you without you being in control anymore. And if we're talking about coding, this is how the person who actually did bring this up also sees.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/9nOlqqLybxw?t=406" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">6:46</a> You're accepting always all code that comes in. You don't review any divs because why should you? AI will fix it for you. Error messages, you just copy them and bring them to AI and AI will fix it for you. And the same for bugs, etc. If you run into bugs, AI will fix it. And we all know that's not always true. then we will find a way around to make sure that we still get the right result and if you have never tried this I'm quite sure everyone did in this room but still if you didn't definitely also for the people who are going to watch this on YouTube this is an example about how this works and I used lovable for this one who does know lovable who tried it 50% I think so I used lovable here I put a very easy prompt create a super fancy website about v coding make it animated and use the colors blue and purple and let's see how this turns out.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/9nOlqqLybxw?t=461" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">7:41</a> [Music] &gt;&gt; Yeah. And while this sounds and looks like really cool and amazing, I'm working for a company that works with the top companies from the Netherlands, for example, in our region. And I can tell you that there are quite some use cases that are very interesting here. Think about a marketing team that can quickly spin up some front- end pages now or product owners who can speak developer as we would like to call it. But definitely if we are going further and we are going to use back end or maybe even API calls or authentication or you can think about it yourself then we are talking about something completely different and that is possible with those tools. So you can completely spin up complete applications and people are actually doing that and a very good example about that is this guy. He completely tracked his progress on X and then you might know that as Twitter as well, but he quit with it because he mentioned at a certain point, guys, I'm under attack. Why was this? He had his API keys open on his website so everyone couldn't use them. Someone copied them as first of course we're using this to use here his OpenAI keys and the most interesting thing about this is that he published them. I'm not technical so this is taking me longer than usual to figure out for now I will stop sharing what I do publicly on X that's where we are going to right so people are really using those tools without any coding experience and they are running into real issues and not only issues they are also going to blame</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/9nOlqqLybxw?t=556" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">9:16</a> those tools that's very interesting you are using a tool and you're going to blame that tool that doesn't work like you're expecting like here I'm never touching cursor again. This guy mentioned in the chat, "Did you just delete my whole beep data from my database?" And that is of course a bad thing for him. But Col in this case replied with, "I sincerely apologize. Yes, I made a serious mistake." And that's maybe not even a funny part because I really like the last part. I don't even think that this user did read any further than those two lines. So that's why I'm mentioning it. I think that user is already, what did you do? How could you? I really like the I choose the nuclear option of resetting the database. And I can go on for this for hours. I'm not going to do that because I'm running out of time then quite quickly. But I want to show you one more thing because there is one more thing that is very interesting in this new space and that is rate limits. So a lot of companies are trying and experiencing now with those tools, but their developers or I would say their VIP coders are actually hitting the rate limits quite quickly. And imagine that is going to be a thing in enterprise environments or just the companies that you work for, then this might happen quite soon.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/9nOlqqLybxw?t=635" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">10:35</a> &gt;&gt; Where are you going? It's 100 p.m. &gt;&gt; Oh, I hit my rate limit on chat GPT. It's nothing I could do now. &gt;&gt; Maybe you could try actually coding doing your job. &gt;&gt; You played too much. I'll see you tomorrow. &gt;&gt; And I hope this was you could all hear it, but he was hitting his rate limit and then of course walking out the room because why should he stay there if he couldn't do his work anymore? So that's a very interesting thing if this would happen. And I I already see this happening, right? I already have been at companies where people said, "Ah, yeah, I have to wait because I hit my rate limit." And I was like, "That's going to be an interesting approach of working." I think there are a lot of interesting use cases here definitely to spin up some quick MVPs etc. But in enterprise environments we really need something different and that's where we have been thinking about for a very long time. So meanwhile there are definitely some other names for it now but they come all to the same thing and we call it amp coding also amplified coding. So you have a user and an agent or agents and I'm going to talk about agentics swarms quickly as well that really work together to come to a solution. So what you can see here is that I'm for example asking requesting something to an agent.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/9nOlqqLybxw?t=710" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">11:50</a> This agent is creating this agent is creating a plan and then I am the one who is going to accept of rejected and I can continue from there. I can maybe edit my own things first then continue and then do the steps that are required to get to the result. And this is completely opposite from vibe coding. Right? So here we are reviewing everything. We review with intent. So this we also always check by line. So in the newer tools you can even accept or reject on line level instead of the complete bunch of generated code. That's a way better approach. error messages. It's way faster really investigate this to first investigate it yourself and then narrow the question or the request that you're sending to those agents first before actually going to fix the bug or error message. Yeah, same for bugs. The downside here is of course that you need coding experience.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/9nOlqqLybxw?t=769" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">12:49</a> So that's really something you should think about that. And next to this that you need to understand how this works. Get those skills to work with those agents really well. There are some new skills for developers that they really have to explore and first of all context is king. We have heard about context engineering today probably already a few times. I see that a bit different but other story. What is interesting to understand is what context are we talking about? So what is the context window from those agents that of the models that you're using and that you are switching switching between them during development and if you're getting used to that you can develop way quicker and better code. So here is my list how I see it at this moment and this is really personal so this is how I do it but people have different opinions about this. So for example, if I'm working with front end code, I go first to cloud set 4.5 for example at this moment. But if I want to work with backend code and in this case that could be a lot of different things. But that's also why it's very personal. The backend technologies I'm using might be completely different from what you were using and so might be the model that you're using. But is in this case for example GPT5. So there is a big difference in what model I'm using for which task and I'm switching between them during development. Another important &gt;&gt; sorry &gt;&gt; yeah there are more models there but you</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/9nOlqqLybxw?t=862" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">14:22</a> can't see them because they are on the same dot let's say but in the handout you can just open them. I will send you give you a handout on the end. Managing context window. Yeah we have already discussed this as well. Context is very important, but here are some takeaways that I got from my research, and there are tons more, but I need to pick some for this session. You really should mention which files you want to use during development. So, what I've seen a lot of developers doing is just typing I want to be in that file and then you should build this, but you should make the reference to that file. So for example in some a for some IDE this is with a slash or with an at icon or something but need really to reference to the right file. So just don't just name them. Be very concise and start a new chat with the model as soon as you want to create a new feature or start create fixing a new bug. And this is very important because you're actually wiping flushing the context window. You start fresh and so will creating that feature or bug be of fixing that bug way easier. Use planning files. Who has heard about that already? Ah quite some people. Oh great, great. We are going to dive into that more. But this are just simple markdown files to work with it.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/9nOlqqLybxw?t=943" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">15:43</a> And finally, if you're not using planning files, you should really start creating summaries. So for example, if you're running out of your context window in for example cloud code, you can see this already. You can just ask for what the current context window is. And if you do so and you see it's running out of the context, you can generate a summary of what you have done at that moment in the chat and bring that summary back to a new chat to start continuing working from there. what I already mentioned. I can go on for this for hours, but I really think that diving into this and learning how you can work the best way with this will really help you. And then planning falls and this is also called now specdriven development. So it really has a term about how we are working in this approach but planning falls are there already for years or let's say a few years at least. What you're doing here is you're actually creating a specification first in a markdown file where you're going to specify exactly how that feature should work work. And what you can see on the bottom here, I make check boxes that the model can check off when it's done. And this is very interesting and important if you're working with planning files. What is that? A lot of models or tools are now creating it for you. But a way better approach is to really create a planning file. So an MD file with the name you want create this what I'm doing here and then ask the model when executing it to sign off all those steps step by step when you are through it. Yes.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/9nOlqqLybxw?t=1041" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">17:21</a> &gt;&gt; Yeah. &gt;&gt; Yeah. I had a little bit the same but this really works way better and you can do this on feature level. So you don't have to do this on the complete thing with with waterfall of course the thing was so you in waterfall you were completely designing the complete system and then continuing from there I'm doing it here on feature level exactly because this is a very good question actually to continue my story because what I'm doing right now is I'm also just discussing with this tools and models hey I want to have some new features what is interesting and how can what could we add to the application to make it more fun. I have a prompt challenge in December. I created it and I was looking for some nice new cool features. It came up with a lot of things and from there I could generate a lot of new planning files of course again on feature level to make sure that I could bring them to an agent later on. Now planning files are great on feature level. So this is where we discuss how we want to write uh the feature and how we should work with the feature. But there are also a lot of things in development that we want to do on a higher level. So for example, how does our architecture look like or which coding patterns are we following like clean code or just real coding patterns?</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/9nOlqqLybxw?t=1118" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">18:38</a> You can go on for that for hours but you don't want to put those in planning files because then you have to bring them up every time that you're generating this planning file. So in most of the tools you have rule files and those rule files can help you to really define in natural language because this is also MD files how it should act and how it should work and then use that together with your planning file to actually create the feature that you want to do. And for example what you can define in those planning files are things like how code should be written. Think about that test should always be in place or that there should be documentation. how it should structure the files. This is something people overlook a lot of times. So how should it be in which folder for example and you can go on for that also for hours. And then something I'm pretty sure nobody has heard about yet because that is model context protocol MCP. Of course I'm not going to dive into that right now because I think for everyone this is a very clear thing. But this is very interesting because you can connect it also to a lot of tools to directly work in your IDE which brings new opportunities and what I really like is also that you can for example ask questions to your database and I'm using that a lot finally swarms. Who has heard about this? Who has worked with it already? A few people. Oh, that's cool.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/9nOlqqLybxw?t=1199" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">19:59</a> So what you can do now and you have seen other present I've seen also an other presentation about this already. You can really now spin up several a agents that have their own let's say role but their own expertise to make and refine the work that you are working on. For example, you have a front end agent and back end and front end also on their own expertise. So maybe you want to use Angular or React. You can really define that per agent to make sure that you get a way better result. Now let's put this in action. what I have been talking about a little bit. I'm using Windsor for this because you saw that also on the slides. It's definitely my top favorite, but I see this also coming up way more. I like this tool because it has for me the best IDE integration over curves or many of the other popular tools like Gup Copilot. I'm still using them as well, of course, mostly at clients, but this is my go-to tool together with cloud code. What I'm going to do, this is my event page. I have here three events. events. Now, the first two are done. Actually, they are already off the website now, but I want to have a batch there that they are sold out. I'm first going to do that with the chat. So, just chatting around. Then, I will do the same thing with a planning file and finally I will do it with cloud code, but that will also create a branch for me and a pull request all in one go.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/9nOlqqLybxw?t=1281" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">21:21</a> Let's take a look. The furnace we're at [Music] multip But standards [Music] future. &gt;&gt; Yeah, that's how quick it can go. I will wrap it up and then I will get to you because what I really like about this approach definitely last one is that you can use an older technique here and that is LLM as a judge. I don't know if anyone used that already but if you're for example using GitHub copilot you have that automatically in place. So what I just did with cloud code creating this pull request you can then assign copilot towards it and it will go start reviewing for you. You can just copy the complete page if you would like with all the names and days and everything in there. Copy it to a planning file and then trigger that planning file to make cloud code or windsurf or whatever tool you're using to start working on that and you don't have to worry about all the other things because it will go around that. That's interesting because it will help you at least get rid of a</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/9nOlqqLybxw?t=1375" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">22:55</a> few of those things. So that's it for me. What do I want to take you home? What should you take home from this session to keep an expert in the loop? And maybe you've seen my session from last year here. I said keep a human in the loop and that's also what is in the AI act. But a vibe coder is also a human in the loop. And well, we have just seen what could happen. So I think we should really think to make sure that we keep a expert in the loop and that still we can do things way faster and way better than we did before. what our managers probably want us to do. Okay, that's it for me. Here is the QR code where I was talking about. It's only available via that QR code. You can also go there via the website where I have been publishing a lot about prompt engineering, but this will skip the authentications. Make sure to use that QR code and otherwise I will drop it in the discord server. Thank you. Yes.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/9nOlqqLybxw?t=1437" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">23:57</a> Yeah. Yeah, that's true. There are a lot of companies experiencing with it. So they are just making sure that they have they have some knowledge about those tools and then they are using default methods. So for example, windsurf where you have those tools of those things available. If I'm using windsurf I don't hit rate limits but if I use cloud code for example definitely the pro plan you hit it very soon if you're just continue developing. So yeah. Hello. You said about keeping an expert in the loop. So if you're using like cursor and you have an agent doing a bunch of work and you're as a developer reviewing those changes and approving them or not, that is effectively keeping an expert in the loop at quite a micro level. When it comes to things like agentic swarms, how you keeping an expert in the loop if you've got almost like a massive interconnected system doing yeah all sorts of things.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/9nOlqqLybxw?t=1491" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">24:51</a> &gt;&gt; Very good question. So you already saw it. I did it just with one agent. So that was actually creating that branch and then that pull request that was agents working on this thing but the human in loop or expert in loop in this case is me reviewing it except if I'm using LLM as a judge but then still this LLM as a judge method that I just mentioned will still bring a new commit to the PR and we always say it's still my name on the commit. So, I want to review it then to make sure that I'm not that it doesn't Oh, sorry. That it that it's still on a certain quality. &gt;&gt; Yeah. &gt;&gt; Maybe using Thank you. using a swarm to do stuff that's not easily man something more on a macro level. If you turned over your entire business operations to agents, for example, how do you keep an expert in the loop if your CEO is or if your whole sales team is basically a bunch of agents doing stuff? If that makes sense.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/9nOlqqLybxw?t=1549" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">25:49</a> &gt;&gt; That's like, for example, if I want to review what gets posted to Twitter and Tik Tok and YouTube, for example, before they all go out, that's quite a trivial example. Do you want agents just pushing on all your content? Because like LinkedIn is just full of at the moment. But I don't think that the real enterprise environments, right? The big companies will do those kind of things. So there will be someone on the end of the loop to make sure that it's reviewed before it's published to Twitter or whatever you're using. And I think what we wrote down here as well is we made a step a plan when to use GI or not. It's also on a team at website. So definitely look that up if you would like. And we say also do you want to take the risk that something is going wrong? Can you ac do you accept those risks? And if the answer is no, probably geni is maybe not even the best solution to that or you really need to have that expert in loop.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/9nOlqqLybxw?t=1603" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">26:43</a> But in most cases, I think this is really I I think we have to close because Yeah. So, thank you. And if you have any questions, definitely get down later today and I will I'm happy to answer.</p></div></details>
+</div><!--//card-->
+          <div class="card-footer text-muted">
+            <ul class="social-list list-inline mb-0">
+              <li class="list-inline-item"><a  href="https://twitter.com/JeroenEgelmeers"><i class="fab fa-twitter fa-fw"></i></a></li>
+              
+            </ul><!--//social-list-->
+          </div>
+        </div><!--//card-->
+      </div><!--//col-->
+
+      <div class="col-12 col-md-8 col-lg-9 mb-4">
+        <div class="card talk-content">
+          <div class="card-body">
+
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Abstract</h5>
+                <p><p>What if coding wasn't just about writing code anymore? After a year-long deep dive into over 30 AI coding tools — including ChatGPT, Claude, Google Gemini, DeepSeek, Grok, GitHub Copilot, Cursor, Windsurf, Claude Code, Lovable, V0, and many… more — I’ve learned how radically the developer experience is evolving. As a former full-stack (Java) engineer turned Prompt Engineering Advocate, I stepped away from the keyboard and let AI agents take the lead. But I also coded together with AI. With more than 5,000 AI-generated code completions only on Windsurf, I’ve seen what works, what doesn’t, and what’s coming next.In this talk, I’ll reveal what happens when AI agents don’t just complete your code — they challenge your logic, suggest UX improvements, plan, and autonomously refactor your functions. You’ll learn how responsibilities shift in agent-amplified workflows, how to manage memory and context windows, what Flush Coding is, what rule and planning files are, why our refactoring mindset makes it hard to adapt, agentic swarms and why not VibeCoding but AmpCoding might just be your next paradigm. We’ll walk through real examples, transforming a screenshot into a working application and debugging with agents that understand your enterprise codebase. You’ll leave with practical insights, clear takeaways, and a vision of how to stay in control — even when you’re not the one coding. You will receive a report out with community-driven insights. It’s still your name on the commit. Let’s make it count.</p></p>
+              </div>
+              
+              
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Bio</h5>
+                <p><p>Jeroen Egelmeers is a Prompt Engineering Advocate and GenAI Whisperer at Sogeti Netherlands. He also serves as a Software Engineering Trainer at the Capgemini Academy and is one of the authors of the latest TMAP book.
+Jeroen frequently delivers presentations on Prompt Engineering, AmpCoding, and Software Quality at various events and venues. He is the founder of the Crafting AI Prompts Framework — a framework designed to help create optimal prompts while addressing concerns such as non-disclosure, data security, GDPR compliance, and other constraints. He also tracks the latest tools, models, and strategies for Agentic Programming on the framework's website.</p></p>
+              </div>
+              
+
+              
+              
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Video</h5>
+                
+                <div class="" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
+                  
+                  <button type="button" aria-label="Play video"
+                    data-src="https://www.youtube-nocookie.com/embed/9nOlqqLybxw?autoplay=1"
+                    onclick="var f=document.createElement('iframe');f.src=this.dataset.src;f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;f.style.cssText='position:absolute;top:0;left:0;width:100%;height:100%;border:0;';this.replaceWith(f);"
+                    style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;padding:0;cursor:pointer;background:#000 url('https://i.ytimg.com/vi/9nOlqqLybxw/hqdefault.jpg') center/cover;">
+                    <svg width="68" height="48" viewBox="0 0 68 48" aria-hidden="true"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.2.3 34 .3 34 .3s-21.2 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.3 13 .3 24 .3 24s0 11 1.2 16.3a8.5 8.5 0 0 0 6 6C12.8 47.7 34 47.7 34 47.7s21.2 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.7 35 67.7 24 67.7 24s0-11-1.2-16.3z" fill="#f00"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
+                  </button>
+                </div>
+                <a class="talk-yt-link" href="https://youtu.be/9nOlqqLybxw" target="_blank" rel="noopener">Watch on YouTube</a>
+              </div>
+              
+
+          </div><!--//card-->
+          <div class="card-footer text-muted">
+          </div>
+        </div><!--//card-->
+      </div><!--//col--> 
+
+    </div><!--//row-->
+  <div class="text-center mt-4 mb-2">
+    <a class="btn btn-secondary btn-lg" href="./">Full lineup and tickets</a>
+  </div>
+  </div><!--//container-->
+
+</section><!--//speakers-section-->
+
+
+
+<section id="sponsors-section" class="sponsors-section section">
+  <div class="container">
+    <h3 class="section-heading text-center mb-3">Sponsors &amp; Partners</h3>
+    <div class="section-intro text-center single-col-max mx-auto mb-5">Want to become a sponsor? Get in touch!</div>
+    <div class="row logos justify-content-center">
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://arato.ai/" target="_blank"><img src="../sponsors/arato.png?v=a165f9e9a7" style="--trim:33%" alt="Arato"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.comet.com/" target="_blank"><img src="../sponsors/comet.webp?v=ca18182f9a" style="--trim:31%" alt="Comet"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.skool.com/ai-productivity-hub/about" target="_blank"><img src="../sponsors/aiproductivityhub.png?v=69cbce8aae" style="--trim:27%" alt="AI Productivity Hub"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.prompthub.us/" target="_blank"><img src="../sponsors/prompt-hub.webp?v=ce2ba9b74c" style="--trim:39%" alt="PromptHub"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://packtpub.com/" target="_blank"><img src="../sponsors/packt.webp?v=db391e501b" style="--trim:38%" alt="Packt"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/promptengineering-community/" target="_blank"><img src="../sponsors/pe-norway-full.webp?v=837fa85d00" style="--trim:16%" alt="Prompt Engineering Norway"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/gdglondon/" target="_blank"><img src="../sponsors/gdg_london.webp?v=47aa138e0f" style="--trim:17%" alt="GDG London"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/london-agentic-ai/" target="_blank"><img src="../sponsors/london-agentic-ai-meetup.webp?v=4d0827135f" style="--trim:16%" alt="London Agentic AI Meetup"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.it-schulungen.com/" target="_blank"><img src="../sponsors/it-schulungen.webp?v=2f92e8e346" style="--trim:34%" alt="IT-Schulungen.com"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.pec.asia/2025/conference" target="_blank"><img src="../sponsors/pec.webp?v=468a092bea" style="--trim:28%" alt="Prompt Engineering Conference"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://cubixai.com/" target="_blank"><img src="../sponsors/cubixai.webp?v=d18f591e44" style="--trim:34%" alt="CubixAI"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/angular-london/" target="_blank"><img src="../sponsors/angular-london.webp?v=63f750d1c5" style="--trim:17%" alt="Angular London"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/freecodecamp-london/" target="_blank"><img src="../sponsors/freecodecamp-london.webp?v=b0eca0099d" style="--trim:41%" alt="freeCodeCamp London"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.meetup.com/london-pytorch-meetup/" target="_blank"><img src="../sponsors/london-pytorch.webp?v=a926953dd9" style="--trim:26%" alt="London PyTorch Meetup"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://techleadconf.com/" target="_blank"><img src="../sponsors/techleadconf.webp?v=32adf62f3e" style="--trim:16%" alt="TechLead Conf"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://gitnation.com/" target="_blank"><img src="../sponsors/gitnation.webp?v=81332a80f8" style="--trim:32%" alt="GitNation"></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://cityjsconf.org/" target="_blank"><img src="../sponsors/city-js.webp?v=7861011575" style="--trim:35%" alt="CityJS"></a></div>
+      
+    </div><!--//row-->
+    <div class="sponsors-cta text-center pt-5">
+<div class="lead-scope">
+<div class="text-center">
+  <button class="btn-lead" id="lead-toggle" type="button" onclick="leadToggle()" aria-expanded="false" aria-controls="lead-panel">
+    Become A Sponsor
+    <span class="btn-lead-icon" aria-hidden="true">
+      <svg class="btn-lead-chevron" width="17" height="10" viewBox="0 0 14 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1,1 7,7 13,1"/></svg>
+    </span>
+  </button>
+</div>
+<div class="lead-panel" id="lead-panel">
+  <div class="lead-inner">
+    <form id="lead-form" novalidate>
+      <div class="lead-title">Let's talk!</div>
+      <div class="lead-sub">We'll email you and share prospectuses for relevant events.</div>
+      <div class="lead-grid">
+        <label class="lead-field"><span>Name</span><input type="text" name="name" autocomplete="name" required maxlength="80"></label>
+        <label class="lead-field"><span>Company</span><input type="text" name="company" autocomplete="organization" required maxlength="120"></label>
+        <label class="lead-field lead-field-wide"><span>Work email</span><input type="email" name="email" autocomplete="email" required maxlength="254"></label>
+      </div>
+      <div class="lead-group" data-group="interests">
+        <div class="lead-group-label">We'd like to <em>(one or more)</em></div>
+        <div class="lead-chips">
+          
+          <label class="lead-chip"><input type="checkbox" name="interests" value="Sponsor"><span>Sponsor</span></label>
+          
+          <label class="lead-chip"><input type="checkbox" name="interests" value="Host"><span>Host</span></label>
+          
+          <label class="lead-chip"><input type="checkbox" name="interests" value="Partner"><span>Partner</span></label>
+          
+        </div>
+        <div class="lead-group-hint">Pick at least one</div>
+      </div>
+      <div class="lead-group" data-group="budget">
+        <div class="lead-group-label">Budget</div>
+        <div class="lead-chips">
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="No budget"><span>No budget</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="Under $1K"><span>Under $1K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$1K-5K"><span>$1K-5K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$5K-10K"><span>$5K-10K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$10K-25K"><span>$10K-25K</span></label>
+          
+          <label class="lead-chip"><input type="radio" name="budget" value="$25K+"><span>$25K+</span></label>
+          
+        </div>
+        <div class="lead-group-hint">Pick one</div>
+      </div>
+      <div class="lead-group lead-consent" data-group="consent">
+        <label class="lead-consent-label"><input type="checkbox" name="consent" value="yes" required><span>I agree to share all the information above with the organizer</span></label>
+        <div class="lead-group-hint">Required</div>
+      </div>
+      
+      <div class="lead-hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div class="lead-actions">
+        <button type="submit" class="btn btn-lead-send btn-lg" id="lead-submit">Send</button>
+        <a href="mailto:hello@promptengineering.rocks?subject=We%27d%20like%20to%20sponsor" class="lead-mailto-link" id="lead-mailto">use mailto instead</a>
+        <div class="lead-error" id="lead-error" hidden></div>
+      </div>
+    </form>
+    <div class="lead-done" id="lead-done" hidden></div>
+  </div>
+</div>
+</div>
+<style>
+.lead-scope { --lead-accent: #6b40d8; --lead-accent-hover: #5a32b3; --lead-accent-rgb: 107,64,216; --lead-pill-text: #6b40d8; }
+.btn-lead {
+  display: inline-flex; align-items: center; gap: 12px;
+  background: #EC645E; color: #fff; border: none; border-radius: 999px;
+  padding: 13px 34px; font-family: 'Montserrat', sans-serif; font-size: 1.14rem; font-weight: 600;
+  letter-spacing: .01em; cursor: pointer; box-shadow: 0 4px 20px rgba(0,0,0,.07);
+  transition: background .2s, transform .1s, box-shadow .2s;
+}
+.btn-lead:hover  { background: #e73830; box-shadow: 0 4px 18px rgba(236,100,94,.35); }
+.btn-lead:active { transform: scale(.97); }
+.btn-lead-icon { display: flex; align-items: center; flex-shrink: 0; }
+.btn-lead-chevron { transition: transform .3s ease; }
+.btn-lead.open .btn-lead-chevron { transform: rotate(180deg); }
+.lead-panel { overflow: hidden; max-height: 0; transition: max-height .585s cubic-bezier(.4,0,.2,1); }
+.lead-inner {
+  background: #fff; color: #111; border: 1px solid #eee; border-radius: 16px; margin: 20px auto 0; padding: 36px 40px;
+  max-width: 700px; text-align: left; box-shadow: 0 4px 20px rgba(0,0,0,.07);
+}
+.lead-title { font-family: 'Montserrat', sans-serif; font-size: 1.1rem; font-weight: 700; color: #111; margin-bottom: 2px; }
+.lead-sub { font-size: .9rem; color: #555; margin-bottom: 22px; }
+.lead-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 16px; margin-bottom: 20px; }
+.lead-field { display: block; margin: 0; }
+.lead-field-wide { grid-column: 1 / -1; }
+.lead-field > span { display: block; font-size: .8rem; font-weight: 600; color: #333; margin-bottom: 5px; letter-spacing: .02em; }
+.lead-field input {
+  width: 100%; border: 1px solid #ddd; border-radius: 10px; padding: 11px 14px; font-size: 1rem; color: #111;
+  background: #fff; outline: none; transition: border-color .2s, box-shadow .2s;
+}
+.lead-field input:focus { border-color: var(--lead-accent); box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.15); }
+.lead-field input.is-invalid { border-color: #EC645E; }
+.lead-group { margin-bottom: 18px; }
+.lead-group-label { font-size: .8rem; font-weight: 600; color: #333; margin-bottom: 8px; letter-spacing: .02em; }
+.lead-group-label em { display: none; font-style: normal; font-weight: 400; color: #888; }
+.lead-group.is-invalid .lead-group-label em { display: inline; }
+.lead-group-hint { display: block; visibility: hidden; font-size: .8rem; line-height: 1.2; min-height: 1.2em; color: #c0392b; margin-top: 6px; }
+.lead-group.is-invalid .lead-group-hint { visibility: visible; }
+.lead-group.is-invalid .lead-chip span { border-color: #EC645E; }
+.lead-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.lead-chip { position: relative; margin: 0; cursor: pointer; }
+.lead-chip input { position: absolute; opacity: 0; width: 0; height: 0; }
+.lead-chip span {
+  display: inline-block; padding: 8px 16px; border-radius: 999px; border: 1px solid #ddd;
+  background: #f0f0f0; color: #555; font-size: .9rem; font-weight: 600; user-select: none;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.lead-chip:hover span { border-color: var(--lead-accent); }
+.lead-chip input:checked + span { background: var(--lead-accent); border-color: var(--lead-accent); color: #fff; }
+.lead-chip input:focus-visible + span { box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.3); }
+.lead-consent-label { display: flex; align-items: flex-start; gap: 10px; margin: 0; cursor: pointer; font-size: .9rem; color: #333; }
+.lead-consent-label input { appearance: none; -webkit-appearance: none; width: 18px; height: 18px; margin-top: 2px; flex-shrink: 0; border: 2px solid #bbb; border-radius: 4px; background: #fff; cursor: pointer; }
+.lead-consent-label input:checked { background: var(--lead-accent) url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' d='M2 6.5l2.5 2.5L10 3.5'/%3E%3C/svg%3E") center / 12px 12px no-repeat; border-color: var(--lead-accent); }
+.lead-consent-label input:focus-visible { outline: none; box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.3); }
+.lead-group.is-invalid .lead-consent-label { color: #c0392b; }
+.lead-hp { position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+.lead-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 6px; }
+.btn-lead-send { min-width: 140px; background: var(--lead-accent); color: #fff; border: none; }
+.btn-lead-send:hover, .btn-lead-send:focus { background: var(--lead-accent-hover); color: #fff; }
+.btn-lead-send[disabled] { opacity: .65; cursor: default; }
+.lead-mailto-link { font-size: .9rem; color: #888; text-decoration: none; }
+.lead-mailto-link:hover, .lead-mailto-link:focus { color: #555; text-decoration: underline; }
+.lead-error { font-size: .9rem; color: #c0392b; }
+.lead-error a { color: var(--lead-accent); font-weight: 600; }
+.lead-done { font-size: 1rem; color: #111; line-height: 1.6; }
+.lead-done strong { font-family: 'Montserrat', sans-serif; }
+@media (max-width: 575.98px) {
+  .lead-inner { padding: 26px 20px; }
+  .lead-grid { grid-template-columns: 1fr; }
+}
+/* ── dark variant for event pages (white page background) ── */
+.lead-inner { background: #1a1a1a; color: #f2f2f2; border: 1px solid #2a2a2a; box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+.lead-title { color: #fff; }
+.lead-sub { color: #cfcfcf; }
+.lead-field > span, .lead-group-label { color: #e6e6e6; }
+.lead-group-label em { color: #b5b5b5; }
+.lead-field input { background: #e9e9e9; border-color: #e9e9e9; color: #111; }
+.lead-field input:focus { border-color: var(--lead-accent); box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.3); }
+.lead-field input.is-invalid { border-color: #EC645E; box-shadow: 0 0 0 2px rgba(236,100,94,.35); }
+.lead-chip span { background: #3a3a3a; border-color: #4d4d4d; color: #f2f2f2; }
+.lead-chip:hover span { border-color: var(--lead-accent); }
+.lead-chip input:checked + span { background: var(--lead-accent); border-color: var(--lead-accent); color: #fff; }
+.lead-chip input:focus-visible + span { box-shadow: 0 0 0 3px rgba(var(--lead-accent-rgb),.4); }
+.lead-group.is-invalid .lead-chip span { border-color: #ff8a80; }
+.lead-group-hint, .lead-error { color: #ffb3ad; }
+.lead-error a { color: #f0b95a; }
+.lead-consent-label { color: #f2f2f2; }
+.lead-consent-label input { border-color: #777; background: #e9e9e9; }
+.lead-consent-label input:checked { background: var(--lead-accent) url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' d='M2 6.5l2.5 2.5L10 3.5'/%3E%3C/svg%3E") center / 12px 12px no-repeat; border-color: var(--lead-accent); }
+.lead-group.is-invalid .lead-consent-label { color: #ffb3ad; }
+.lead-mailto-link { color: #cfcfcf; }
+.lead-mailto-link:hover, .lead-mailto-link:focus { color: #fff; }
+.lead-done { color: #f2f2f2; }
+/* "No budget" switches the Sponsor chip off (hint on hover) */
+.lead-chips .lead-chip.is-off { cursor: not-allowed; }
+.lead-chips .lead-chip.is-off span { opacity: .4; border-style: dashed; }
+.lead-chips .lead-chip.is-off span, .lead-chips .lead-chip.is-off:hover span { border-color: #999; }
+.lead-chip.is-off::after {
+  content: attr(data-hint); position: absolute; left: 0; bottom: calc(100% + 6px); z-index: 5;
+  background: var(--lead-accent); color: #fff; font-size: .78rem; font-weight: 600; white-space: nowrap;
+  padding: 5px 10px; border-radius: 6px; box-shadow: 0 4px 14px rgba(0,0,0,.18);
+  opacity: 0; pointer-events: none; transition: opacity .15s;
+}
+.lead-chip.is-off:hover::after { opacity: 1; }
+</style>
+<script>
+var LEAD_FORM_URL = "https://script.google.com/macros/s/AKfycbxq_ZaBpS3C0vp9OIGZz3VboGh83sgfW9D-nTF3s_8HSmdWICh268bXqmTpsgOV8CslDw/exec";
+var LEAD_BRAND    = "pec";
+var LEAD_MAILTO   = "mailto:hello@promptengineering.rocks";
+
+function leadFit() {
+  var btn = document.getElementById('lead-toggle'), panel = document.getElementById('lead-panel');
+  if (btn.classList.contains('open')) panel.style.maxHeight = panel.scrollHeight + 'px';
+}
+function leadToggle() {
+  var btn = document.getElementById('lead-toggle'), panel = document.getElementById('lead-panel');
+  var open = btn.classList.toggle('open');
+  panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0';
+  btn.setAttribute('aria-expanded', String(open));
+  if (open) setTimeout(function() {
+    var first = panel.querySelector('input[name="name"]');
+    if (first && !first.disabled) first.focus({ preventScroll: true });
+  }, 600);
+}
+window.addEventListener('resize', leadFit);
+// Open (never close) the panel - used when the visitor arrives via the navbar "Sponsor" link or #sponsor
+function leadOpen() {
+  if (!document.getElementById('lead-toggle').classList.contains('open')) leadToggle();
+}
+if (location.hash === '#sponsors') document.addEventListener('DOMContentLoaded', leadOpen);
+window.addEventListener('hashchange', function() { if (location.hash === '#sponsors') leadOpen(); });
+document.querySelectorAll('a[href="#sponsors"]').forEach(function(a) {
+  a.addEventListener('click', function() { setTimeout(leadOpen, 0); });
+});
+
+function leadCollect(form) {
+  var fd = new FormData(form);
+  return {
+    name:      (fd.get('name') || '').trim(),
+    email:     (fd.get('email') || '').trim(),
+    company:   (fd.get('company') || '').trim(),
+    interests: fd.getAll('interests'),
+    brands:    ['Prompt Engineering Conference'],   // PEC: single brand, no conference picker
+    regions:   [],   // PEC: no region picker
+    budget:    fd.get('budget') || '',
+    consent:   fd.get('consent') === 'yes',
+    website:   fd.get('website') || '',
+    brand:     LEAD_BRAND,
+    page:      location.href
+  };
+}
+function leadInterestPhrase(d) {
+  var map = { Sponsor: 'Sponsoring', Host: 'Hosting', Partner: 'Partnering' };
+  var parts = d.interests.map(function(i) { return map[i] || i; });
+  return parts.length ? parts.join(' and ') : 'Sponsoring';
+}
+function leadMailto(d) {
+  var subject = (d.company || 'Sponsorship inquiry') + (d.brands.length ? ' <> ' + d.brands.join(', ') : '');
+  var body = 'Hi Mark,\n\n' + d.name + ' from ' + d.company + ' would like to learn more about ' + leadInterestPhrase(d) + ':\n\n' +
+             '- Name: ' + d.name + '\n- Email: ' + d.email + '\n- Company: ' + d.company + '\n' +
+             '- Conferences: ' + d.brands.join(', ') + '\n- Budget: ' + d.budget + '\n\nThanks!';
+  return LEAD_MAILTO + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+}
+function leadValidate(form, d) {
+  var firstBad = null;
+  ['name', 'email', 'company'].forEach(function(k) {
+    var el = form.elements[k];
+    var bad = !d[k] || (k === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d[k]));
+    el.classList.toggle('is-invalid', bad);
+    if (bad && !firstBad) firstBad = el;
+  });
+  ['interests', 'budget', 'consent'].forEach(function(k) {
+    var group = form.querySelector('.lead-group[data-group="' + k + '"]');
+    var bad = Array.isArray(d[k]) ? d[k].length === 0 : !d[k];
+    group.classList.toggle('is-invalid', bad);
+    if (bad && !firstBad) firstBad = group.querySelector('input');
+  });
+  if (firstBad) firstBad.focus({ preventScroll: true });   // mark + focus, but never scroll the page
+  leadFit();
+  return !firstBad;
+}
+function leadShowError(msg, d) {
+  var err = document.getElementById('lead-error');
+  err.innerHTML = msg + ' <a href="' + leadMailto(d) + '">Email us directly</a> instead.';
+  err.hidden = false;
+  leadFit();
+}
+// "No budget" = no sponsorship: untick + switch off the Sponsor chip, back on for any real budget
+function leadBudgetGate(form) {
+  var b = form.querySelector('input[name="budget"]:checked');
+  var none = !!b && b.value === 'No budget';
+  var sp = form.querySelector('input[name="interests"][value="Sponsor"]');
+  if (!sp) return;
+  if (none) sp.checked = false;
+  sp.disabled = none;
+  var chip = sp.closest('.lead-chip');
+  chip.classList.toggle('is-off', none);
+  if (none) chip.setAttribute('data-hint', 'no budget = no sponsorship'); else chip.removeAttribute('data-hint');
+}
+// Clear a group's "pick at least one" marker as soon as something is picked
+document.getElementById('lead-form').addEventListener('change', function(ev) {
+  var group = ev.target.closest('.lead-group');
+  if (group) group.classList.remove('is-invalid');
+  if (ev.target.classList) ev.target.classList.remove('is-invalid');
+  if (ev.target.name === 'budget') leadBudgetGate(this);
+  leadFit();
+});
+document.getElementById('lead-form').addEventListener('submit', function(ev) {
+  ev.preventDefault();
+  var form = this, d = leadCollect(form);
+  var err = document.getElementById('lead-error'); err.hidden = true;
+  if (!leadValidate(form, d)) return;
+  if (!LEAD_FORM_URL) { location.href = leadMailto(d); return; }   // endpoint not configured yet
+  var btn = document.getElementById('lead-submit');
+  btn.disabled = true; btn.textContent = 'Sending...';
+  var ctrl = ('AbortController' in window) ? new AbortController() : null;
+  var timer = ctrl ? setTimeout(function() { ctrl.abort(); }, 12000) : null;
+  fetch(LEAD_FORM_URL, { method: 'POST', body: JSON.stringify(d), signal: ctrl ? ctrl.signal : undefined })
+    .then(function(r) { return r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status)); })
+    .then(function(res) {
+      if (!res || !res.ok) throw new Error((res && res.error) || 'rejected');
+      var first = d.name.split(/\s+/)[0].replace(/[<>&"]/g, '');
+      var done = document.getElementById('lead-done');
+      done.innerHTML = "<strong>Thanks " + first + "!</strong> Check your inbox and spam, we'll be in touch soon.";
+      form.hidden = true; done.hidden = false;
+      if (typeof gtag === 'function') gtag('event', 'lead_form_submit', { brand: LEAD_BRAND });
+      leadFit();
+    })
+    .catch(function() {
+      btn.disabled = false; btn.textContent = 'Send';
+      leadShowError("Hmm, that didn't go through.", d);
+    })
+    .then(function() { if (timer) clearTimeout(timer); });
+});
+</script></div>
+  </div><!--//container-->
+</section><!--//sponsors-section-->
+
+
+
+
+
+
+
+<footer class="footer py-5 theme-bg-primary">
+    <div class="container text-center">
+
+        <ul class="social-list list-inline mb-4">
+            <li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+            <li class="list-inline-item me-3"><a href="mailto:hello@promptengineering.rocks"><i class="fas fa-envelope fa-fw"></i></a></li>
+            <li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+        </ul>
+        
+        <style>.footer-family { color: rgba(255,255,255,.85); font-size: .85rem; } .footer-family a { color: #fff; font-weight: 700; text-decoration: none; }
+          .footer-family a:hover, .footer-family a:focus { color: #FFEFC7; opacity: 1; text-decoration: none; }</style>
+        
+        <p class="footer-family mb-2">Our other brands: <a href="https://llmday.com/">LLMday</a>, <a href="https://www.conf42.com/">Conf42</a></p>
+        <p class="footer-family mb-4"><a href="/assets/tnc.pdf" target="_blank">Terms &amp; conditions</a> &middot; <a href="/assets/privacy.pdf" target="_blank">Privacy Policy</a> &middot; <a href="/llms.txt">llms.txt</a></p>
+
+    </div><!--//container-->
+</footer>
+
+
+<!-- Javascript -->
+<script defer src="/assets/plugins/bootstrap/js/bootstrap.bundle.min.js?v=d722fa9982"></script>
+<script defer src="/assets/plugins/smoothscroll.min.js?v=5d08587d4d"></script>
+<script defer src="/assets/plugins/gumshoe/gumshoe.polyfills.min.js?v=c16ae2d7c9"></script>
+<script defer src="/assets/js/main.js?v=66c966f305"></script>
+
+<script>
+/* Speaker shards lean up to 1 degree towards the cursor - desktop mouse only, off for reduced motion */
+(function shardTilt() {
+  if (!matchMedia('(hover: hover) and (pointer: fine)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var SEL = '.spk-glass .card:not(.talk-speaker):not(.talk-content)', MAX = 1;   /* talk pages hold still: easier to read (Marek 2026-10-31) */
+  var active = null, st = null, raf = 0;
+  function frame() {
+    raf = 0;
+    if (!st) return;
+    st.rx += (st.tx - st.rx) * .14; st.ry += (st.ty - st.ry) * .14;
+    st.card.style.transform = 'perspective(900px) rotateX(' + st.rx.toFixed(3) + 'deg) rotateY(' + st.ry.toFixed(3) + 'deg)';
+    if (Math.abs(st.tx - st.rx) + Math.abs(st.ty - st.ry) > .005) raf = requestAnimationFrame(frame);
+    else if (!st.on) { st.card.style.transform = ''; st = null; }
+  }
+  function kick() { if (!raf) raf = requestAnimationFrame(frame); }
+  function release() { if (st) { st.on = false; st.tx = st.ty = 0; kick(); } active = null; }
+  document.addEventListener('pointermove', function (e) {
+    if (e.pointerType !== 'mouse') return;
+    var card = e.target.closest ? e.target.closest(SEL) : null;
+    if (card !== active) {
+      release();
+      active = card;
+      if (card) st = { card: card, rx: 0, ry: 0, tx: 0, ty: 0, on: true };
+    }
+    if (!st || !active) return;
+    var r = active.getBoundingClientRect();
+    var m = Math.min(3, MAX * Math.max(1, 600 / r.width));   /* narrow cards lean further, so every card reads like a 1 degree event card */
+    st.tx = -((e.clientY - r.top) / r.height - .5) * m * 2;
+    st.ty = ((e.clientX - r.left) / r.width - .5) * m * 2;
+    kick();
+  }, { passive: true });
+  document.documentElement.addEventListener('pointerleave', release);
+})();
+</script>
+
+<script>/* rewrite_assets.py: reload when a newer copy of this page is out */(function(){var m=document.querySelector('meta[name="build"]');if(!m||!window.fetch)return;var mine=m.getAttribute('content'),busy=0,bar=null,seg=location.pathname.split('/')[1]||'',base=/^20\d\d-/.test(seg)?'/'+seg+'/':'/',key='';try{key=decodeURIComponent(location.pathname.slice(base.length))}catch(e){return}function live(j){var p=j&&j.pages;if(!p)return null;return p[key]||p[key+'index.html']||p[key+'.html']||p[key+'/index.html']||null}function engaged(){var a=document.activeElement;if(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))return true;var f=document.querySelectorAll('input,textarea');for(var i=0;i<f.length;i++){var e=f[i];if(/^(checkbox|radio)$/.test(e.type)?e.checked!==e.defaultChecked:(e.type!=='hidden'&&e.value!==e.defaultValue))return true}return !!document.querySelector('.modal.show')}function offer(){if(bar||!document.body)return;bar=document.createElement('div');bar.setAttribute('role','status');bar.style.cssText='position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:2000;display:flex;gap:12px;align-items:center;max-width:calc(100% - 32px);background:#111;color:#fff;padding:10px 12px 10px 18px;border-radius:999px;font:600 14px/1.3 Montserrat,sans-serif;box-shadow:0 4px 18px rgba(0,0,0,.3)';var t=document.createElement('span');t.textContent='This page was just updated (schedule, speakers or sponsors)';bar.appendChild(t);var b=document.createElement('button');b.type='button';b.textContent='Refresh';b.style.cssText='border:0;border-radius:999px;padding:6px 14px;font:inherit;cursor:pointer;background:#fff;color:#111';b.onclick=function(){location.reload()};bar.appendChild(b);document.body.appendChild(bar)}function check(auto){if(busy||document.visibilityState==='hidden')return;busy=1;fetch(base+'build.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(j){busy=0;var now=live(j);if(!now||now===mine)return;var again=false,k='fresh-reload:'+location.pathname;try{again=sessionStorage.getItem(k)===now;sessionStorage.setItem(k,now)}catch(e){}if(auto&&!again&&!engaged())location.reload();else offer()})['catch'](function(){busy=0})}check(true);document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')check(true)});addEventListener('pageshow',function(e){if(e.persisted)check(true)});setInterval(function(){check(false)},300000)})()</script>
+</body>
+</html>

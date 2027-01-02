@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Prompt Engineering Conference - Online, October 16, 2023</title>
+	<link rel="canonical" href="https://promptengineering.rocks/2023-online/Anastasia_Podrabinek_Wix_How_prompt_engineering_projects_change_R_D_cycle_and_team_work_in_enterpris">
+	<!-- link previews: _build/og_images.py -->
+	<meta property="og:title" content="Prompt Engineering Conference - Online - October 16, 2023">
+	<meta property="og:description" content="The world&#x27;s first conference about prompt engineering. Probably the most exciting prompt engineering conference in Online!">
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://promptengineering.rocks/2023-online/Anastasia_Podrabinek_Wix_How_prompt_engineering_projects_change_R_D_cycle_and_team_work_in_enterpris">
+	<meta property="og:site_name" content="Prompt Engineering Conference">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:image" content="https://promptengineering.rocks/og/aff95993d566682a.jpg">
+	<meta property="og:image:secure_url" content="https://promptengineering.rocks/og/aff95993d566682a.jpg">
+	<meta property="og:image:type" content="image/jpeg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="600">
+	<meta property="og:image:alt" content="Prompt Engineering Conference - Online - October 16, 2023">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:site" content="@PromptEngConf">
+	<meta name="twitter:creator" content="@PromptEngConf">
+	<meta name="twitter:title" content="Prompt Engineering Conference - Online - October 16, 2023">
+	<meta name="twitter:description" content="The world&#x27;s first conference about prompt engineering. Probably the most exciting prompt engineering conference in Online!">
+	<meta name="twitter:image" content="https://promptengineering.rocks/og/aff95993d566682a.jpg">
+	<meta name="twitter:image:alt" content="Prompt Engineering Conference - Online - October 16, 2023">
+
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Prompt Engineering Conference conference">
+
+	<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+	<link rel="manifest" href="./assets/site.webmanifest">
+
+	<!-- Google Font -->
+	<link href="https://fonts.googleapis.com/css?family=Montserrat:600,700,800|Roboto:300,400,700&display=swap" rel="stylesheet">
+
+	<!-- FontAwesome JS-->
+	<script defer src="/assets/fontawesome/js/all.min.js"></script>
+
+	<!-- Theme CSS -->
+	<link id="theme-style" rel="stylesheet" href="assets/css/theme.css">
+
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Monoton&display=swap" rel="stylesheet">
+
+
+
+<!-- Twitter conversion tracking base code -->
+<script>
+	!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+	},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+	a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+	twq('config','');
+	</script>
+	<!-- End Twitter conversion tracking base code -->
+	
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TJD11HYWN5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-TJD11HYWN5');
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id="></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', '');
+</script>
+
+<style>
+	.tinted {
+		box-shadow: 0 3000px rgba(30, 30, 90, 0.7) inset;
+	}
+	.retro {
+		font-family: 'Monoton', sans-serif;
+	}
+	.logo {
+		color: white;
+		font-weight: 400;
+	}
+	.logo img {
+		max-width: 400px;
+		height: auto;
+	}
+	.theme-bg-primary {
+		background: #6b40d8;
+	}
+	.hero-block .social-list li, footer .social-list li {
+		font-size: 1.75rem;
+	}
+	.hero-block .social-list li a, footer .social-list li a {
+		color: white;
+		text-decoration: none;
+	}
+	.hero-block .social-list li a:hover, footer .social-list li a:hover {
+		color: white;
+		text-decoration: none;
+	}
+	html {
+		scroll-behavior: smooth;
+	}
+	section[id] {
+		scroll-margin-top: 70px;
+	}
+	#home {
+		scroll-margin-top: 70px;
+	}
+	.hero-cta a, .hero-cta a:hover { text-decoration: none; }
+	:root {
+		--brand: #6b40d8;
+		--brand-light: color-mix(in srgb, #6b40d8 70%, white);
+		--brand-lighter: color-mix(in srgb, #6b40d8 45%, white);
+		--brand-lightest: color-mix(in srgb, #6b40d8 15%, white);
+		--brand-pale: color-mix(in srgb, #6b40d8 10%, white);
+		--brand-dark: color-mix(in srgb, #6b40d8 100%, black 20%);
+		--brand-darker: color-mix(in srgb, #6b40d8 100%, black 35%);
+	}
+</style>
+
+
+<body>
+	<header id="header" class="header fixed-top">
+		<div class="branding">
+			<div class="container-fluid">
+				<nav class="main-nav navbar navbar-expand-lg">
+					<div class="site-logo"><a href="index.html">
+                        <!-- <img class="logo-icon" src="assets/images/logo-white.svg" alt="logo"></a> -->
+                    </div>
+
+					
+
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+
+					<div id="navigation" class="navbar-collapse collapse  justify-content-lg-end me-lg-3">
+						
+						<ul class="nav navbar-nav">
+
+							<li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+							
+							<li class="nav-item"><a class="nav-link" href="index.html#schedule">Schedule</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#speakers">Speakers</a></li>
+							
+							<li class="nav-item"><a class="nav-link" href="index.html#playlist">Playlist</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#sponsors">Sponsors</a></li>
+						</ul><!--//nav-->
+						
+					</div><!--//navabr-collapse-->
+
+				</nav><!--//main-nav-->
+
+			</div><!--//container-->
+		</div><!--//branding-->
+	</header><!--//header-->
+
+	
+	<div id="home" class="hero-block">
+		<div id="hero-carousel" class="hero-carousel carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+			<div class="carousel-inner">
+				
+				<div class="carousel-item tinted active" style="background:url('../photos/pec-1.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-2.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-3.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-4.jpg') no-repeat center; background-size: cover;"></div>
+				
+			</div>
+
+		</div>
+		<div class="container">
+			<div class="hero-text-block text-center" style="max-width: 100%;">
+				<h1 class="logo"><img src="assets/images/logo-token.png" alt="Prompt Engineering Conference" style="max-width: 100%; height: auto;"></h1>
+				
+				<h2 class="text-white">Learn how to interact with the most advanced AI on our planet</h2>
+				<h3 class="text-white"><i class="far fa-calendar-alt me-2"></i>October 16, 2023 <i class="fas fa-map-marker-alt mx-2"></i>Online</h3>
+				<div class="hero-cta mt-5">
+					
+					<a class="btn btn-secondary btn-lg" href="https://www.youtube.com/playlist?list=PLQEYbmzcCfpe-3GLDTtwvfF6MpjLVVFZ1" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="white" style="vertical-align:middle;margin-right:6px"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1C4.5 20.5 12 20.5 12 20.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>Playlist</a>
+					
+					
+			    </div>
+					<ul class="social-list list-inline mt-4">
+						<li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+						<li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+					</ul>
+				
+			</div><!--//hero-text-block-->
+		</div><!--//container-->
+
+	</div><!--//hero-block-->
+	
+
+	<div class="stats-block theme-bg-primary text-white py-4 text-center">
+		<div class="container">
+			<div class="row">
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">1</div>
+						<div class="unit">Day</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">30+</div>
+						<div class="unit">Speakers</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">2</div>
+						<div class="unit">Tracks</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">250+</div>
+						<div class="unit">Attendees</div>
+					</div><!--//item-->
+				</div><!--//col-->
+			</div>
+		</div><!--//container-->
+	</div><!--//stats-block-->
+
+
+<!-- CONTENT -->
+
+
+<style>
+  .talk-content .desc p,
+  .talk-content .desc li {
+    text-align: justify;
+    line-height: 1.75;
+    color: #444;
+    font-size: 0.95rem;
+  }
+  .talk-content .desc {
+    padding-bottom: 0.25rem;
+  }
+  /* Phones: speaker card and abstract stack full width; justified text leaves rivers in a narrow column */
+  @media (max-width: 767.98px) {
+    .talk-content .desc p,
+    .talk-content .desc li { text-align: left; }
+    .talk-speaker .card-img-top { max-width: 320px; margin: 0 auto; }
+  }
+</style>
+
+<section id="speakers-section" class="speakers-section section">
+  <div class="container">
+    <h1 class="section-heading text-center mb-3">How prompt engineering projects change R &D cycle and team work in enterprise</h1>
+    <div class="row">
+
+      <div class="col-12 col-md-4 col-lg-3 mb-4" style="align-self:start;">
+        <div class="card rounded-0 talk-speaker">
+          <img src="../speakers/Anastasia Podrabinek.png" class="card-img-top rounded-0" alt="">
+          <div class="card-body">
+            <h5 class="card-title mb-2">Anastasia Podrabinek</h5>
+            <div class="card-text mb-3">
+              <div class="meta">Wix</div>
+            </div><!--//card-text-->
+          </div><!--//card-->
+          <div class="card-footer text-muted">
+            <ul class="social-list list-inline mb-0">
+              
+              <li class="list-inline-item"><a  href="https://www.linkedin.com/in/anastasia-podrabinek/"><i class="fab fa-linkedin-in fa-fw"></i></a></li>
+              
+              
+            </ul><!--//social-list-->
+          </div>
+        </div><!--//card-->
+      </div><!--//col-->
+
+      <div class="col-12 col-md-8 col-lg-9 mb-4">
+        <div class="card rounded-0 talk-content">
+          <div class="card-body">
+
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Abstract</h5>
+                <p><p>As a Product Manager for AI tools, I see a lot of challenges arising when the uncertainties of AI world meet the well-defined processes of classical engineering projects. These challenges include:</p>
+<ul>
+<li>The nondeterministic nature of natural language inputs and outputs, that creates a lot of uncertainty and widens the gap between the working Proof-of-concept and a well-rounded enterprise level solution.</li>
+<li>Roles shift: the prompt engineering and testing effort highly relies on team members without engineering background (content writers, marketing professionals) who are experts in language but may lack familiarity with R &amp;D processes.</li>
+<li>Speed vs. Quality: this old as time conflict creates more tension than ever when a company needs to adopt AI fast without compromising the high quality and security standards</li>
+</ul>
+<p>All these things create a lot of friction in big projects, where previously there was a smooth and clear way of planning, execution, testing and delivery.
+In this talk, I'll suggest a few ways to optimize the work, to build good prompt evaluation processes, to teach project teams about prompt engineering and to build a process in which prompt engineering is a normal, well defined and somewhat predictable part of the workflow</p></p>
+              </div>
+              <div class="desc p-2 p-lg-3">
+                <p></p>
+              </div>
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Bio</h5>
+                <p><p>Anastasia Podrabinek is a Product Manager at Wix, focused on data science and AI infrastructure. She brings years of experience building and managing scalable digital products.</p></p>
+              </div>
+
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Video</h5>
+                <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
+                  <iframe src="https://www.youtube.com/embed/LLp68_FIPJM" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+              </div>
+              
+
+          
+<details class="tx-fold" style="margin:.25rem .75rem .5rem;font-size:.75rem;color:#8a919c;"><summary style="cursor:pointer;opacity:.75;">Transcript</summary><div lang="en" style="max-height:20rem;overflow:auto;margin-top:.5rem;font-size:.85rem;line-height:1.55;"><p style="margin:0 0 .6em;"><a href="https://youtu.be/LLp68_FIPJM?t=0" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">0:00</a> hi everyone and thanks for joining the session today I'm going to talk about the prompt engineering projects and the way they affect r d process on team and Company level but first let me start with a few words about myself my name is Anastasia petrabini I'm a product manager at twix.com and in the last five years I was managing the development of data science in AI tools and Wix this role gave me the opportunity to see how various data science related projects develop across company in different teams and under different conditions and in the last year I was focused more on generative AI features we developed a tool set for teams and weeks to work efficiently on prompt engineering projects and today I want to share a few insights that we gathered along the way and talk about some common struggles and possible solutions to them first we will talk a bit about uh challenges that r d teams face in big companies when they Implement generative AI features and then we'll talk about implications that prompt Engineering Process hasn't in structure in the process and in the end we'll talk about meeting requirements and assessing risks in front engineering so let's get started The Prompt Engineering in big companies is as complex as any project in big companies but with some overhead even assuming there is no miscommunication and all teams and management are aligned on their goals development with gnai can become a headache for all sides so let's look into it foreign Engineering in big companies is as complex as any project in big companies but it has some additional overhead even if we assume that there is no</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LLp68_FIPJM?t=93" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">1:33</a> miscommunication and all teams in management are aligned with their goals developing with Jenny I can become a headache for all sides let's look how it can happen we start with a simple and bright idea let's develop a gnai feature let's say we want to take some input from user user inputs a topic we produce an email the email will have a subject a email body and signature and the email which will of course match the topic of the user we can come up with some ideas of how to personalize it more but we start clear and simple then we need to answer some questions about our projects how we're going to develop it really fast because we want to be first in the market or we want to be in Pace with the competitors that are trying to implement the same feature in the same time and we understand that this feature is not something that big and it can take some smaller companies just a day or two to go to production and we will need a few weeks to address all our potential concerns then we need to estimate the budget we need to make sure it's more or less precise and it can be problematic especially if we didn't start the prompt engineering and we are not sure how long our instruction will be if we will need to do a few calls to generate the final output it can become complicated and our estimation can be way off then we need to understand how we're addressing the risks that exist in every big company we need to deal with legal and computational and security concerns</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LLp68_FIPJM?t=186" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">3:06</a> we need to make sure that our users data stay safe that we don't produce any harmful content or any potentially misleading information anything that can harm us in all these areas additionally we need to estimate somehow the effort that is going to go into prompt engineering and here is the one of the biggest traps of prompt engineering sometimes the gap between the successful POC of a prompt and the production ready prompt is so huge and so hard to evaluate from the beginning it is very easy to create a simple prompt that will take a topic and produce an email out of it I believe everyone can write it in three minutes and get a decent result but it is so far from a prompt that produces consistently good emails no matter what the user input is and this is what we are trying to achieve and it can be really really difficult and then we need to know which model in which render we're going to choose how am I going to decide which model is the best for our use case how we are going to switch the new vendors if they appear how we're going to react on the new model releases are we going to go with each new version of a new model all these questions require some answer and usually this answer should be company-wide decision which is sometimes hard to make especially if none of the company is a dedicated specialist that</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LLp68_FIPJM?t=279" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">4:39</a> studies large language models in those answers to these questions and sometimes only in the end of all this conversation we arrived after the actually main question what is the value of the feature that we create and how are we going to measure our users interaction with this feature how I go into to measure the impact of this feature on our product how we are going to evaluate if what we did was right and that this feature actually adds something to our product and to our users all this uncertainty can pull teams apart and make it especially difficult to plan the feature while Dev teams are required to make a lot of decisions in the dark the management needs to make sure that the company is reaching the business goals so what can be done on the company level to make things easier and align multiple teams on the best ways to approach such projects first it's always great to know the why and especially why you are developing an AI feature does it add value to your clients does it to the user flow how can we measure the actual input and success of the feature now in answers to these questions help to set the right scope and be reasonable about timing and budget sometimes we just want to be Innovative and get some good publicity but for features that don't have clear user value it's nearly impossible to justify the investment of effort and money other points I'm going to make now will repeat themselves during the presentation so this is how you know there are two main points first all the knowledge and practices that can be generalized should be generalized to</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LLp68_FIPJM?t=373" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">6:13</a> company-wide guidelines it goes for all aspects of risk assessment legal budget planning maybe some end-to-end integration techniques and second all the prompt engineering knowledge that you accumulate is essential to share especially now when the Pronto engineering is a relatively new area you can see how the knowledge ideas and techniques that you accumulate as a company knowledge becomes your main secret weapon in running for the first place in the market and being the first to implement all the features that all your competitors are working on at the same time foreign specifics where exactly does product engineering stand in the process we are all familiar with the usual r d cycle where we have few common steps we start with product and design which usually includes defining the whole flow of the feature maybe writing some technical specs building some mock-ups depends on the product then we send it to the development and in the development we have a few iterations with quality assurance then the product goes to production and hopefully after it we are able to connect a collect some analytics some user data to analyze maybe we have some actual user feedback which then we can take again into the product phase if we need and think about the adjustments of the flow or add some additional features to the existing clouds of course you can imagine that this flow can be very different and depend on on your product and can also change in</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LLp68_FIPJM?t=466" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">7:46</a> different circumstances you can add different phases to it or subtract their faces to it you'll see all are familiar with that sort of making things shorter but we are not talking about it let's try this thing where where does the prompt engineering Step Go we could imagine that the front engineering is just another brick in this uh in this flow that we can put somewhere around the development phase maybe in parallel with development and try to connect it to the final product but as we can see when we start analyze it it actually affects every phase of our product cycle in the beginning when we are working on product and design we already have to be aware of problem engineering and uh maybe do some proof of concept or some test prompts to understand that what we are trying to build is even feasible or we know what are the potential things that we need to solve in the user flow in order to write and use the correct prompt then we'll have to work with front engineering and development stage probably we'll need to validate a few versions of drones try to understand which problems perform better try to experiment with different different flows for example having a few prompt triggered and chained using functions if we are building some agent infrastructure it can become very complex so it can it can actually get as complex As You Wish then we'll have a quality assurance step that we'll need to take</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LLp68_FIPJM?t=559" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">9:19</a> into account The Prompt engineering and different ways to validate problems and to assess them from different perspectives we'll talk a bit about it later and once we are in production trying to to collect some analytics it's important for us to understand not only how users behave but also how prompt performs uh ideally you could collect some inputs and some outputs and also try to understand if the output was good or bad from user's perspective for example your flow can include something that allows user to accept the output of the prompt or discard it so you can know whether the output was good or bad and then you can use it in your analytics and try to improve prompt using the knowledge that you have about unsuccessful inputs and outputs for example you can imagine that the user is generating some creative text and then decides if to use it in their email or in whatever they're building we can have their button like uh use this text or try again and if the user click try again probably it means that the first result wasn't good enough for this user we can take this result uh and try to analyze it and understand why it didn't fit uh what it didn't fit and then maybe we'll be able to improve the prompt so how can we add prompt engineering to</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LLp68_FIPJM?t=655" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">10:55</a> our flow first except that it's not a step on the way it's a flavor of a project because it will affect all stages of the project and shift a bit shift a bit every step change a bit the scope of each step and also change the scope of each team member you'll need to understand how exactly it will affect the team role specifically in your teams who is going to Define which prompts should be developed and what are the requirements to the front who is going to work on front Engineering in the valuation who will analyze the performance in production who is the person responsible to for understanding how you're going to analyze the performance of The Prompt this is the task that is not that trivial and you really need to think in advance on how you're going to evaluate the performance in production now let's try to address the next big question who is actually going to work on front engineering in your team most likely most teams don't have a person dedicated for prompt engineering just yet we can see eventually that this role might appear in some teams but for now usually it's a responsibility that is taken by one of the team members or spread across the team let's see how it can happen in each team specifically so here you have a team which consists of four main characters which is a product manager developer QA engineer and a Content writer these roles are very vague and of course in different teams they might have a bit different definitions but</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LLp68_FIPJM?t=748" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">12:28</a> we'll try to look at at them from the perspective of their strong and weaker sides and see how they can contribute to front engineering on the one hand we have a product manager who can actually affect the feature itself and can do some adjusting not only of the brand but also of the definition of success which can be useful in some cases especially when the project hits the wall also we have a developer who is very strong technically and usually eager to try different from the engineering techniques as good as in finding very complex Solutions can build some architectures that are not available for Less technical people and then you have a QA engineer that can come up with all sorts of tricky use cases to try and can figure out how to break the problem that was carefully built by the product manager and developer before and then we have a creative professional like content writer or marketing professional someone who is really good with words and can assess the quality of the model output in a ways that more technical people usually don't see you can also rely on this person in prompt Engineering in some ways from my experience we often see that people that work with text writing are usually also good in writing tasks for Gen AI models because they know how to work their requirements in</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LLp68_FIPJM?t=841" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">14:01</a> the good and understandable way so they have can have amazing insights on the prompt engineering itself so what does it all mean can we find a person that can take all the responsibility for front engineering probably not we probably will need to share this responsibility among a few people and make sure that we have different steps of prompt engineering and as we mentioned before when we were talking about process and understood that the process with the plant engineering is spread through different steps of r d cycle we'll need to make sure that in the steps of the process different people are working on front and trying to Define it prove it evaluate it and make sure it works well into it let's look at the stages of front engineering we'll start with analyzing the requirements and the most important part here is to convert the requirements that you have for the feature in general do the requirements that you have for prompt input and another in the ideal output it can be something that product manager usually can Define it's good to have additional pair of eyes on it and I suggest taking help from quality assurance engineer or from developer to make sure all requirements are aligned and that you're also assessing some potential edge cases and the next step it's important to create test set and Define evaluation criteria what is a test set if we return to the example with email generation</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LLp68_FIPJM?t=936" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">15:36</a> that the test set will be the set the list of possible inputs that come from the user means the topics for emails that the user create are the potential test set for the prompt that takes the topic as an input and produces that email as an output usually quality assurance engineer will be a good person to come up with all sorts of possible input and also take into account some positive scenarios some unpredicted cases some potentially harmful inputs and so on also it's good to have content writer on this step to try to come up with some creative ideas for the text and also they can work together to try and understand the evaluation criteria evaluation criteria is something that is derivated from requirements and also from General understanding of what the output text should be you can evaluate if the text is good by its content by its style if the format is right and so on we will talk about it in the next chapter and the next step is creating actually The Prompt version The Prompt engineering itself here you can first of all I suggest that different people in your team will try to build their prompt uh I think it can be an interesting experience for person in every role in your team</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LLp68_FIPJM?t=1029" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">17:09</a> but usually it makes sense to have here at least some technical owner and some someone who is good with content writing and try to make these people collaborate and build one or few versions of the prom that you want to try and then try this prompt with the test set that you created in the previous step after you generated lots of results you will need to go over them and evaluate again sometimes the evolution criteria are rather Technical and they can be at least partially automated or can be checked by the developers themselves but sometimes especially if it's a creative text you will need a subjective manual evaluation by a Content writer or other language specialist in the quality assurance engineer to sum all this up it's important to say that we need to include different team members in the process and make sure that we include everyone including non-technical people because they can bring a lot to the table and they can have a lot of creative overview and a lot of value when looking at the front outputs we need to make sure that we split our front Engineering Process into parts and don't double this one big step on our flow and that we split small steps in front engineering between different team members and design ownership for each step separately it's also good to have two pairs of eyes in each step and make</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LLp68_FIPJM?t=1123" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">18:43</a> sure that different things are evaluated both from Technical and from the language perspective and of course as I mentioned before it's still important to share the work and the knowledge and make sure that you give access to prompt engineering to all your team members and allow them to experiment and develop after we discuss the process of frontal Engineering in the team structure from prompt engineering it's time to talk about requirements and risks a bit more and also dive a bit deeper into evaluation and deciding whether the product is ready for production let's return for a second to our interactive process in front engineering slide we started here with Saint we need to analyze requirements first and understand what's going to be prompt input and output if we go into detail here we want to make sure that we are building a prompt that takes just the right amount of information to bring user value it means that we don't want to bring into the prompt everything that we know about the user but we also want to make sure that we give in all the information that is needed to produce a meaningful output then it's time to fi uh to formalize our requirements and structure them a bit better on the one hand we have very formal and strict requirements for example we have length requirement what does it mean if we are trying to get an output which is an email it will probably mean that the subject will be one liner it probably will be one short sentence and then there will be one two three paragraphs of body and</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LLp68_FIPJM?t=1216" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">20:16</a> then there will be some structured signature after the email it brings us to the next requirement which is the format the format should allow us to easily parse the output it should be also very consistent so you can be sure that every time model outputs in email you know where is the subject and where is the button where is the signature the form and consistency can become a big struggle when you're trying to Output a complex formats and trying to accomplish many tasks within one prompt then there can be some technical language requirements if you're trying to Output content in specific language or manipulate languages that you're using if you are trying to generate code or do such tasks you might have a very specific language requirements and then you might need to verify the factual correctness of output why do I say that it's not something mandatory it really depends on your use case sometimes you allow model to go wild with creativity and it's something that is actually desirable for the output but sometimes it's really important to make sure that the model will not output anything that can be but even potentially misleading or incorrect or outdated especially when it's something that is supposed to help users within your system if you're building some support support chatbot or something like that some uh something that retrieves information about your company and helps your clients you really want it to be very up to date with all the correct</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LLp68_FIPJM?t=1309" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">21:49</a> information and not link into the answers anything that is not curated by your company and then you have a whole bunch of user experience and style requirements that touch more of the creativity part of the output sometimes when you are trying to create some something uh more creative for users for example outputting some text maybe as I said email or maybe it's a greeting card so poem I don't know anything like that you might want to generate multiple outputs for the same input and allow user to select from uh from some options and in this case you will need the results to be really different but they still need to maintain the the structure the format that that you defined on the previous step so it can be really challenging to make the model creative but still stick to some predefined format it's something that you will have to figure out with your prompt engineering or other techniques then you will need to make sure that the tone of voice matches what you expect it's not necessarily some pre-existing tone of voice like let's say official or funny or casual or whatever it can be also tone of voice very specific for your company some terminology that you prefer to use some words that you are trying to avoid some certain way of addressing your client can be very</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LLp68_FIPJM?t=1405" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">23:25</a> important for your company especially if you're building different tools to interact with uh with your product you probably want all these tools to be aligned in the way they talk to the clients and it can be become a very uh very serious and also very expensive requirement and it might require a lot of prompt engineering and then you have General creativity uh sometimes you might notice that the answers become somewhat repetitive you'll start noticing certain patterns of the of the outputs I think it's something that we will see more and more but in general there are different ways to make sure that model doesn't pick the first most probable answer it because a bit beyond but it's also something that you want to keep track of and evaluate and then you have a few risks that you want to address I put them in three groups but of course they can be some more specific things and in each of these groups you will find actually much more concerns that I pointed out here but just to give some overview there are security concerns that sometimes are Technical and sometimes a model related when you have some scenarios to abuse the whole system and repurpose The Prompt for something else uh there are front injections uh there are different ways to actually get the initial raw prompt that you that you have in the and</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LLp68_FIPJM?t=1501" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">25:01</a> actually steal it there are repetitional concerns uh that which I briefly mentioned before when we we can see that the model can output some information that doesn't help us in a reputational sense it can be misleading information about our company it might be some information about our competitors it can be even talking about something potentially controversial that we don't want to highlight is a part of our service and additionally it's all sorts of legal concerns that largely intersect with rotational and security concerns we need to make sure that we're treating the data of our users really carefully that we are still gdpr compliant no matter what we do it might mean that we need to prevent sending the user data to um to some third-party llm models it might mean that we need to review all the inputs and outputs for all sorts of sensitive data or harmful content or misleading information uh all these things usually are very common for all the projects that you have across company so legal security interpretational guidelines are generally something that you can share between teams and uh probably some team can come up with this recommendation and just spread them to other teams but in the end what should happen is that after assessing all the</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LLp68_FIPJM?t=1595" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">26:35</a> requirements and all the risk you should come up with a evaluation criteria list evaluation criteria will be just something like a checklist of the things that you want to validate for each output for each prompt version as you see here we start with some formal requirements for the lengths and the format of the text and the factual correctness and then we move to creativity and style and then we start addressing risk for example checking if the generated content was harmful and we can add all the validations forces and different risks if you have a test set as I mentioned before a set of potential user inputs you have a test set big enough and diverse enough that includes all sorts of possible inputs that can lead to generating misleading and harmful content or doing something unexpected you will be able to validate how often something happens that shouldn't happen and you might think how you're going to to mitigate it sometimes you will add some additional validation on top just to filter the harmful outputs sometimes you would prefer to change your prompt to make sure that you avoid the situations whatsoever it very depends on the on the specific use case and after you created a version of prompt that generates the outputs that passed most of your checks and you know how you're</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LLp68_FIPJM?t=1690" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">28:10</a> going to deal with uh all the things that don't pass your checks then you're good to go also good thing to keep in mind is that there is a certain percentage of failure that is implied models are unpredictable in some uh sometimes often unpredictable but sometimes the failures are very significant in you need to understand what is the percentage of failure that you are going to live with and what you're going to do about these failures sometimes it's enough just to show an error message to user sometimes you can retwine the background sometimes you can just not show anything it will also okay redirect user to some alternative rule-based flow that is much more reliable but maybe not as exciting and after that you can say that you have some robust solution that works 97 of cases and then three percent of cases you are doing something else it's also okay and it should be a way to go so with all that said still can we ever be ready for production yes if you invest in preparing a good test set and then you really think about the evolution criteria they're going to to apply to each of the outputs that you are really going to test each prompt version and when saying test each front version I mean testing every change also in the settings of the prompt because the same prompt with the temperature 0.5 and the temperature one at two different fronts with totally different outputs in</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/LLp68_FIPJM?t=1782" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">29:42</a> totally different expectations then it's important to plan fallbacks no matter what the model will fail sometimes and you need to know what's going to happen to user when it's once it fails then last but not least it's important always to keep in mind how you're going to measure how users uh actually use your feature if they like the outputs if you know why they don't like the outputs if you have a way to improve based on the feedback from the users if you know how to estimate if the feature improves something for the general flow in your product these are all things that you need to know how to answer in order to be ready to work for production and to say that your feature is a part of your product right now and you have ai in your product finally thank you that's it for my session and now it's time for the questions if you have any</p></div></details>
+</div><!--//card-->
+          <div class="card-footer text-muted">
+          </div>
+        </div><!--//card-->
+      </div><!--//col--> 
+
+    </div><!--//row-->
+  <div class="text-center mt-4 mb-2">
+    <a class="btn btn-secondary btn-lg" href="./">Full lineup and tickets</a>
+  </div>
+  </div><!--//container-->
+
+</section><!--//speakers-section-->
+
+
+
+<section id="sponsors-section" class="sponsors-section section">
+  <div class="container">
+    <h3 class="section-heading text-center mb-3">Sponsors &amp; Partners</h3>
+    <div class="section-intro text-center single-col-max mx-auto mb-5">Want to become a sponsor? Get in touch!</div>
+    <div class="row logos justify-content-center">
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://arato.ai/" target="_blank"><img src="../sponsors/arato.png" style="--trim:33%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.comet.com/" target="_blank"><img src="../sponsors/comet.png" style="--trim:31%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.skool.com/ai-productivity-hub/about" target="_blank"><img src="../sponsors/aiproductivityhub.png" style="--trim:27%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.prompthub.us/" target="_blank"><img src="../sponsors/prompt-hub.png" style="--trim:39%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://packtpub.com/" target="_blank"><img src="../sponsors/packt.png" style="--trim:38%" alt=""></a></div>
+      
+    </div><!--//row-->
+    <div class="sponsors-cta text-center pt-5"><a class="btn-primary btn btn-lg" href="mailto:hello@promptengineering.rocks">Become A Sponsor</a></div>
+  </div><!--//container-->
+</section><!--//sponsors-section-->
+
+
+
+
+
+
+
+<footer class="footer py-5 theme-bg-primary">
+    <div class="container text-center">
+
+        <ul class="social-list list-inline mb-4">
+            <li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+            <li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+        </ul>
+
+    </div><!--//container-->
+</footer>
+
+
+<!-- Javascript -->
+<script src="/assets/plugins/popper.min.js"></script>
+<script src="/assets/plugins/bootstrap/js/bootstrap.bundle.js"></script>
+<script src="/assets/plugins/smoothscroll.min.js"></script>
+<script src="/assets/plugins/gumshoe/gumshoe.polyfills.min.js"></script>
+<script src="/assets/js/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Prompt Engineering Conference - Online, October 16, 2023</title>
+	<link rel="canonical" href="https://promptengineering.rocks/2023-online/Eric_Allen_Doxel_Rapid_Prototyping_with_AI">
+	<!-- link previews: _build/og_images.py -->
+	<meta property="og:title" content="Prompt Engineering Conference - Online - October 16, 2023">
+	<meta property="og:description" content="The world&#x27;s first conference about prompt engineering. Probably the most exciting prompt engineering conference in Online!">
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://promptengineering.rocks/2023-online/Eric_Allen_Doxel_Rapid_Prototyping_with_AI">
+	<meta property="og:site_name" content="Prompt Engineering Conference">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:image" content="https://promptengineering.rocks/og/aff95993d566682a.jpg">
+	<meta property="og:image:secure_url" content="https://promptengineering.rocks/og/aff95993d566682a.jpg">
+	<meta property="og:image:type" content="image/jpeg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="600">
+	<meta property="og:image:alt" content="Prompt Engineering Conference - Online - October 16, 2023">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:site" content="@PromptEngConf">
+	<meta name="twitter:creator" content="@PromptEngConf">
+	<meta name="twitter:title" content="Prompt Engineering Conference - Online - October 16, 2023">
+	<meta name="twitter:description" content="The world&#x27;s first conference about prompt engineering. Probably the most exciting prompt engineering conference in Online!">
+	<meta name="twitter:image" content="https://promptengineering.rocks/og/aff95993d566682a.jpg">
+	<meta name="twitter:image:alt" content="Prompt Engineering Conference - Online - October 16, 2023">
+
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Prompt Engineering Conference conference">
+
+	<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+	<link rel="manifest" href="./assets/site.webmanifest">
+
+	<!-- Google Font -->
+	<link href="https://fonts.googleapis.com/css?family=Montserrat:600,700,800|Roboto:300,400,700&display=swap" rel="stylesheet">
+
+	<!-- FontAwesome JS-->
+	<script defer src="/assets/fontawesome/js/all.min.js"></script>
+
+	<!-- Theme CSS -->
+	<link id="theme-style" rel="stylesheet" href="assets/css/theme.css">
+
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Monoton&display=swap" rel="stylesheet">
+
+
+
+<!-- Twitter conversion tracking base code -->
+<script>
+	!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+	},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+	a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+	twq('config','');
+	</script>
+	<!-- End Twitter conversion tracking base code -->
+	
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TJD11HYWN5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-TJD11HYWN5');
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id="></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', '');
+</script>
+
+<style>
+	.tinted {
+		box-shadow: 0 3000px rgba(30, 30, 90, 0.7) inset;
+	}
+	.retro {
+		font-family: 'Monoton', sans-serif;
+	}
+	.logo {
+		color: white;
+		font-weight: 400;
+	}
+	.logo img {
+		max-width: 400px;
+		height: auto;
+	}
+	.theme-bg-primary {
+		background: #6b40d8;
+	}
+	.hero-block .social-list li, footer .social-list li {
+		font-size: 1.75rem;
+	}
+	.hero-block .social-list li a, footer .social-list li a {
+		color: white;
+		text-decoration: none;
+	}
+	.hero-block .social-list li a:hover, footer .social-list li a:hover {
+		color: white;
+		text-decoration: none;
+	}
+	html {
+		scroll-behavior: smooth;
+	}
+	section[id] {
+		scroll-margin-top: 70px;
+	}
+	#home {
+		scroll-margin-top: 70px;
+	}
+	.hero-cta a, .hero-cta a:hover { text-decoration: none; }
+	:root {
+		--brand: #6b40d8;
+		--brand-light: color-mix(in srgb, #6b40d8 70%, white);
+		--brand-lighter: color-mix(in srgb, #6b40d8 45%, white);
+		--brand-lightest: color-mix(in srgb, #6b40d8 15%, white);
+		--brand-pale: color-mix(in srgb, #6b40d8 10%, white);
+		--brand-dark: color-mix(in srgb, #6b40d8 100%, black 20%);
+		--brand-darker: color-mix(in srgb, #6b40d8 100%, black 35%);
+	}
+</style>
+
+
+<body>
+	<header id="header" class="header fixed-top">
+		<div class="branding">
+			<div class="container-fluid">
+				<nav class="main-nav navbar navbar-expand-lg">
+					<div class="site-logo"><a href="index.html">
+                        <!-- <img class="logo-icon" src="assets/images/logo-white.svg" alt="logo"></a> -->
+                    </div>
+
+					
+
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+
+					<div id="navigation" class="navbar-collapse collapse  justify-content-lg-end me-lg-3">
+						
+						<ul class="nav navbar-nav">
+
+							<li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+							
+							<li class="nav-item"><a class="nav-link" href="index.html#schedule">Schedule</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#speakers">Speakers</a></li>
+							
+							<li class="nav-item"><a class="nav-link" href="index.html#playlist">Playlist</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#sponsors">Sponsors</a></li>
+						</ul><!--//nav-->
+						
+					</div><!--//navabr-collapse-->
+
+				</nav><!--//main-nav-->
+
+			</div><!--//container-->
+		</div><!--//branding-->
+	</header><!--//header-->
+
+	
+	<div id="home" class="hero-block">
+		<div id="hero-carousel" class="hero-carousel carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+			<div class="carousel-inner">
+				
+				<div class="carousel-item tinted active" style="background:url('../photos/pec-1.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-2.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-3.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-4.jpg') no-repeat center; background-size: cover;"></div>
+				
+			</div>
+
+		</div>
+		<div class="container">
+			<div class="hero-text-block text-center" style="max-width: 100%;">
+				<h1 class="logo"><img src="assets/images/logo-token.png" alt="Prompt Engineering Conference" style="max-width: 100%; height: auto;"></h1>
+				
+				<h2 class="text-white">Learn how to interact with the most advanced AI on our planet</h2>
+				<h3 class="text-white"><i class="far fa-calendar-alt me-2"></i>October 16, 2023 <i class="fas fa-map-marker-alt mx-2"></i>Online</h3>
+				<div class="hero-cta mt-5">
+					
+					<a class="btn btn-secondary btn-lg" href="https://www.youtube.com/playlist?list=PLQEYbmzcCfpe-3GLDTtwvfF6MpjLVVFZ1" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="white" style="vertical-align:middle;margin-right:6px"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1C4.5 20.5 12 20.5 12 20.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>Playlist</a>
+					
+					
+			    </div>
+					<ul class="social-list list-inline mt-4">
+						<li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+						<li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+					</ul>
+				
+			</div><!--//hero-text-block-->
+		</div><!--//container-->
+
+	</div><!--//hero-block-->
+	
+
+	<div class="stats-block theme-bg-primary text-white py-4 text-center">
+		<div class="container">
+			<div class="row">
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">1</div>
+						<div class="unit">Day</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">30+</div>
+						<div class="unit">Speakers</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">2</div>
+						<div class="unit">Tracks</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">250+</div>
+						<div class="unit">Attendees</div>
+					</div><!--//item-->
+				</div><!--//col-->
+			</div>
+		</div><!--//container-->
+	</div><!--//stats-block-->
+
+
+<!-- CONTENT -->
+
+
+<style>
+  .talk-content .desc p,
+  .talk-content .desc li {
+    text-align: justify;
+    line-height: 1.75;
+    color: #444;
+    font-size: 0.95rem;
+  }
+  .talk-content .desc {
+    padding-bottom: 0.25rem;
+  }
+  /* Phones: speaker card and abstract stack full width; justified text leaves rivers in a narrow column */
+  @media (max-width: 767.98px) {
+    .talk-content .desc p,
+    .talk-content .desc li { text-align: left; }
+    .talk-speaker .card-img-top { max-width: 320px; margin: 0 auto; }
+  }
+</style>
+
+<section id="speakers-section" class="speakers-section section">
+  <div class="container">
+    <h1 class="section-heading text-center mb-3">Rapid Prototyping with AI</h1>
+    <div class="row">
+
+      <div class="col-12 col-md-4 col-lg-3 mb-4" style="align-self:start;">
+        <div class="card rounded-0 talk-speaker">
+          <img src="../speakers/Eric Allen.png" class="card-img-top rounded-0" alt="">
+          <div class="card-body">
+            <h5 class="card-title mb-2">Eric Allen</h5>
+            <div class="card-text mb-3">
+              <div class="meta">Doxel</div>
+            </div><!--//card-text-->
+          </div><!--//card-->
+          <div class="card-footer text-muted">
+            <ul class="social-list list-inline mb-0">
+              
+              <li class="list-inline-item"><a  href="https://www.linkedin.com/in/allenericr/"><i class="fab fa-linkedin-in fa-fw"></i></a></li>
+              
+              
+            </ul><!--//social-list-->
+          </div>
+        </div><!--//card-->
+      </div><!--//col-->
+
+      <div class="col-12 col-md-8 col-lg-9 mb-4">
+        <div class="card rounded-0 talk-content">
+          <div class="card-body">
+
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Abstract</h5>
+                <p><p>ChatGPT can help you brainstorm. GitHub's Copilot can be a great rubber duck for your codebase. But, what if you want to build something new?</p>
+<p>In this talk we'll explore how to leverage current tooling to explore open source models, quickly spin up a model with a persona and instructions, and even build out an MVP with the help of a bot empowered with the ability to write and execute code.</p>
+<p>You'll learn about some exciting new tools as well as some tips and tricks for prototyping your next idea using language models.</p></p>
+              </div>
+              <div class="desc p-2 p-lg-3">
+                <p></p>
+              </div>
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Bio</h5>
+                <p><p>Eric Allen is a full-stack software engineer specializing in applied AI and LLM systems. With 15+ years of experience, he has built and shipped products from early-stage startups to enterprise-scale platforms.</p></p>
+              </div>
+
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Video</h5>
+                <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
+                  <iframe src="https://www.youtube.com/embed/hC-28WmlZRk" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+              </div>
+              
+
+          
+<details class="tx-fold" style="margin:.25rem .75rem .5rem;font-size:.75rem;color:#8a919c;"><summary style="cursor:pointer;opacity:.75;">Transcript</summary><div lang="en" style="max-height:20rem;overflow:auto;margin-top:.5rem;font-size:.85rem;line-height:1.55;"><p style="margin:0 0 .6em;"><a href="https://youtu.be/hC-28WmlZRk?t=0" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">0:00</a> today we're going to be talking about rapid prototyping which some folks Define as the creation of a model that will eventually be discarded rather than becoming part of the final delivered software but as many of you who've worked in software probably know things that we think shouldn't end up in production very often end up in production so I think it makes more sense to Define it as taking an idea and getting it to an MVP as efficiently economically and effectively as possible so to me rapid prototyping isn't something that you're just going to throw away completely it's something you're hoping to refactor and polish and maybe use again and today we're specifically going to be talking about rapid prototyping AI applications while using some AI tools and specifically some tools that you can run locally for free even on a MacBook Pro from 2012 that is stuck on Mac OS 1015 and apologies in advance for the low quality of some of these demo Clips this poor little laptop which is burning up trying to run some of this stuff and also record the screen at the same time hey there my name is Eric I'm a developer app to get a datadog and I've been having a lot of fun in the AI space lately that's the AI version of bits our logo by the way I love my doggo judge and my fiance Priyanka we'd love to travel and I love to cook and I also love board games and tabletop role-playing games like dungeon the dragons so I thought it'd be fun to prototype an AI app aimed at helping dungeon Masters refer to rules sling some dice quickly described events and name places people things and whatever else you might need to know naming while running a campaign and we're going to run through a few layers of the stack here and discuss</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/hC-28WmlZRk?t=92" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">1:32</a> things you can run locally for free to prototype similar applications Beyond a basic chat UI we'll also have serverless function that accepts our prompts and can stream back responses to that UI we'll have a locally running Vector database that we can use to augment our bot with information from The Real World in this case we'll be looking things up in the 5th edition Systems reference document or SRD for short which is sort of like the open source core rules for DND 5th edition and they've also have a quantized large language model running locally and responding to our prompts using a retrieval augmented generation or rag strategy powered by that Vector database because I want to make sure that you know that anyone can do this I'm going to be avoiding the most popular language for your applications Python and doing the whole thing in typescript the JavaScript ecosystem is definitely lagged behind python in terms of the AI space but it's still incredibly easy to spin up an application locally and validate your ideas a couple of quick disclaimers so nobody gets too mad at me while you watch this I'm not an AI expert I'm just a dude with a lot of curiosity probably too much time and I like to play around with stuff I will be simplifying things I don't think a deep understanding is necessary for what we're talking about today so I've simplified some stuff to make it easier to talk about and hopefully more enjoyable to listen to I might anthropomorphize I know logically these language models are just programs doing with programs too but sometimes what they can do is pretty interesting and the last one I had to speed up some of these recordings because a machine thistled can be really slow to generate some of this output and I've got a very limited amount of time</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/hC-28WmlZRk?t=184" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">3:04</a> to talk to your day so I can't wait for it to actually take the full amount of time if you were running the same stack on a modern MacBook Pro it will be impressively fast I promise you now that that's all out of the way let's get into the fun stuff and take a look at some of the tools that we're going to use today to quickly scaffold iterate and develop our prototypes the first one we're going to talk about is olama which is a really really cool service that lets you install modify and run large language models on your local machine and you define them in a syntax kind of like this which looks a lot like a Docker file and that allows you to modify and create your own version of a model with its own system prompt and then you can chat with it all on your local machine without sending out anything to any third-party servers that brings us to the first rapid prototyping tip that I have for you actually that's a mouthful so let's just call them prototyps there are so many models out there like seriously a staggering amount of them and not every model is suited to every task you might find the general purpose model gives you a good enough idea for your prototype but if you're focused on something like code generation you might want to explore the code specific models these local models especially the heavily quantized ones might need some serious tweaking to the system prompt in settings like temperature which dictates how creative the model is to get them to respond correctly you will need to play around with this and here's a tip if you're on a low powered Hardware which I guess I'm going to call a low tip the 7 billion parameter V3 of orca mini which is based on llama 2 works surprisingly well on low-powered devices everything you've seen on my 2012 MacBook Pro there has been powered by orca mini 7B V3 two</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/hC-28WmlZRk?t=279" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">4:39</a> other tools that make use of here are the versal aisdk and Link Chain versus aisdk is going to help us have a nice streaming UI for our chat interface integrates really well with react next.js things like that and then Lane chain is going to help us with actually retrieving information from our Vector database and in our case that Vector database is going to be chroma which is an open source Vector database that you can run in a Docker container locally and let's quickly just talk about how a vector database works and how this sort of retrieval augmented setup we're going to use Works in practice we'll start with our document which is markdown and this one is a representation of the goblin stat block and that document gets broken down into manageable chunks that we're able to convert into vectors and then store in our database and they look something like this and those get broken into tokens like this and tokens get converted into IDs which is how the model internally understands what different words are and you end up with a big array of a bunch of those chunks broken down intokens and then each of those tokens gets broken down into vectors and that is what we're going to be storing in our database along with the document content and some metadata about where this information came from so when your user comes by to ask a question like how many hit points do goblins have that gets broken into tokens which get turned into their IDs and then vectorized then your database query Compares those to the vectors already</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/hC-28WmlZRk?t=372" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">6:12</a> stored in the database and returns any documents that have a right amount of overlap based on different algorithms that are way outside the realm of my understanding and you can take the content from those and inject them into your system prompt and that's what you log into generation in a nutshell that brings us to our next prototype you don't need to load up every possible document and generate embeddings for it just pipe in a few and test against those for general idea of how things will work you'll probably want to work on some more advanced and logical chunking strategies for production anyway and you'll just waste a bunch of time generating embeddings that you're probably going to throw away which also gives us another low tip just load in one or two very short documents if you're on low-powered stuff it can take a really long time to generate embeddings on low-powered hardware and also super low tip don't try to run your vector DBS Docker container to insert the beddings directly after you generate them just write them out to disk and do that part later because if both of those are running at the same time your computer will have a very bad day now you might have seen Bots that can do all sorts of fun stuff like make API requests and that's generally considered a function in the openai world or Plugin if you're using Tech gpt's UI or a tool if you're in the lane chain ecosystem and if you're running a pretty large capable model that's definitely how you should approach it but if your rabbit prototyping on Old Hardware like this you should just fake it wire up some magic command that tells your chat endpoint to execute your function and then you can hook that up to a real tool or function or whatever the system you're in happens to be calling it at the time your more advanced model can actually call later</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/hC-28WmlZRk?t=463" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">7:43</a> and that's what I did with the dice rolling mechanic here 's another Proto tip if you have a tiny local model or one that just doesn't seem to want to handle function calling like one of the open AI models just sidestep the issue and hack in your own handling of it with some magic string prefix in my experience defining function calls and tools you'll need to spend a good bit of time refining your prompt and function description just to make sure the model even uses them correctly and if this thing is worth pursuing you can just wire up the same function that your magic string invokes to the model's function calling when it's time to move beyond your local environment you can find all the code powering this bat which I called guyax AI in the GitHub repo this URL the QR code will take you there too and I'll give you just a few seconds in case you want to scan it Before I Let You Go I'd love to introduce you to one more thing actually scratch that two more things the first is called open interpreter and it lives in your terminal where it can write and execute code help you run scripts and call those programs with weird arguments a choice forget I'm looking at you tar ffmpeg and git it's even capable of doing something that I've never felt very good at data analysis you can have it generate data frames and give you code to inject into your jupyter notebooks and there's even some experimental support in API for running it in notebooks directly I use it to generate and run little scripts and scaffold out projects all the time in the last two I'd like to leave you</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/hC-28WmlZRk?t=556" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">9:16</a> with is a bit of a plug for an open source project that I created if you're an obsidian user that's a markdown note-taking app and you've ever wanted the ability to search tag and archive your chats as well as test out other system prompts forget responses to try out rewording your prompts or hotspot models in the middle of your conversation my AI research assistant tool for obsidian lets you do all of that and a little bit more use a QR code and short link that will take you to the GitHub repo you can also find it in the obsidian plugin directory thank you so much for your time</p></div></details>
+</div><!--//card-->
+          <div class="card-footer text-muted">
+          </div>
+        </div><!--//card-->
+      </div><!--//col--> 
+
+    </div><!--//row-->
+  <div class="text-center mt-4 mb-2">
+    <a class="btn btn-secondary btn-lg" href="./">Full lineup and tickets</a>
+  </div>
+  </div><!--//container-->
+
+</section><!--//speakers-section-->
+
+
+
+<section id="sponsors-section" class="sponsors-section section">
+  <div class="container">
+    <h3 class="section-heading text-center mb-3">Sponsors &amp; Partners</h3>
+    <div class="section-intro text-center single-col-max mx-auto mb-5">Want to become a sponsor? Get in touch!</div>
+    <div class="row logos justify-content-center">
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://arato.ai/" target="_blank"><img src="../sponsors/arato.png" style="--trim:33%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.comet.com/" target="_blank"><img src="../sponsors/comet.png" style="--trim:31%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.skool.com/ai-productivity-hub/about" target="_blank"><img src="../sponsors/aiproductivityhub.png" style="--trim:27%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.prompthub.us/" target="_blank"><img src="../sponsors/prompt-hub.png" style="--trim:39%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://packtpub.com/" target="_blank"><img src="../sponsors/packt.png" style="--trim:38%" alt=""></a></div>
+      
+    </div><!--//row-->
+    <div class="sponsors-cta text-center pt-5"><a class="btn-primary btn btn-lg" href="mailto:hello@promptengineering.rocks">Become A Sponsor</a></div>
+  </div><!--//container-->
+</section><!--//sponsors-section-->
+
+
+
+
+
+
+
+<footer class="footer py-5 theme-bg-primary">
+    <div class="container text-center">
+
+        <ul class="social-list list-inline mb-4">
+            <li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+            <li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+        </ul>
+
+    </div><!--//container-->
+</footer>
+
+
+<!-- Javascript -->
+<script src="/assets/plugins/popper.min.js"></script>
+<script src="/assets/plugins/bootstrap/js/bootstrap.bundle.js"></script>
+<script src="/assets/plugins/smoothscroll.min.js"></script>
+<script src="/assets/plugins/gumshoe/gumshoe.polyfills.min.js"></script>
+<script src="/assets/js/main.js"></script>
+
+</body>
+</html>

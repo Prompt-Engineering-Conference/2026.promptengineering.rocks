@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Prompt Engineering Conference - Online, October 16, 2023</title>
+	<link rel="canonical" href="https://promptengineering.rocks/2023-online/Rory_Preddy_Microsoft_Semantic_Kernel_Teaching_AI_to_Not_Just_Repeat__But_Complete">
+	<!-- link previews: _build/og_images.py -->
+	<meta property="og:title" content="Prompt Engineering Conference - Online - October 16, 2023">
+	<meta property="og:description" content="The world&#x27;s first conference about prompt engineering. Probably the most exciting prompt engineering conference in Online!">
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://promptengineering.rocks/2023-online/Rory_Preddy_Microsoft_Semantic_Kernel_Teaching_AI_to_Not_Just_Repeat__But_Complete">
+	<meta property="og:site_name" content="Prompt Engineering Conference">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:image" content="https://promptengineering.rocks/og/aff95993d566682a.jpg">
+	<meta property="og:image:secure_url" content="https://promptengineering.rocks/og/aff95993d566682a.jpg">
+	<meta property="og:image:type" content="image/jpeg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="600">
+	<meta property="og:image:alt" content="Prompt Engineering Conference - Online - October 16, 2023">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:site" content="@PromptEngConf">
+	<meta name="twitter:creator" content="@PromptEngConf">
+	<meta name="twitter:title" content="Prompt Engineering Conference - Online - October 16, 2023">
+	<meta name="twitter:description" content="The world&#x27;s first conference about prompt engineering. Probably the most exciting prompt engineering conference in Online!">
+	<meta name="twitter:image" content="https://promptengineering.rocks/og/aff95993d566682a.jpg">
+	<meta name="twitter:image:alt" content="Prompt Engineering Conference - Online - October 16, 2023">
+
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Prompt Engineering Conference conference">
+
+	<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+	<link rel="manifest" href="./assets/site.webmanifest">
+
+	<!-- Google Font -->
+	<link href="https://fonts.googleapis.com/css?family=Montserrat:600,700,800|Roboto:300,400,700&display=swap" rel="stylesheet">
+
+	<!-- FontAwesome JS-->
+	<script defer src="/assets/fontawesome/js/all.min.js"></script>
+
+	<!-- Theme CSS -->
+	<link id="theme-style" rel="stylesheet" href="assets/css/theme.css">
+
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Monoton&display=swap" rel="stylesheet">
+
+
+
+<!-- Twitter conversion tracking base code -->
+<script>
+	!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+	},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+	a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+	twq('config','');
+	</script>
+	<!-- End Twitter conversion tracking base code -->
+	
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TJD11HYWN5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-TJD11HYWN5');
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id="></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', '');
+</script>
+
+<style>
+	.tinted {
+		box-shadow: 0 3000px rgba(30, 30, 90, 0.7) inset;
+	}
+	.retro {
+		font-family: 'Monoton', sans-serif;
+	}
+	.logo {
+		color: white;
+		font-weight: 400;
+	}
+	.logo img {
+		max-width: 400px;
+		height: auto;
+	}
+	.theme-bg-primary {
+		background: #6b40d8;
+	}
+	.hero-block .social-list li, footer .social-list li {
+		font-size: 1.75rem;
+	}
+	.hero-block .social-list li a, footer .social-list li a {
+		color: white;
+		text-decoration: none;
+	}
+	.hero-block .social-list li a:hover, footer .social-list li a:hover {
+		color: white;
+		text-decoration: none;
+	}
+	html {
+		scroll-behavior: smooth;
+	}
+	section[id] {
+		scroll-margin-top: 70px;
+	}
+	#home {
+		scroll-margin-top: 70px;
+	}
+	.hero-cta a, .hero-cta a:hover { text-decoration: none; }
+	:root {
+		--brand: #6b40d8;
+		--brand-light: color-mix(in srgb, #6b40d8 70%, white);
+		--brand-lighter: color-mix(in srgb, #6b40d8 45%, white);
+		--brand-lightest: color-mix(in srgb, #6b40d8 15%, white);
+		--brand-pale: color-mix(in srgb, #6b40d8 10%, white);
+		--brand-dark: color-mix(in srgb, #6b40d8 100%, black 20%);
+		--brand-darker: color-mix(in srgb, #6b40d8 100%, black 35%);
+	}
+</style>
+
+
+<body>
+	<header id="header" class="header fixed-top">
+		<div class="branding">
+			<div class="container-fluid">
+				<nav class="main-nav navbar navbar-expand-lg">
+					<div class="site-logo"><a href="index.html">
+                        <!-- <img class="logo-icon" src="assets/images/logo-white.svg" alt="logo"></a> -->
+                    </div>
+
+					
+
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+
+					<div id="navigation" class="navbar-collapse collapse  justify-content-lg-end me-lg-3">
+						
+						<ul class="nav navbar-nav">
+
+							<li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+							
+							<li class="nav-item"><a class="nav-link" href="index.html#schedule">Schedule</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#speakers">Speakers</a></li>
+							
+							<li class="nav-item"><a class="nav-link" href="index.html#playlist">Playlist</a></li>
+							<li class="nav-item"><a class="nav-link" href="index.html#sponsors">Sponsors</a></li>
+						</ul><!--//nav-->
+						
+					</div><!--//navabr-collapse-->
+
+				</nav><!--//main-nav-->
+
+			</div><!--//container-->
+		</div><!--//branding-->
+	</header><!--//header-->
+
+	
+	<div id="home" class="hero-block">
+		<div id="hero-carousel" class="hero-carousel carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+			<div class="carousel-inner">
+				
+				<div class="carousel-item tinted active" style="background:url('../photos/pec-1.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-2.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-3.jpg') no-repeat center; background-size: cover;"></div>
+				
+				<div class="carousel-item tinted " style="background:url('../photos/pec-4.jpg') no-repeat center; background-size: cover;"></div>
+				
+			</div>
+
+		</div>
+		<div class="container">
+			<div class="hero-text-block text-center" style="max-width: 100%;">
+				<h1 class="logo"><img src="assets/images/logo-token.png" alt="Prompt Engineering Conference" style="max-width: 100%; height: auto;"></h1>
+				
+				<h2 class="text-white">Learn how to interact with the most advanced AI on our planet</h2>
+				<h3 class="text-white"><i class="far fa-calendar-alt me-2"></i>October 16, 2023 <i class="fas fa-map-marker-alt mx-2"></i>Online</h3>
+				<div class="hero-cta mt-5">
+					
+					<a class="btn btn-secondary btn-lg" href="https://www.youtube.com/playlist?list=PLQEYbmzcCfpe-3GLDTtwvfF6MpjLVVFZ1" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="white" style="vertical-align:middle;margin-right:6px"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1C4.5 20.5 12 20.5 12 20.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>Playlist</a>
+					
+					
+			    </div>
+					<ul class="social-list list-inline mt-4">
+						<li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+						<li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+						<li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+					</ul>
+				
+			</div><!--//hero-text-block-->
+		</div><!--//container-->
+
+	</div><!--//hero-block-->
+	
+
+	<div class="stats-block theme-bg-primary text-white py-4 text-center">
+		<div class="container">
+			<div class="row">
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">1</div>
+						<div class="unit">Day</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">30+</div>
+						<div class="unit">Speakers</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">2</div>
+						<div class="unit">Tracks</div>
+					</div><!--//item-->
+				</div><!--//col-->
+				<div class="col-6 col-md-3">
+					<div class="item">
+						<div class="number">250+</div>
+						<div class="unit">Attendees</div>
+					</div><!--//item-->
+				</div><!--//col-->
+			</div>
+		</div><!--//container-->
+	</div><!--//stats-block-->
+
+
+<!-- CONTENT -->
+
+
+<style>
+  .talk-content .desc p,
+  .talk-content .desc li {
+    text-align: justify;
+    line-height: 1.75;
+    color: #444;
+    font-size: 0.95rem;
+  }
+  .talk-content .desc {
+    padding-bottom: 0.25rem;
+  }
+  /* Phones: speaker card and abstract stack full width; justified text leaves rivers in a narrow column */
+  @media (max-width: 767.98px) {
+    .talk-content .desc p,
+    .talk-content .desc li { text-align: left; }
+    .talk-speaker .card-img-top { max-width: 320px; margin: 0 auto; }
+  }
+</style>
+
+<section id="speakers-section" class="speakers-section section">
+  <div class="container">
+    <h1 class="section-heading text-center mb-3">Semantic Kernel: Teaching AI to Not Just Repeat, But Complete!</h1>
+    <div class="row">
+
+      <div class="col-12 col-md-4 col-lg-3 mb-4" style="align-self:start;">
+        <div class="card rounded-0 talk-speaker">
+          <img src="../speakers/Rory Preddy.png" class="card-img-top rounded-0" alt="">
+          <div class="card-body">
+            <h5 class="card-title mb-2">Rory Preddy</h5>
+            <div class="card-text mb-3">
+              <div class="meta">Microsoft</div>
+            </div><!--//card-text-->
+          </div><!--//card-->
+          <div class="card-footer text-muted">
+            <ul class="social-list list-inline mb-0">
+              
+              <li class="list-inline-item"><a  href="https://www.linkedin.com/in/rorypreddy/"><i class="fab fa-linkedin-in fa-fw"></i></a></li>
+              
+              
+            </ul><!--//social-list-->
+          </div>
+        </div><!--//card-->
+      </div><!--//col-->
+
+      <div class="col-12 col-md-8 col-lg-9 mb-4">
+        <div class="card rounded-0 talk-content">
+          <div class="card-body">
+
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Abstract</h5>
+                <p><p>Get ready to supercharge your development with Semantic Kernel and Semantic Kernel Tools! This powerful SDK and extension for Visual Studio Code lets you mix conventional programming languages with the latest in Large Language Model AI to deliver delightful and intelligent experiences.
+With SK, you can quickly and easily integrate AI capabilities into your applications without needing to train or fine-tune a model from scratch. And with SK's Skills, Memories, and Connectors, you'll have maximum flexibility to build new experiences that bring unparalleled productivity for your users.
+Plus, with Semantic Kernel Tools, you'll be able to develop your own semantic skills faster and with greater ease. So, what are you waiting for? Join the AI revolution with Semantic Kernel and Semantic Kernel Tools today! </p></p>
+              </div>
+              <div class="desc p-2 p-lg-3">
+                <p></p>
+              </div>
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Bio</h5>
+                <p><p>Rory Preddy is a Principal AI Advocate at Microsoft with over 27 years of experience. A globally recognized speaker, he helps developers adopt cloud and AI technologies through engaging and practical education.</p></p>
+              </div>
+
+              
+              <div class="desc p-2 p-lg-3">
+                <h5 style="color:var(--brand);font-weight:700;">Video</h5>
+                <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
+                  <iframe src="https://www.youtube.com/embed/8ekor35KlxQ" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+              </div>
+              
+
+          
+<details class="tx-fold" style="margin:.25rem .75rem .5rem;font-size:.75rem;color:#8a919c;"><summary style="cursor:pointer;opacity:.75;">Transcript</summary><div lang="en" style="max-height:20rem;overflow:auto;margin-top:.5rem;font-size:.85rem;line-height:1.55;"><p style="margin:0 0 .6em;"><a href="https://youtu.be/8ekor35KlxQ?t=1" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">0:01</a> welcome everyone today we've got an exciting session we're going to go through semantic kernel teaching AI not to repeat but complete I'm Rory pretty principal Cloud Advocate at Microsoft and we're going to go through some very uh brief slides and then into a demo around this topic so I'm going to give you an introduction to the history and also the movement of what generative AI is we're going to look at how to utilize semantic kernel and also the uh rag pattern then we're going to look at using AI driven templates with the Azure developer CLR so how did we actually get here now it's important to understand that this industry has actually been driven since 2018 by something called the multimodal Transformer architect and in that the multimodel Transformer architect you you have the combining layer Visual embeddings and text embeddings and there's so many different nuances around there what it basically does it normalizes the waiting that you get when you train on image and also textual data this has been around since 2018 and was introduced by the Google team as in the paper the seminal paper attention is all you need and this opened up a whole world um for Microsoft and Google and other companies around that cuz what we then did we were</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8ekor35KlxQ?t=95" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">1:35</a> given the ability to go in and create training architecture so you can see here this is a gpt3 model training architecture we've taken the the data um then we do data transformation with tokenization we then do encoding and decoding into latent space so we just create a GPU kind of like mindset hey here has a here has a universe of words we use deep speed and zero to actually go in and do GPU uh allocation we train it and we trained it on the world's largest supercomputer on Azure and then we have the foundation models and what that gave us is the ability to take text and data um we we trained it up already put it into a Transformer model and then it adapts to what our output was you can do question and answering semantic analysis information extraction image capturing object recognition instruction followers and everything that you you've heard around um the industry bragging about um with gpts though but the problem is that people kind of have freaked out about that when they realize what it could do we got uh some people saying um it's good for Humanity some saying it's bad for Humanity some people saying it's useless others saying it's capable but you know there there are some uh scary parts of it but we are addressing that as Microsoft with responsible Ai and going through testing processes to make sure that the people with the bad humanity and the useless and also the bad Humanity incapable are not actually right though a will not</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8ekor35KlxQ?t=189" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">3:09</a> take your jobs and will not enslave us because it unlocks new human potential and there's some very useful applications and we believe that in um no more than 3 years time anything that is not connecting to AI will be considered broken and invisible this is our our prediction by one of our our chief uh data scientist Sam schans and because we we see this as the next evolution of uh building blocks um for Dev tools and Engineering approaches so in the beginning there was Mainframe then you had desktop internet mobile and Cloud the next the next evolution of that ladder is AI there's a problem though because you know we we say Ai and it's the next Evolution but generative AI doesn't really have context of your data so you aren't really a part of that we train it and we train the gpt3 model but what about you you and and and your interests and your data that you want to actually go and inspect though um so for example here does my health plan cover annual expenses and it says response I'm an AI language model and don't have access to specific information about your uh Health Plan and then we've seen the industry kind of uh immediately pivot to try and get your data into uh those those mechanisms though so Microsoft has had access to gp4 more than anyone else we've partnered with open AR and as a result we've created the ability to uh to orchestrate that AI using the co-pilot stack so you've got your apps you got your plugin capabilities you've got your co-pilots uh and windows</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8ekor35KlxQ?t=282" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">4:42</a> co-pilot office co-pilots then you've got your AI orchestration and then you got your foundational models and your AI infrastructure now the the co-pilots are extensive and we've been rolling these out as part of the the Microsoft uh stack to multiple times even you know three three years ago we rolled out GitHub co-pilot which uses a generative model and also we we gave it your data which is the uh Visual Studio code and visual studio your text that you you you're working on the programming text that you are working on but then we we we we actually added a few more now I personally have 10 of these robots floating around on my PC on Microsoft Bing Edge word uh Outlook Excel PowerPoint teams business chat for teams also Windows co-pilot and all of the other ones that haven't even got to start with it though and how we did this is we used the uh retrieval augmented generation pattern it's a it's an old pattern actually it's it's a 5 to 6 years old already and what this does it grounds intelligent applications on existing data so you've got your app uh user experience and user interface then you got your orchestrator in our case I'm going to focus on semantic kernel and then you've got as your cognitive search which will go in and that r um index your data because we want to be able to retrieve that data quickly and then you can put your data sources into as your cognitive search and then once it does that the uh the genal model goes and queries your cognitive search though and it's augmented generation around that so you retrieve and you augment um</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8ekor35KlxQ?t=378" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">6:18</a> with those queries though you also want to give it the the ability to actually go retrieve it though so what you do is that when you say to go retrieve that information you use plugins here for example is uh plugins and you got brainstorm email generation short poem story J and translate we're going to go through some of those in the the demo though but it allows your your your system your orchestrator to go in hey I'm going to use the best tool for the job in this case um can you write me a short poem about living in Dublin Ireland and then create a story based on the poem and then we'll say sure and what it does it takes the uh the rag pattern and goes finds those necessary plugins that you need and uh kind of collects them and then goes and calls your cognitive uh search data so let's go through a nice example it starts with a user ask so in that example here we had um create me a short poem about living in Dublin Ireland and then create a story based on that poem so we create a poem and then create a story so in that case we're going to uh we know what the ask is we're going to follow some really nice architectual principles we're going to emphasize Define id8 prototype and test so emphasize we actually know what the story is and we're going to take that story and put it into a planner and the planner is going to go okay I know what you want and I'm going to go through the necessary skills um or plugins to go in and retrieve that we're then going to go Define it and how we Define it is we go in gather the plugins gather the memories and then the data apis we're going to ideate by retrieving that</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8ekor35KlxQ?t=470" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">7:50</a> information running it and returning it back to the uh the caller then we're going to prototype um by putting that into a app and then we're going to test and you can see here this the the P planine steps are a little bit further to what a normal prompt uh for open AR will be because what you're doing really is you're asking the person to come up with the dream the idea that they have of what they want and then to go forward uh with that though so that's all the slides and introduction I want to do next I'm going to show you a little demo with uh semantic kernel though so let's go into here uh into visual studio so I've loaded the semantic kernel tools which are visual studio extension and when I load those tools in I've also loaded the semantic kernel project in the links below you can access that project so the project has uh a few folders here and we're very interested in two folders the sample folder here um if you can click over there you get a lot of samples um and inside the sample folder we have apps and skills you can go into the semantic kernel uh extension here and you'll see that skills and we've renamed these recently to plugins but plugins and skills um used uh interchangeably here they're uh very simple they're just prompts so if I go into the joke skill here let's just close that and it says write exactly one joke or humorous story uh about the topic below and joke must be G-rated workplace family safe no</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8ekor35KlxQ?t=563" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">9:23</a> sexism um and uh and no bigotry be creative and funny I want to laugh incorporate the style suggestion if provided so what we're doing here is we we're meta prompting so I've already connected this to my AI end points on Azure open AR um and if I click on settings I can actually see here if I click on a function here uh function skills here uh function good started okay so some of them the joke one doesn't have there but you can do Max tokens temperature top here and we've let everything to be the same so let's go and test uh joke oh there we go Max tokens a th let's let's click on uh joke here it's going to prompt you here max style okay I'm going to go uh informal style informal and then the joke I'm going to say uh I want to do dragons okay it's going to go in there and it's going to call open out now remember what we're doing is we're augmenting we're getting data back and and we we're trying to actually see how far we can go uh with the promps here so it took uh 4 seconds here 84 input tokens output tokens 26 why don't dragons make good company employees because every time they're asked to fire someone they take it literally so that's great in everything but I want to make a children's book of that so how do I do that how do I augment it and use the planner to go in and collect all the skills it wants now you can go into semantic kernel here and now you can see here uh under planners it says create a plan so I'm going to go to create a plan I've uh I've got a planning uh folder here</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8ekor35KlxQ?t=657" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">10:57</a> already select plan folder and I'm going to add the let's go into here the the writer skill and then the fun skill because these are these are skills but they're actually plugins and similar to the open plugins they're actually written in the open uh standardization for plugin so okay okay uh enter the plan name and I'm going to call this uh kids books uh kids joke book joke book and let's just uh move that space there there we go and now I'm going to give it a goal and this is where the uh the rag pattern really comes in there I'm going to go uh write a joke for children on dragons and create a short book on the joke so it's going to it's going to use two skills there or plugins it's going to use the writer skill to go and write a book and then the joke skill to get all that information and all the time using the rag pattern to go get that information from the previous one and daisy chaining it across though so let's hit enter here and now it's going to go in there and uh create uh my plan let's hit refresh here sometimes it does take a few seconds here uh let's go create plan here there we go kids kids joke book here and then we got okay write a joke</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8ekor35KlxQ?t=751" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">12:31</a> for dragons and then it says selected skills what we want to do we don't have to worry about what to do here we can just go uh we see here that you're going to go and that so the model here the plan steps is fun skill joke and then wrer story story gen and then novel outline it's got three uh that we're going to use now we can execute that plan and it's going to go into open a and I don't have to worry about taking prompts and running with them and and doing all of of that though because it's it's much easier just to uh have a plan it's called goal orientated programming um and then run with that and get the system to to assist me here so the first thing the joke came through so let's go in and see a generator joke so uh outputs joke let's go open that a little bit there okay so let's go through remember this is a a lot of information and uh plan steps fun scho way too much information for me to to see in the the chat chat though um but it's got the joke and now it's going to write the story gen and then the novel outline around that and let's let's go and see and see what the the output is of that oh there we go the input uh this is a the the state for the novel outline says the humorous take on why dragons should not make good company employees let's go see if we can see the</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8ekor35KlxQ?t=843" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">14:03</a> so that was the joke that we did previously and then here we have the plan results in this chapter we meet our protagonist a well-known but somewhat native HL manager qu Susan and it goes there all the way through to employees and dragon exactly what we saw uh there before though so how do I get started with this and put it into an application now if you remember the uh the the listing here under the the files under samples there was something called Book Creator web app and there's a lot of other nice little apps there so let's go open up the uh the Book Creator so let's go into here um and I've got a nice typescript and uh react application here and I've got a nice little uh model here that says the ask uh the hooks it will go call the semantic kernel and then the components here create book and uh the task button so let's let's go into here and now we want to start this up so the first thing we want to do now we we want the semantic Kel to be managed by separate process you can actually put it into web app also but I'm going to go into uh one of the the other uh processes and I'm going to go and create a kernel HTTP server it's basically just a rest server that takes the open I specification and sends it back to Jason when you call a skill so let's go into file open recent and I want to go into kernel HTTP server here and I'm just going to go there Funk start and that's going to take all the skills and just going to provide a rest services so you can actually go in uh and and call that those rest Services here I also want to go and go back to my application so let's go</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8ekor35KlxQ?t=938" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">15:38</a> file uh open recent and then here's my Book Creator so let's see how we can do that it's all written in typescript you can go in and inspect it if you want here and I want to go yarn start so this is going to connect to openai and it's going to use the semantic kernel that we've had there in that HTTP kernel server and that is listing of all the skills that we've already tested uh now though so uh I've already kind of set it up here got my open AR key I've got my uh endpoint here and then I've got uh my endpoint here now it's going to connect to that look how many functions that this users here book ideas novel ideas create book summarize translate and rewrite I don't have to worry about chaining them all of there and getting the data wherever I want though all I have to do is have an idea a dream a a kind of an end goal that I want do okay create a book uh so um what is the topic that we want we want to go dragons in the workpl dragons in the workplace so let's go get some ideas here so let's click through that now it's going to go and it's going to get the book ideas um and at the same time it's using the planner service here and also the semantic kernel now the planner service can also use embeddings so you can actually take data and you can pop it into a smaller model and you can get those embeddings we haven't done that uh right now but I've got dragons at the desk coffee bre coffee breathing dragon so let's go to coffee breathing dragon get ideas here um and now it's going to take that information and using the rag pattern</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8ekor35KlxQ?t=1032" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">17:12</a> transfer that data and it could be a database could be anything that you actually retrieve here the office Dragon yes let's go create a book at the same time the samples is pretty fantastic because you can see the processing so you can actually go show process and it's going to create a book now this is going to take a minute we already saw that with the plan that's going to take a few seconds here um and uh there we go it's going to go to that API there uh create plan create an h p an eight page children's book called the office Dragon about in a world where everyone has a personal Dragon Meat spark and it's going to go through that though and then we'll get uh the the Dragon for that now there's quite a a nice number of samples that you can go to my favorite is there's a GitHub sample that goes in and creates a a a check chatbot of all of the underlying gab markdown files that you have so you if you have a a project that you have that you working and collabora with other developers or uh your company you can create a bot that has ingested all of that information um and helped you create uh a rag pattern for that okay let's go see if our book here and here's our book we've got our book here uh let's go and let's go at the top here uh let's go showbook here there's our book we've got a kids book here and we can go in and use doly to actually go in and uh and and manifest pictures for that though so this is the the the one show now I know what you're thinking Rory this is not really based on real world the the the solution to that is that we have real world</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8ekor35KlxQ?t=1127" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">18:47</a> templates that I'm going to Showcase right now so let me go back into Microsoft uh PowerPoint here so we finished with the demo now now let's look at how to build some Advanced templates with the Azure developer CLI so first of all going to the cloud with some of these architectures is very difficult you have to understand which cloud service to use libraries local Dev environment provision infrastructure roles and permissions infrastructures code run locally deploy to Cloud monitoring observability I can't even say that c CD pipeline all we want is to take a application like we have and uh to pop it on there to call as your open Ai and maybe cognitive service so surely someone has done that before because I don't want to have to worry about that as an architectural diagram this is it's too much for me to do so we we we partnered with the Azure um Team to create the Azure developer CLA journey and what that does it just means that you can download or you can actually it will pull in the the project 4 you can go azd in it it'll create your project structure for you can go as app um which will then similar to terraform bring up all your Provisions um P plan config which will go in and then create your GitHub actions automatically for you to build your application and then as monitor will go in and monitor your application so let's see how how do you get started so you you go to uh https a.</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8ekor35KlxQ?t=1221" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">20:21</a> github.io awesome a you can SC um scan that QR code also and it will give you the template library of all of the Advan open a templates and one of the ones the templates I want to show you today is the chat GPT plus Enterprise data with Azure open and cognitive search remember what I said earlier that we wanted a little bit more of a meaty example that we're going to go through uh with that though now I recently had the experience of having to need to use a this awesome template um uh within 4 hours I was called on to speak at the United Nations on anti-corruption hackathon and in that I said to myself wow I need to actually teach them how to use AI to go in and teach and train people on how to promote anti-corruption in um in the public and private sector so I downloaded the chat gbtn Enterprise at data and Azure open a and cognitive search um template and within a space of 4 hours I had taken all my documents and I'm going to show you in the demo here and created you can see um uh reference the documents that I've uploaded and find ways that AI can prevent and detect corruption now what it's going to do it's I've uploaded those documents and it goes and scans them into cognitive search you can see there the anti-corruption module 6 discusses and it goes through all of that and then says citations and it includes citations let me let me show you exactly how I managed to do that so let's uh let's get out of here let me go to Microsoft Edge H bring that in here and now I want to</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8ekor35KlxQ?t=1314" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">21:54</a> go into the un uh ODC there we go my little chat here now this is um running in Blazer it's a cop based application here and um I've loaded the documents in here uh I actually loaded them up as part of the azd init uh and up uh life cycle so it goes in there and and scans them you can actually go in there and select the PDF documents you can see that this is all of the documents that that you know 4 hours before I actually deployed it they had given me and i' said okay cool how do I teach and train this here so I've got all of the material here and then I can go into the uh chat here and I can say chat with your data what is corruption now it understands uh the basics of what corruption is though or anti-corruption but it doesn't know the the reference material that I've loaded into cognitive search so what is corruption here it says I'm generating an answer this is exactly it's using semantic kernel to go into the plan exactly like we wrote the the joke book except here it's using my own data using the rag button so it say corruption It's associated with Integrity ethics and it goes through all of that and then the citation there and now I can actually progress through that and how I did that remember the the the the the plans and the skills there I actually wrote you um a skill and and it defines your a system assistant that helps people understand corruption and then it can actually go in and look at the supporting content if I I needed to here so this really is the rag pattern come to fruition though we saw earlier that how you can do a very basic joke book um and we use the semantic corer planner to go in and</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8ekor35KlxQ?t=1407" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">23:27</a> string all of those uh planning um uh uh skills together and now we've seen here that you can actually do the same except you can go to and let's go see here uh awesome azd let's go open here uh awesome azd templates here now want to search for open AI uh hit enter and you see there you've got all of those nice little templates and I want to show you this is the the template that I use now chat GPT and Enterprise data with AO open and a cognitive search you can go in there and now to execute this all you have to do is install the Azure CLI and then I'll show you here and go through all of that there but it'll give you the instructions this is how simple it is though let's let's not go run locally there we go as a a d in it and it give you that template and then you can actually go a up and it will deploy to Azure and what it will deploy is the ability to actually use cognitive search let's just go a little bit faster it'll take the uh aure cognitive search there and then it will use the rag pattern with Azure opening ey it'll retree all that information just like we saw with daisy chaining uh with that um with the semantic kernel and how to actually get through that so that's everything I wanted to show you today you can get started uh on the uh QR codes that I'm about to give you here uh from uh current slide there we go let me just minimize that and um I'm going to leave you with a a very easy QR code here I gave you the previous one here and you can scan</p><p style="margin:0 0 .6em;"><a href="https://youtu.be/8ekor35KlxQ?t=1499" style="color:inherit;opacity:.6;text-decoration:none;font-variant-numeric:tabular-nums;">24:59</a> that and that's semantic kernel you can go to aka.ms semantic kernel all of the demonstrations I've showed you are also there along with um you can go to awesome azd and then you can actually start implementing uh the semantic kernel along with the rag uh pattern there to go in and to teach an AI uh not not to repeat but to complete thank you everyone you can follow me on Twitter and on LinkedIn I'm Rory pry and you've been a gracious audience cheers everyone</p></div></details>
+</div><!--//card-->
+          <div class="card-footer text-muted">
+          </div>
+        </div><!--//card-->
+      </div><!--//col--> 
+
+    </div><!--//row-->
+  <div class="text-center mt-4 mb-2">
+    <a class="btn btn-secondary btn-lg" href="./">Full lineup and tickets</a>
+  </div>
+  </div><!--//container-->
+
+</section><!--//speakers-section-->
+
+
+
+<section id="sponsors-section" class="sponsors-section section">
+  <div class="container">
+    <h3 class="section-heading text-center mb-3">Sponsors &amp; Partners</h3>
+    <div class="section-intro text-center single-col-max mx-auto mb-5">Want to become a sponsor? Get in touch!</div>
+    <div class="row logos justify-content-center">
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://arato.ai/" target="_blank"><img src="../sponsors/arato.png" style="--trim:33%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.comet.com/" target="_blank"><img src="../sponsors/comet.png" style="--trim:31%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.skool.com/ai-productivity-hub/about" target="_blank"><img src="../sponsors/aiproductivityhub.png" style="--trim:27%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://www.prompthub.us/" target="_blank"><img src="../sponsors/prompt-hub.png" style="--trim:39%" alt=""></a></div>
+      
+      <div class="logo-item col-6 col-md-4 col-lg-2"><a href="https://packtpub.com/" target="_blank"><img src="../sponsors/packt.png" style="--trim:38%" alt=""></a></div>
+      
+    </div><!--//row-->
+    <div class="sponsors-cta text-center pt-5"><a class="btn-primary btn btn-lg" href="mailto:hello@promptengineering.rocks">Become A Sponsor</a></div>
+  </div><!--//container-->
+</section><!--//sponsors-section-->
+
+
+
+
+
+
+
+<footer class="footer py-5 theme-bg-primary">
+    <div class="container text-center">
+
+        <ul class="social-list list-inline mb-4">
+            <li class="list-inline-item me-3"><a target="_blank" href="https://luma.com/sre" style="text-decoration:none;">✦</a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://discord.gg/ravEjTxNAX"><i class="fab fa-discord fa-fw"></i></a></li>
+            <li class="list-inline-item me-3"><a target="_blank" href="https://www.linkedin.com/company/prompt-engineering-conference/"><i class="fab fa-linkedin fa-fw"></i></a></li>
+            <li class="list-inline-item me-0"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@PromptEngineeringConf"><i class="fab fa-youtube fa-fw"></i></a></li>
+        </ul>
+
+    </div><!--//container-->
+</footer>
+
+
+<!-- Javascript -->
+<script src="/assets/plugins/popper.min.js"></script>
+<script src="/assets/plugins/bootstrap/js/bootstrap.bundle.js"></script>
+<script src="/assets/plugins/smoothscroll.min.js"></script>
+<script src="/assets/plugins/gumshoe/gumshoe.polyfills.min.js"></script>
+<script src="/assets/js/main.js"></script>
+
+</body>
+</html>
